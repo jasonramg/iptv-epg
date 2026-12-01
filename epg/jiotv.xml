@@ -20772,7 +20772,7 @@
     <credits><director>Jason Baumgardner</director><director>Galen Gilbert</director><director>Timothy Ratajczak</director><director>Zach Smith</director><actor>Taylor James</actor><actor>Billy Zane</actor><actor>Lindsay Wagner</actor><actor>Caitlin Leahy</actor><actor>Rutger Hauer</actor><actor>Jackson Rathbone</actor><actor>Frances Sholto-Douglas</actor><actor>Greg Kriek</actor></credits>
     <rating><value>U/A-12</value></rating>
   </programme>
-  <programme start="20261202033700 +0530" stop="20261202060000 +0530" channel="jtv1110">
+  <programme start="20261202033700 +0530" stop="20261202050100 +0530" channel="jtv1110">
     <title>Super Icyclone</title>
     <desc>A climatologist's anniversary celebrations are interrupted by a storm. When the scale of it threatens the lives of her family and the whole of North America, she must devise a plan to save everyone.</desc>
     <category>Action</category>
@@ -20781,52 +20781,111 @@
     <credits><director>Andrew Cymek</director><actor>Brigitte Kingsley</actor><actor>Landy Cannon</actor><actor>Cory Lee</actor><actor>Sugith Varughese</actor></credits>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202060000 +0530" stop="20261202090000 +0530" channel="jtv1110">
-    <title>Movie</title>
-    <desc>Bringing the best in cinema.</desc>
-    <category>Drama</category>
+  <programme start="20261202050100 +0530" stop="20261202053400 +0530" channel="jtv1110">
+    <title>Filler</title>
+    <desc>Bringing the best in television.</desc>
+    <category>Anthology</category>
     <language>English</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/c5de25a952069a98d2058f6d7ba2803c.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/dfdca0c81d36c76aae93b5c0b0124d0f.jpg?width=700"/>
+    <rating><value>U/A-12</value></rating>
+  </programme>
+  <programme start="20261202053400 +0530" stop="20261202072200 +0530" channel="jtv1110">
+    <title>Journey to the West: Conquering the Demons</title>
+    <desc>Tang Sanzang, a Buddhist, decides to free a fishing village of demons it is plagued by. He teams up with Miss Duan, a demon hunter, and begins to fall in love with her.</desc>
+    <category>Adventure</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/8b28c4aaf27be3cc4d02949176e798ba.jpg?width=700"/>
+    <credits><director>Chi-kin Kwok</director><director>Yun Wang</director><director>Xin Huo</director><actor>Shu Qi (Miss Duan)</actor><actor>Zhang Wen (Xuan Zang)</actor><actor>Huang Bo (Sun Wukong)</actor><actor>Yu Xing (Fist of the North Star)</actor><actor>Show Luo (Prince Important)</actor><actor>Shing-Cheung Lee (Sand Monk)</actor><actor>Bingqiang Chen (KL Hog)</actor><actor>Sihan Cheng (Master Nameless)</actor></credits>
+    <rating><value>U/A-12</value></rating>
+  </programme>
+  <programme start="20261202072200 +0530" stop="20261202091200 +0530" channel="jtv1110">
+    <title>Monster Hunt 2</title>
+    <desc>After separating from his parents, Wuba, a monster, embarks on his own journey through the monster realm and teams up with a gambler to escape from the evil forces.</desc>
+    <category>Children</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/b1fd2972fd1d7554ddae651083253e23.jpg?width=700"/>
+    <credits><director>Raman Hui</director><director>Peter Cilella</director><director>Alan Yuen</director><actor>Tony Chiu Wai Leung (Tu Sigu)</actor><actor>Baihe Bai (Huo Xiaolan)</actor><actor>Boran Jing (Song Tianyin)</actor><actor>Yuchun Li (Zhu Jinzhen)</actor><actor>Tony Yo-ning Yang (Yun Qing)</actor><actor>Sandra Kwan Yue Ng (Ying)</actor><actor>Eric Tsang (Zhugao)</actor></credits>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202090000 +0530" stop="20261202120000 +0530" channel="jtv1110">
-    <title>Movie</title>
-    <desc>Bringing the best in cinema.</desc>
-    <category>Drama</category>
+  <programme start="20261202091200 +0530" stop="20261202103500 +0530" channel="jtv1110">
+    <title>Seven Swords</title>
+    <desc>Fu Qungzhu and six warriors, including Chu Zhaonan and Yang Yuncong, take a stand against Fire-Wind to defend a village from martial arts persecution.</desc>
+    <category>Action</category>
     <language>English</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/c5de25a952069a98d2058f6d7ba2803c.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/2ce8735fd9d6b4b21e72c767997701eb.jpg?width=700"/>
+    <credits><director>Chi-Sing Cheung</director><director>Tin Nam Chun</director><actor>Donnie Yen (Chu Zhaonan)</actor><actor>Leon Lai (Yang Yunchong)</actor><actor>Charlie Young (Wu Yuanyin)</actor><actor>Honglei Sun (Fire-Wind)</actor><actor>Lu Yi (Han Zhibang)</actor><actor>Kim So-yeon (Green Pearl)</actor><actor>Chia-Liang Liu (Fu Qingzhu)</actor><actor>Jingchu Zhang (Liu Yufang)</actor><actor>Duncan Chow (Mulang)</actor><actor>Ma Jingwu (Master Shadow-Glow)</actor></credits>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202120000 +0530" stop="20261202150000 +0530" channel="jtv1110">
-    <title>Movie</title>
-    <desc>Bringing the best in cinema.</desc>
-    <category>Drama</category>
+  <programme start="20261202103500 +0530" stop="20261202120900 +0530" channel="jtv1110">
+    <title>Breaking Infinity</title>
+    <desc>Time-jumping scientist Liam, guided by a mysterious elder, travels to a future where he sees global destruction he might have caused.</desc>
+    <category>Thriller</category>
     <language>English</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/c5de25a952069a98d2058f6d7ba2803c.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/441d5afb7af47d5aa6cb5cf516be394b.jpg?width=700"/>
+    <credits><director>David Trotti</director><actor>Neil Bishop (Liam)</actor><actor>Zoe Cunningham (Emma)</actor><actor>Martin Bishop (Old Man)</actor><actor>Zed Josef (Garret)</actor><actor>Jonny Phillips (Carter)</actor><actor>Marcia Lecky (General)</actor><actor>Simone McIntyre (Nurse)</actor><actor>Reece Culver (Military Officer)</actor><actor>Alexis Cane (Millitary Officer)</actor><actor>Tope Laguda (Military Officer)</actor></credits>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202150000 +0530" stop="20261202180000 +0530" channel="jtv1110">
-    <title>Movie</title>
-    <desc>Bringing the best in cinema.</desc>
-    <category>Drama</category>
+  <programme start="20261202120900 +0530" stop="20261202134900 +0530" channel="jtv1110">
+    <title>George and the Dragon</title>
+    <desc>After witnessing extreme bloodshed, Knight George decides to forsake war and seek redemption. However, he is forced to get back to his old ways when he sets out to rescue King Edgar's daughter.</desc>
+    <category>Adventure</category>
     <language>English</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/c5de25a952069a98d2058f6d7ba2803c.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/039d5c18e64af7e64d31a13da773094b.jpg?width=700"/>
+    <credits><actor>James Purefoy (George)</actor><actor>Piper Perabo (Princess Luma)</actor><actor>Patrick Swayze (Garth)</actor><actor>Michael Clarke Duncan (Tarik)</actor><actor>Bill Treacher (Elmendorf)</actor><actor>Jean-Pierre Castaldi (Father Bernard)</actor><actor>Rollo Weeks (Wryn)</actor><actor>Paul Freeman (Sir Robert)</actor><actor>Stefan Jürgens (Bulchar)</actor><actor>Caroline Carver (Sister Angela)</actor><actor>Joan Plowright (Mother Superior)</actor><actor>Simon Callow (King Edgar)</actor><actor>Carl Chase (Aard)</actor><actor>Bill Oddie (Odo)</actor><actor>Stefan Weinert (Mercenary No. 1)</actor></credits>
+    <rating><value>U/A-12</value></rating>
+  </programme>
+  <programme start="20261202134900 +0530" stop="20261202154000 +0530" channel="jtv1110">
+    <title>Raya and the Last Dragon</title>
+    <desc>Warrior Raya embarks on a quest to find Sisu, the last dragon, who infused all her powers into a mystical gem to defeat the Druun monsters, giving rise to a power struggle in the land of Kumandra.</desc>
+    <category>Animated</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/bef22b3c1214e879e8c41a01d411f394.jpg?width=700"/>
+    <credits><director>Don Hall</director><director>Carlos López Estrada</director><director>Adele Lim</director><director>Qui Nguyen</director><actor>Kelly Marie Tran (Raya)</actor><actor>Awkwafina (Sisu)</actor><actor>Izaac Wang (Boun)</actor><actor>Gemma Chan (Namaari)</actor><actor>Daniel Dae Kim (Benja)</actor><actor>Benedict Wong (Tong)</actor><actor>Jona Xiao (Young Namaari)</actor><actor>Sandra Oh (Virana)</actor><actor>Thalia Tran (Little Noi)</actor><actor>Lucille Soong (Dang Hu)</actor><actor>Alan Tudyk (Tuk Tuk)</actor><actor>Patti Harrison (Tail Chief)</actor><actor>Ross Butler (Spine Chief)</actor><actor>Dichen Lachman (General Atitãya)</actor><actor>Francois Chau (Wahn)</actor><actor>Sung Kang (Dang Hai)</actor><actor>Gordon Ip (Merchant #2)</actor><actor>Jonnie Park (Chai)</actor><actor>Sierra Katow (Merchant/Fang Officer)</actor><actor>Paul Yen (Merchant #1)</actor><actor>Isabella Abiera (Additional Voices)</actor><actor>Deuce Basco (Additional Voices)</actor><actor>G.K. Bowes (Additional Voices)</actor><actor>Reggie De Leon (Additional Voices)</actor><actor>Liza Del Mundo (Additional Voices)</actor><actor>Terri Douglas (Additional Voices)</actor><actor>Tania Gunadi (Additional Voices)</actor><actor>Ren Hanami (Additional Voices)</actor><actor>Ben Hisoler (Additional Voices)</actor><actor>Jennie Kwan (Additional Voices)</actor><actor>Aleks Le (Additional Voices)</actor><actor>Kayla Melikian (Additional Voices)</actor><actor>Yabo Obien (Additional Voices)</actor><actor>Lucian Perez (Additional Voices)</actor><actor>Vyvan Pham (Additional Voices)</actor><actor>Griffin Puatu (Additional Voices)</actor><actor>Vincent Rodriguez III (Additional Voices)</actor><actor>Abraham Sigler (Additional Voices)</actor><actor>JB Tadena (Additional Voices)</actor><actor>Lily Villegas (Additional Voices)</actor><actor>Jenn Wong (Additional Voices)</actor><actor>Sanyee Yuan (Additional Voices)</actor></credits>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202180000 +0530" stop="20261202210000 +0530" channel="jtv1110">
-    <title>Movie</title>
-    <desc>Bringing the best in cinema.</desc>
-    <category>Drama</category>
+  <programme start="20261202154000 +0530" stop="20261202173500 +0530" channel="jtv1110">
+    <title>The Chronicles of Narnia: The Voyage of the Dawn Treader</title>
+    <desc>Siblings Edmund and Lucy return to the fantasy realm of Narnia with their cousin, Eustace. Soon, the trio embarks on a voyage across the seas with an old friend to rescue seven lords.</desc>
+    <category>Children</category>
     <language>English</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/c5de25a952069a98d2058f6d7ba2803c.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/c7897e39acdc1f1a33e62a3dbddb5106.jpg?width=700"/>
+    <credits><director>Michael Apted</director><director>Christopher Markus</director><director>Stephen McFeely</director><director>Michael Petroni</director><actor>Georgie Henley (Lucy Pevensie)</actor><actor>Skandar Keynes (Edmund Pevensie)</actor><actor>Ben Barnes (King Caspian)</actor><actor>Will Poulter (Eustace)</actor><actor>Gary Sweet (Drinian)</actor><actor>Tilda Swinton (The White Witch)</actor><actor>Liam Neeson (Aslan)</actor><actor>Simon Pegg (Reepicheep)</actor><actor>Terry Norris (Lord Bern)</actor><actor>Bruce Spence (Lord Rhoop)</actor><actor>Bille Brown (Coriakin)</actor><actor>Laura Brent (Liliandil)</actor><actor>Anna Popplewell (Susan Pevensie)</actor><actor>William Moseley (Peter Pevensie)</actor><actor>Shane Rangi (Tavros)</actor><actor>Arthur Angel (Rhince)</actor><actor>Arabella Morton (Gael)</actor></credits>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202210000 +0530" stop="20261202235959 +0530" channel="jtv1110">
-    <title>Movie</title>
-    <desc>Bringing the best in cinema.</desc>
-    <category>Drama</category>
+  <programme start="20261202173500 +0530" stop="20261202193100 +0530" channel="jtv1110">
+    <title>Upon the Magic Roads</title>
+    <desc>Foal and his loyal friend John embark on a journey across magical roads.</desc>
+    <category>Adventure</category>
     <language>English</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/c5de25a952069a98d2058f6d7ba2803c.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/c43ba6f76606992cf799272d0e41ef74.jpg?width=700"/>
+    <credits><director>Oleg Pogodin</director><director>Aleksey Borodachyov</director><actor>Paulina Andreeva (Tsar Maiden)</actor><actor>Anton Shagin (Ivan the Fool)</actor><actor>Mikhail Yefremov (King)</actor><actor>Yan Tsapnik (Chamberlain)</actor><actor>Oleg Taktarov (Voivode)</actor></credits>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202193100 +0530" stop="20261202210000 +0530" channel="jtv1110">
+    <title>Hansel and Gretel</title>
+    <desc>A deranged recluse enslaves teenage siblings in her horrifying home.</desc>
+    <category>Horror</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/63dab45963ad0b393dc1e95cac2d47ae.jpg?width=700"/>
+    <credits><director>Anthony C. Ferrante</director><director>Jose Prendes</director><actor>Brent Lydic (Hansel Grimm)</actor><actor>Stephanie Greco (Gretel Grimm)</actor><actor>Dee Wallace (Lilith)</actor><actor>Jasper Cole (John)</actor><actor>Sara Fletcher (Jane)</actor><actor>Clark Perry (Kevin)</actor><actor>Adrian Bustamante (Deputy Jerry Carter)</actor><actor>Mariangela Pagan (Silvia)</actor></credits>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202210000 +0530" stop="20261202223900 +0530" channel="jtv1110">
+    <title>Romy and Michele's High School Reunion</title>
+    <desc>With their ten-year class reunion approaching, two best friends decide to fake successful business careers to impress their former classmates.</desc>
+    <category>Comedy</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/a3bafc2966ca65141c05230ec6e891ae.jpg?width=700"/>
+    <credits><director>David Mirkin</director><actor>Mira Sorvino (Romy White)</actor><actor>Lisa Kudrow (Michele Weinberger)</actor><actor>Janeane Garofalo (Heather Mooney)</actor><actor>Alan Cumming (Sandy Frink)</actor><actor>Julia Campbell (Christy Masters)</actor><actor>Mia Cottet (Cheryl)</actor><actor>Kristin Bauer (Kelly)</actor><actor>Elaine Hendrix (Lisa Luder)</actor><actor>Vincent Ventresca (Billy)</actor><actor>Camryn Manheim (Toby Walters)</actor><actor>Justin Theroux (Cowboy)</actor><actor>Jacob Vargas (Ramon)</actor></credits>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202223900 +0530" stop="20261202235959 +0530" channel="jtv1110">
+    <title>The Jungle Book</title>
+    <desc>Mowgli is a young boy who has been raised by wolves. When a man-eating tiger threatens his life, his animal family tries to convince him to leave the jungle and live in the human village.</desc>
+    <category>Animated</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/8fcbab7b82b326adbd5bd142b1896e05.jpg?width=700"/>
+    <credits><director>Wolfgang Reitherman</director><actor>Phil Harris (Baloo)</actor><actor>Sebastian Cabot (Bagheera)</actor><actor>Louis Prima (King Louie)</actor><actor>George Sanders (Shere Khan)</actor><actor>Sterling Holloway (Kaa)</actor><actor>J. Pat O'Malley (Col. Hathi)</actor><actor>Bruce Reitherman (Mowgli)</actor><actor>Verna Felton (Elephant)</actor><actor>Clint Howard (Elephant)</actor><actor>Chad Stuart (Vulture)</actor><actor>Lord Tim Hudson (Vulture)</actor><actor>John Abbott (Wolf)</actor><actor>Ben Wright (Wolf)</actor><actor>Darleen Carr (The Girl)</actor></credits>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261201000000 +0530" stop="20261201030000 +0530" channel="jtv1111">
@@ -26406,10 +26465,13 @@
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261201213000 +0530" stop="20261201223000 +0530" channel="jtv1118">
-    <title>Asianet</title>
-    <desc>Asianet</desc>
-    <language>English</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/f9e8580ba7819ce7b0fdf7eab938d693.jpg?width=700"/>
+    <title>Bigg Boss</title>
+    <desc>Contestants from different backgrounds live under the same roof and compete against each other by diligently completing various tasks to win the grand prize.</desc>
+    <category>Reality</category>
+    <language>Malayalam</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/e7d538917a9998b66099279f797bdc16.jpg?width=700"/>
+    <credits><actor>Mohanlal</actor></credits>
+    <episode-num system="onscreen">87</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261201223000 +0530" stop="20261201230000 +0530" channel="jtv1118">
@@ -26505,10 +26567,13 @@
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202120000 +0530" stop="20261202130000 +0530" channel="jtv1118">
-    <title>Asianet</title>
-    <desc>Asianet</desc>
-    <language>English</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/f9e8580ba7819ce7b0fdf7eab938d693.jpg?width=700"/>
+    <title>Bigg Boss</title>
+    <desc>Contestants from different backgrounds live under the same roof and compete against each other by diligently completing various tasks to win the grand prize.</desc>
+    <category>Reality</category>
+    <language>Malayalam</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/e7d538917a9998b66099279f797bdc16.jpg?width=700"/>
+    <credits><actor>Mohanlal</actor></credits>
+    <episode-num system="onscreen">87</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202130000 +0530" stop="20261202133000 +0530" channel="jtv1118">
@@ -26700,10 +26765,13 @@
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202213000 +0530" stop="20261202223000 +0530" channel="jtv1118">
-    <title>Asianet</title>
-    <desc>Asianet</desc>
-    <language>English</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/f9e8580ba7819ce7b0fdf7eab938d693.jpg?width=700"/>
+    <title>Bigg Boss</title>
+    <desc>Contestants from different backgrounds live under the same roof and compete against each other by diligently completing various tasks to win the grand prize.</desc>
+    <category>Reality</category>
+    <language>Malayalam</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/e7d538917a9998b66099279f797bdc16.jpg?width=700"/>
+    <credits><actor>Mohanlal</actor></credits>
+    <episode-num system="onscreen">88</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202223000 +0530" stop="20261202230000 +0530" channel="jtv1118">
@@ -159034,8 +159102,8 @@
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202000000 +0530" stop="20261202010000 +0530" channel="jtv1772">
-    <title>UFC Countdown</title>
-    <desc>A look at the lives and training camps of UFC athletes as they prepare for the next UFC pay-per-view event.</desc>
+    <title>Bangladesh Tour of Sri Lanka 2025</title>
+    <desc>Bangladesh reached 292/3 on Day 1 as Najmul Hossain Shanto hit a century after Sri Lanka took 3 early wickets.</desc>
     <category>Mixed martial arts</category>
     <language>Tamil</language>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/0d7b67520899a0b79c014cf9de11622c.jpg?width=700"/>
@@ -159477,8 +159545,8 @@
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202000000 +0530" stop="20261202010000 +0530" channel="jtv1773">
-    <title>UFC Countdown</title>
-    <desc>A look at the lives and training camps of UFC athletes as they prepare for the next UFC pay-per-view event.</desc>
+    <title>Bangladesh Tour of Sri Lanka 2025</title>
+    <desc>Bangladesh managed to put up 484 on the scoreboard with a loss of 9 wickets at the end of day's play. After a rain delay and a string of errors by</desc>
     <category>Mixed martial arts</category>
     <language>Tamil</language>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/0d7b67520899a0b79c014cf9de11622c.jpg?width=700"/>
@@ -159888,8 +159956,8 @@
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202000000 +0530" stop="20261202010000 +0530" channel="jtv1774">
-    <title>UFC Countdown</title>
-    <desc>A look at the lives and training camps of UFC athletes as they prepare for the next UFC pay-per-view event.</desc>
+    <title>Bangladesh Tour of Sri Lanka 2025</title>
+    <desc>Bangladesh managed to put up 484 on the scoreboard with a loss of 9 wickets at the end of day's play. After a rain delay and a string of errors by</desc>
     <category>Mixed martial arts</category>
     <language>Tamil</language>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/0d7b67520899a0b79c014cf9de11622c.jpg?width=700"/>
@@ -160299,8 +160367,8 @@
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202000000 +0530" stop="20261202010000 +0530" channel="jtv1775">
-    <title>UFC Countdown</title>
-    <desc>A look at the lives and training camps of UFC athletes as they prepare for the next UFC pay-per-view event.</desc>
+    <title>Zimbabwe Tour of England 2025</title>
+    <desc>Zak Crawley, Ben Duckett and Ollie Pope starred as England piled up 498/3 on Day 1 vs Zimbabwe.</desc>
     <category>Mixed martial arts</category>
     <language>Telugu</language>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/0d7b67520899a0b79c014cf9de11622c.jpg?width=700"/>
@@ -289667,7 +289735,7 @@
     <credits><director>Ding Ma</director><actor>Qimeng Cheng</actor><actor>Shuai Chi</actor><actor>Xingtong Yao</actor></credits>
     <rating><value>U/A-12</value></rating>
   </programme>
-  <programme start="20261202014800 +0530" stop="20261202040000 +0530" channel="jtv3098">
+  <programme start="20261202014800 +0530" stop="20261202033900 +0530" channel="jtv3098">
     <title>Cosmoball</title>
     <desc>In the aftermath of a galactic war that shattered the moon and shifted Earth's poles, a massive spaceship named 'Cosmoball' hovers ominously above the planet.</desc>
     <category>Action</category>
@@ -289676,60 +289744,102 @@
     <credits><actor>Viktoriya Agalakova (Natasha)</actor><actor>Georgiy Bestaev (Molodezh na tribune)</actor><actor>Khristina Blokhina (Amazonka Vo)</actor><actor>Valeriya Bukhina (Amazonka Bu)</actor><actor>Wolfgang Cerny (Borodach s Tayms-skver)</actor></credits>
     <rating><value>U/A-12</value></rating>
   </programme>
-  <programme start="20261202040000 +0530" stop="20261202060000 +0530" channel="jtv3098">
-    <title>Movie</title>
-    <desc>Bringing the best in cinema.</desc>
-    <category>Drama</category>
+  <programme start="20261202033900 +0530" stop="20261202043400 +0530" channel="jtv3098">
+    <title>Fillers</title>
+    <desc>A comprehensive compilation of promotional videos and trailers of Bollywood movies featuring popular actors and actresses.</desc>
+    <category>Variety</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/a510b955866769b4274a15f68db34e11.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/86babb9a8e819dd6d8199230a77a7248.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202060000 +0530" stop="20261202090000 +0530" channel="jtv3098">
-    <title>Movie</title>
-    <desc>Bringing the best in cinema.</desc>
-    <category>Drama</category>
+  <programme start="20261202043400 +0530" stop="20261202061400 +0530" channel="jtv3098">
+    <title>Striking Rescue</title>
+    <desc>After a veteran Muay Thai expert's wife and daughter are brutally killed, he sets out on a mission to avenge the death of his loved ones.</desc>
+    <category>Action</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/a510b955866769b4274a15f68db34e11.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3f59e1fbac617ae7a7cac39417465328.jpg?width=700"/>
+    <credits><director>Cheng Si-Yu</director><director>Guo Haiwen</director><actor>Junjia Hong</actor><actor>Tony Jaa (Bai Ann)</actor><actor>Philip Keung</actor><actor>Duo-Yi Chen (He Ting)</actor><actor>Michael Mao (Clay)</actor><actor>Bo Peng (Lu Ping)</actor><actor>Xing Yu</actor><actor>Bolin Yu (Sang Kang)</actor></credits>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202090000 +0530" stop="20261202120000 +0530" channel="jtv3098">
-    <title>Movie</title>
-    <desc>Bringing the best in cinema.</desc>
-    <category>Drama</category>
+  <programme start="20261202061400 +0530" stop="20261202083100 +0530" channel="jtv3098">
+    <title>Ride On</title>
+    <desc>Lao Luo and his horse achieve instant worldwide fame through a recorded physical altercation against creditors. This veteran performer and his equine companion gain immense popularity after the intense encounter becomes a trend.</desc>
+    <category>Action</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/a510b955866769b4274a15f68db34e11.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/82b1bdf4732b9cb3fa4cf4f793abc0cf.jpg?width=700"/>
+    <credits><director>Larry Yang</director><actor>Jackie Chan (Lao Luo)</actor><actor>Haocun Liu (Xiaobao)</actor><actor>Kevin Guo (Lu Naihua)</actor><actor>Wu Jing</actor><actor>Rongguang Yu</actor><actor>Yu Xing</actor><actor>Andy On</actor><actor>Yueting Lang</actor></credits>
+    <rating><value>U/A-12</value></rating>
+  </programme>
+  <programme start="20261202083100 +0530" stop="20261202104600 +0530" channel="jtv3098">
+    <title>Beauty and the Beast</title>
+    <desc>An enchantress, disguised as an old beggar, curses a selfish prince to live as a beast. To break her spell, he must learn to love and be loved before the last petal of the rose falls.</desc>
+    <category>Children</category>
+    <language>Hindi</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/36fe61a8303b166b3d4597b983d09c4b.jpg?width=700"/>
+    <credits><director>Bill Condon</director><director>Stephen Chbosky</director><director>Evan Spiliotopoulos</director><actor>Emma Watson (Belle)</actor><actor>Dan Stevens (Beast)</actor><actor>Luke Evans (Gaston)</actor><actor>Kevin Kline (Maurice)</actor><actor>Josh Gad (LeFou)</actor><actor>Ewan McGregor (Lumière)</actor><actor>Gugu Mbatha-Raw (Plumette)</actor><actor>Audra McDonald (Madame Garderobe)</actor><actor>Ian McKellen (Cogsworth)</actor><actor>Emma Thompson (Mrs. Potts)</actor><actor>Stanley Tucci (Maestro Cadenza)</actor></credits>
+    <rating><value>U/A-12</value></rating>
+  </programme>
+  <programme start="20261202104600 +0530" stop="20261202125200 +0530" channel="jtv3098">
+    <title>The Water Horse: Legend of the Deep</title>
+    <desc>Young Angus Mac Morrow discovers a mysterious egg that grows up to be the Loch Ness monster. As they form a strong relationship, the boy's family refuses to believe in the creature's existence.</desc>
+    <category>Children</category>
+    <language>Hindi</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/0f3fe029374e52e26778cf1b79fea9c2.jpg?width=700"/>
+    <credits><actor>Emily Watson (Anne MacMorrow)</actor><actor>Alex Etel (Angus MacMorrow)</actor><actor>Ben Chaplin (Lewis Mowbray)</actor><actor>David Morrissey (Capt. Hamilton)</actor><actor>Brian Cox (Old Angus)</actor><actor>Priyanka Xi (Kirstie MacMorrow)</actor><actor>Marshall Napier (Sgt. Strunk)</actor><actor>Joel Tobeck (Sgt. Walker)</actor><actor>Erroll Shand (Lt. Wormsley)</actor><actor>Ian Harcourt (Jimmy McGarry)</actor><actor>William Johnson (Clyde)</actor><actor>Bruce Allpress (Jock McGowan)</actor><actor>Geraldine Brophy (Gracie)</actor></credits>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202120000 +0530" stop="20261202150000 +0530" channel="jtv3098">
-    <title>Movie</title>
-    <desc>Bringing the best in cinema.</desc>
-    <category>Drama</category>
+  <programme start="20261202125200 +0530" stop="20261202145600 +0530" channel="jtv3098">
+    <title>Thor: Love and Thunder</title>
+    <desc>Thor joins forces with King Valkyrie, Korg and his former girlfriend Jane Foster to battle Gorr the God Butcher, whose evil plans entail the extinction of the gods.</desc>
+    <category>Action</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/a510b955866769b4274a15f68db34e11.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/83c102faebb1f95690667d67baad0b01.jpg?width=700"/>
+    <credits><director>Taika Waititi</director><director>Jennifer Kaytin Robinson</director><actor>Chris Hemsworth (Thor)</actor><actor>Natalie Portman (Jane Foster/Mighty Thor)</actor><actor>Christian Bale (Gorr)</actor><actor>Tessa Thompson (King Valkyrie)</actor><actor>Taika Waititi (Korg/Old Kronan God)</actor><actor>Russell Crowe (Zeus)</actor><actor>Jaimie Alexander (Sif)</actor><actor>Chris Pratt (Peter Quill/Star-Lord)</actor><actor>Dave Bautista (Drax)</actor><actor>Karen Gillan (Nebula)</actor><actor>Pom Klementieff (Mantis)</actor><actor>Sean Gunn (Kraglin/On-Set Rocket)</actor><actor>Vin Diesel (Groot)</actor><actor>Bradley Cooper (Rocket)</actor></credits>
+    <rating><value>U/A-12</value></rating>
+  </programme>
+  <programme start="20261202145600 +0530" stop="20261202165000 +0530" channel="jtv3098">
+    <title>Rise Of The Apes Vinaash Ka Aarambh</title>
+    <desc>Caesar, a chimpanzee, has been with Will ever since he was little and with a new drug he is able to think and react like humans. When Caesar finds himself subjected to injustice, he decides to revolt.</desc>
+    <category>Science fiction</category>
+    <language>Hindi</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/a9b301e487fcb441276d4dce67d369d7.jpg?width=700"/>
+    <credits><director>Rupert Wyatt</director><actor>James Franco (Will Rodman)</actor><actor>Freida Pinto (Caroline Aranha)</actor><actor>John Lithgow (Charles Rodman)</actor><actor>Brian Cox (John Landon)</actor><actor>Tom Felton (Dodge Landon)</actor><actor>David Oyelowo (Steven Jacobs)</actor><actor>Andy Serkis (Caesar)</actor><actor>Tyler Labine (Robert Franklin)</actor><actor>Jamie Harris (Rodney)</actor><actor>David Hewlett (Hunsiker)</actor><actor>Ty Olsson (Chief John Hamil)</actor><actor>Madison Bell (Alice Hunsiker)</actor><actor>Makena Joy (Alice Hunsiker (Teen))</actor></credits>
+    <rating><value>U/A-12</value></rating>
+  </programme>
+  <programme start="20261202165000 +0530" stop="20261202184100 +0530" channel="jtv3098">
+    <title>The Last Airbender</title>
+    <desc>The Fire Nation wreaks havoc on the peaceful coexistence of Air, Water, Earth and Fire nations. A young successor Aang must master all four elements to bring an end to decades of destruction.</desc>
+    <category>Fantasy</category>
+    <language>Hindi</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/92c9a9e0245f6a42875c8beaffd6ea6b.jpg?width=700"/>
+    <credits><actor>Noah Ringer (Aang)</actor><actor>Dev Patel (Prince Zuko)</actor><actor>Nicola Peltz (Katara)</actor><actor>Jackson Rathbone (Sokka)</actor><actor>Shaun Toub (Uncle Iroh)</actor><actor>Aasif Mandvi (Commander Zhao)</actor><actor>Seychelle Gabriel (Princess Yue)</actor><actor>Cliff Curtis (Fire Lord Ozai)</actor><actor>j Joe Polito (First Nation Warrior)</actor></credits>
+    <rating><value>U/A-12</value></rating>
+  </programme>
+  <programme start="20261202184100 +0530" stop="20261202204500 +0530" channel="jtv3098">
+    <title>Men in Black: International</title>
+    <desc>Agent M, a probationary member of the MIB, teams up with Agent H and uncovers a sinister plot that reveals a traitor in the organisation aiding an alien invasion.</desc>
+    <category>Science fiction</category>
+    <language>Hindi</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/57a5c9dd02ead9489f1c56d5b13b68ed.jpg?width=700"/>
+    <credits><director>F. Gary Gray</director><director>Art Marcum</director><director>Matt Holloway</director><actor>Chris Hemsworth (Agent H)</actor><actor>Tessa Thompson (Agent M)</actor><actor>Kumail Nanjiani (Pawny)</actor><actor>Rebecca Ferguson (Riza)</actor><actor>Rafe Spall (Agent C)</actor><actor>Emma Thompson (Agent O)</actor><actor>Liam Neeson (Agent High T)</actor><actor>Laurent Bourgeois (Alien Twin)</actor><actor>Larry Bourgeois (Alien Twin)</actor><actor>Kayvan Novak (Vungus/Nasr/Bassam)</actor><actor>Spencer Wilding (Luca Brasi)</actor><actor>Marcy Harriell (Molly's Mom)</actor><actor>Inny Clemons (Molly's Dad)</actor><actor>Aaron Serotsky (Men in Black No. 1)</actor><actor>Mandeiya Flory (Young Molly)</actor><actor>Matthew Bates (FBI HR Guy)</actor><actor>Sartaj Garewal (CIA Recruiter)</actor><actor>Stephen Wight (Guy)</actor><actor>Brian Silliman (Cabbie)</actor><actor>John Sousa (Jimmy the Alien)</actor><actor>Jeff Kim (Lead MIB Agent)</actor><actor>Michael Adams (MIB Lead Interrogator)</actor><actor>Mike Capozzola (Veteran MIB Agent)</actor><actor>Annie Burkin (Nerlene)</actor><actor>Andrew Greenough (Freddie the Alien)</actor></credits>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202150000 +0530" stop="20261202180000 +0530" channel="jtv3098">
-    <title>Movie</title>
-    <desc>Bringing the best in cinema.</desc>
-    <category>Drama</category>
+  <programme start="20261202204500 +0530" stop="20261202230100 +0530" channel="jtv3098">
+    <title>Life of Pi</title>
+    <desc>After the freighter they're on sinks in a storm, a teenager and a Bengal tiger wind up on a small lifeboat together where they must learn to trust each other to survive.</desc>
+    <category>Adventure</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/a510b955866769b4274a15f68db34e11.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/8f295b5257a2adbfb5db5e83ec2bee20.jpg?width=700"/>
+    <credits><director>David Magee</director><actor>Suraj Sharma (Pi Patel)</actor><actor>Irrfan Khan (Adult Pi Patel)</actor><actor>Tabu (Gita Patel)</actor><actor>Rafe Spall (Writer)</actor><actor>Gérard Depardieu (Cook)</actor><actor>Adil Hussain (Santosh Patel)</actor><actor>Gautam Belur (Pi Age 5)</actor><actor>Ayush Tandon (Pi Age 11)</actor><actor>Vibish Sivakumar (Ravi Patel Age 18/19)</actor><actor>Ayan Khan (Ravi Patel Age 7)</actor><actor>Mohd Abbas Khaleeli (Ravi Patel Age 13/14)</actor><actor>James Saito (Older Insurance Investigator)</actor><actor>Jun Naito (Younger Insurance Investigator)</actor></credits>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202180000 +0530" stop="20261202210000 +0530" channel="jtv3098">
-    <title>Movie</title>
-    <desc>Bringing the best in cinema.</desc>
-    <category>Drama</category>
+  <programme start="20261202230100 +0530" stop="20261202235959 +0530" channel="jtv3098">
+    <title>The Wolverine</title>
+    <desc>After visiting Japan to meet a friend he rescued many years ago, Wolverine gets ensnared in a scheme involving a gangster and deviants.</desc>
+    <category>Action</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/a510b955866769b4274a15f68db34e11.jpg?width=700"/>
-    <rating><value>U</value></rating>
-  </programme>
-  <programme start="20261202210000 +0530" stop="20261202235959 +0530" channel="jtv3098">
-    <title>Movie</title>
-    <desc>Bringing the best in cinema.</desc>
-    <category>Drama</category>
-    <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/a510b955866769b4274a15f68db34e11.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/f62d876a2edd0a60187100d55905df04.jpg?width=700"/>
+    <credits><director>James Mangold</director><director>Scott Frank</director><director>Mark Bomback</director><director>Christopher McQuarrie</director><actor>Hugh Jackman (Logan/Wolverine)</actor><actor>Hiroyuki Sanada (Shingen Yashida)</actor><actor>Famke Janssen (Jean Grey)</actor><actor>Will Yun Lee (Kenuichio Harada)</actor><actor>Rila Fukushima (Yukio)</actor><actor>Tao Okamoto (Mariko)</actor><actor>Svetlana Khodchenkova (Viper)</actor><actor>Haruhiko Yamanouchi (Yashida)</actor><actor>Brian Tee (Noburo Mori)</actor><actor>Ken Yamamura (Young Yashida)</actor></credits>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261201000000 +0530" stop="20261201000600 +0530" channel="jtv3099">
@@ -306016,7 +306126,7 @@
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/ee4be080e3cb92d98976aa904c4956ac.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261201212400 +0530" stop="20261201224500 +0530" channel="jtv3146">
+  <programme start="20261201212400 +0530" stop="20261201222300 +0530" channel="jtv3146">
     <title>Spanish Women's Primera División Soccer</title>
     <desc>From Zubieta XXI Stadium in San Sebastian, Basque Country, Spain.</desc>
     <category>Soccer</category>
@@ -306024,7 +306134,23 @@
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/ee4be080e3cb92d98976aa904c4956ac.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261201224500 +0530" stop="20261201235959 +0530" channel="jtv3146">
+  <programme start="20261201222300 +0530" stop="20261201224500 +0530" channel="jtv3146">
+    <title>Spanish Women's Primera División Soccer</title>
+    <desc>From Zubieta XXI Stadium in San Sebastian, Basque Country, Spain.</desc>
+    <category>Soccer</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/ee4be080e3cb92d98976aa904c4956ac.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261201224500 +0530" stop="20261201232800 +0530" channel="jtv3146">
+    <title>Spanish Women's Primera División Soccer</title>
+    <desc>From La Palmera in San Isidro, Spain.</desc>
+    <category>Soccer</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/ee4be080e3cb92d98976aa904c4956ac.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261201232800 +0530" stop="20261201235959 +0530" channel="jtv3146">
     <title>Spanish Women's Primera División Soccer</title>
     <desc>From La Palmera in San Isidro, Spain.</desc>
     <category>Soccer</category>
@@ -341506,7 +341632,7 @@
     <credits><director>Jason Baumgardner</director><director>Galen Gilbert</director><director>Timothy Ratajczak</director><director>Zach Smith</director><actor>Taylor James</actor><actor>Billy Zane</actor><actor>Lindsay Wagner</actor><actor>Caitlin Leahy</actor><actor>Rutger Hauer</actor><actor>Jackson Rathbone</actor><actor>Frances Sholto-Douglas</actor><actor>Greg Kriek</actor></credits>
     <rating><value>U/A-12</value></rating>
   </programme>
-  <programme start="20261202033600 +0530" stop="20261202060000 +0530" channel="jtv3276">
+  <programme start="20261202033600 +0530" stop="20261202090000 +0530" channel="jtv3276">
     <title>Super Icyclone</title>
     <desc>A climatologist's anniversary celebrations are interrupted by a storm. When the scale of it threatens the lives of her family and the whole of North America, she must devise a plan to save everyone.</desc>
     <category>Action</category>
@@ -341514,14 +341640,6 @@
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/ced4cbe50d58831ecd8978239fd14af7.jpg?width=700"/>
     <credits><director>Andrew Cymek</director><actor>Brigitte Kingsley</actor><actor>Landy Cannon</actor><actor>Cory Lee</actor><actor>Sugith Varughese</actor></credits>
     <rating><value>U</value></rating>
-  </programme>
-  <programme start="20261202060000 +0530" stop="20261202090000 +0530" channel="jtv3276">
-    <title>Movie</title>
-    <desc>Bringing the best in cinema.</desc>
-    <category>Drama</category>
-    <language>English</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/c5de25a952069a98d2058f6d7ba2803c.jpg?width=700"/>
-    <rating><value>U/A-12</value></rating>
   </programme>
   <programme start="20261202090000 +0530" stop="20261202120000 +0530" channel="jtv3276">
     <title>Movie</title>
@@ -406429,7 +406547,7 @@
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/ee23bb5a1e43b7c9ec23806e4492e003.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261201103000 +0530" stop="20261201111500 +0530" channel="jtv3513">
+  <programme start="20261201103000 +0530" stop="20261201110000 +0530" channel="jtv3513">
     <title>Extraaa Innings</title>
     <desc>Experts discuss the varied facets of international cricket matches, including the strategies adopted by the teams and the mistakes made by them on the field, live.</desc>
     <category>Sports talk</category>
@@ -406437,7 +406555,15 @@
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/36526802f9dc46e625bede67834d8615.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261201111500 +0530" stop="20261201120000 +0530" channel="jtv3513">
+  <programme start="20261201110000 +0530" stop="20261201120000 +0530" channel="jtv3513">
+    <title>Extraaa Innings</title>
+    <desc>Experts discuss the varied facets of international cricket matches, including the strategies adopted by the teams and the mistakes made by them on the field, live.</desc>
+    <category>Sports talk</category>
+    <language>Tamil</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/36526802f9dc46e625bede67834d8615.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261201120000 +0530" stop="20261201123000 +0530" channel="jtv3513">
     <title>Test Cricket</title>
     <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
     <category>Cricket</category>
@@ -406445,12 +406571,12 @@
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/61ea879209b2ee682eeee346c89d7fc2.jpg?width=700"/>
     <rating><value>G</value></rating>
   </programme>
-  <programme start="20261201120000 +0530" stop="20261201130000 +0530" channel="jtv3513">
-    <title>UFC - Fight O'Clock</title>
-    <desc>UFC - Fight O'Clock</desc>
-    <category>Sports non-event</category>
+  <programme start="20261201123000 +0530" stop="20261201130000 +0530" channel="jtv3513">
+    <title>ACC Men's U19 Asia Cup</title>
+    <desc>Amateur cricket teams compete against each other to emerge victorious and win the coveted title of the ACC Under-19 Asia Cup.</desc>
+    <category>Cricket</category>
     <language>Tamil</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/b4600df81ab98f8e704f05b7ef4f1a8b.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/117d8ae19721dca9c383f8f1924c1ac8.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261201130000 +0530" stop="20261201133000 +0530" channel="jtv3513">
@@ -406461,15 +406587,15 @@
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/61ea879209b2ee682eeee346c89d7fc2.jpg?width=700"/>
     <rating><value>G</value></rating>
   </programme>
-  <programme start="20261201133000 +0530" stop="20261201143000 +0530" channel="jtv3513">
-    <title>ACC Men's U19 Asia Cup</title>
-    <desc>Amateur cricket teams compete against each other to emerge victorious and win the coveted title of the ACC Under-19 Asia Cup.</desc>
+  <programme start="20261201133000 +0530" stop="20261201140000 +0530" channel="jtv3513">
+    <title>Asia Cup Rising Stars Cricket Highlights</title>
+    <desc>Asia Cup Rising Stars Cricket Highlights</desc>
     <category>Cricket</category>
     <language>Tamil</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/117d8ae19721dca9c383f8f1924c1ac8.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/5b420c76266a2c72095523b4f22fb1cc.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261201143000 +0530" stop="20261201150000 +0530" channel="jtv3513">
+  <programme start="20261201140000 +0530" stop="20261201143000 +0530" channel="jtv3513">
     <title>Test Cricket</title>
     <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
     <category>Cricket</category>
@@ -406477,13 +406603,21 @@
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/61ea879209b2ee682eeee346c89d7fc2.jpg?width=700"/>
     <rating><value>G</value></rating>
   </programme>
-  <programme start="20261201150000 +0530" stop="20261201153000 +0530" channel="jtv3513">
-    <title>Asia Cup Rising Stars Cricket Highlights</title>
-    <desc>Asia Cup Rising Stars Cricket Highlights</desc>
+  <programme start="20261201143000 +0530" stop="20261201150000 +0530" channel="jtv3513">
+    <title>ACC Men's U19 Asia Cup</title>
+    <desc>Amateur cricket teams compete against each other to emerge victorious and win the coveted title of the ACC Under-19 Asia Cup.</desc>
     <category>Cricket</category>
     <language>Tamil</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/5b420c76266a2c72095523b4f22fb1cc.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/117d8ae19721dca9c383f8f1924c1ac8.jpg?width=700"/>
     <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261201150000 +0530" stop="20261201153000 +0530" channel="jtv3513">
+    <title>Test Cricket</title>
+    <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
+    <category>Cricket</category>
+    <language>Tamil</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/61ea879209b2ee682eeee346c89d7fc2.jpg?width=700"/>
+    <rating><value>G</value></rating>
   </programme>
   <programme start="20261201153000 +0530" stop="20261201163000 +0530" channel="jtv3513">
     <title>UFC 334: Gane vs. Hokit</title>
@@ -406872,7 +407006,7 @@
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/ee23bb5a1e43b7c9ec23806e4492e003.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261201103000 +0530" stop="20261201111500 +0530" channel="jtv3514">
+  <programme start="20261201103000 +0530" stop="20261201110000 +0530" channel="jtv3514">
     <title>Extraaa Innings</title>
     <desc>Experts discuss the varied facets of international cricket matches, including the strategies adopted by the teams and the mistakes made by them on the field, live.</desc>
     <category>Sports talk</category>
@@ -406880,7 +407014,15 @@
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/36526802f9dc46e625bede67834d8615.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261201111500 +0530" stop="20261201120000 +0530" channel="jtv3514">
+  <programme start="20261201110000 +0530" stop="20261201120000 +0530" channel="jtv3514">
+    <title>Extraaa Innings</title>
+    <desc>Experts discuss the varied facets of international cricket matches, including the strategies adopted by the teams and the mistakes made by them on the field, live.</desc>
+    <category>Sports talk</category>
+    <language>Tamil</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/36526802f9dc46e625bede67834d8615.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261201120000 +0530" stop="20261201123000 +0530" channel="jtv3514">
     <title>Test Cricket</title>
     <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
     <category>Cricket</category>
@@ -406888,12 +407030,12 @@
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/61ea879209b2ee682eeee346c89d7fc2.jpg?width=700"/>
     <rating><value>G</value></rating>
   </programme>
-  <programme start="20261201120000 +0530" stop="20261201130000 +0530" channel="jtv3514">
-    <title>UFC - Fight O'Clock</title>
-    <desc>UFC - Fight O'Clock</desc>
-    <category>Sports non-event</category>
+  <programme start="20261201123000 +0530" stop="20261201130000 +0530" channel="jtv3514">
+    <title>ACC Men's U19 Asia Cup</title>
+    <desc>Amateur cricket teams compete against each other to emerge victorious and win the coveted title of the ACC Under-19 Asia Cup.</desc>
+    <category>Cricket</category>
     <language>Tamil</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/b4600df81ab98f8e704f05b7ef4f1a8b.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/117d8ae19721dca9c383f8f1924c1ac8.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261201130000 +0530" stop="20261201133000 +0530" channel="jtv3514">
@@ -406904,15 +407046,15 @@
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/61ea879209b2ee682eeee346c89d7fc2.jpg?width=700"/>
     <rating><value>G</value></rating>
   </programme>
-  <programme start="20261201133000 +0530" stop="20261201143000 +0530" channel="jtv3514">
-    <title>ACC Men's U19 Asia Cup</title>
-    <desc>Amateur cricket teams compete against each other to emerge victorious and win the coveted title of the ACC Under-19 Asia Cup.</desc>
+  <programme start="20261201133000 +0530" stop="20261201140000 +0530" channel="jtv3514">
+    <title>Asia Cup Rising Stars Cricket Highlights</title>
+    <desc>Asia Cup Rising Stars Cricket Highlights</desc>
     <category>Cricket</category>
     <language>Tamil</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/117d8ae19721dca9c383f8f1924c1ac8.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/5b420c76266a2c72095523b4f22fb1cc.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261201143000 +0530" stop="20261201150000 +0530" channel="jtv3514">
+  <programme start="20261201140000 +0530" stop="20261201143000 +0530" channel="jtv3514">
     <title>Test Cricket</title>
     <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
     <category>Cricket</category>
@@ -406920,13 +407062,21 @@
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/61ea879209b2ee682eeee346c89d7fc2.jpg?width=700"/>
     <rating><value>G</value></rating>
   </programme>
-  <programme start="20261201150000 +0530" stop="20261201153000 +0530" channel="jtv3514">
-    <title>Asia Cup Rising Stars Cricket Highlights</title>
-    <desc>Asia Cup Rising Stars Cricket Highlights</desc>
+  <programme start="20261201143000 +0530" stop="20261201150000 +0530" channel="jtv3514">
+    <title>ACC Men's U19 Asia Cup</title>
+    <desc>Amateur cricket teams compete against each other to emerge victorious and win the coveted title of the ACC Under-19 Asia Cup.</desc>
     <category>Cricket</category>
     <language>Tamil</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/5b420c76266a2c72095523b4f22fb1cc.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/117d8ae19721dca9c383f8f1924c1ac8.jpg?width=700"/>
     <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261201150000 +0530" stop="20261201153000 +0530" channel="jtv3514">
+    <title>Test Cricket</title>
+    <desc>Professional cricket teams from around the world compete against each other to emerge victorious in various Test matches.</desc>
+    <category>Cricket</category>
+    <language>Tamil</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/61ea879209b2ee682eeee346c89d7fc2.jpg?width=700"/>
+    <rating><value>G</value></rating>
   </programme>
   <programme start="20261201153000 +0530" stop="20261201163000 +0530" channel="jtv3514">
     <title>UFC 334: Gane vs. Hokit</title>
@@ -430329,7 +430479,7 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3481dd9ac4e5379d69e301fd22d830f6.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261201111500 +0530" stop="20261201153000 +0530" channel="jtv3553">
+  <programme start="20261201111500 +0530" stop="20261201152400 +0530" channel="jtv3553">
     <title>Dani Hoyo</title>
     <desc>Dani Hoyo</desc>
     <category>Sports non-event</category>
@@ -430337,60 +430487,259 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3481dd9ac4e5379d69e301fd22d830f6.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261201153000 +0530" stop="20261201193000 +0530" channel="jtv3553">
-    <title>Padel Time TV HD</title>
-    <desc>Padel Time TV HD</desc>
+  <programme start="20261201152400 +0530" stop="20261201162800 +0530" channel="jtv3553">
+    <title>Agustin Tapia: Hacia La Cima</title>
+    <desc>Agustin Tapia: Hacia La Cima</desc>
+    <category>Documentary</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3481dd9ac4e5379d69e301fd22d830f6.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261201162800 +0530" stop="20261201170600 +0530" channel="jtv3553">
+    <title>Padelable - Why Belasteguin Was My Toughest Opponent</title>
+    <desc>Padelable - Why Belasteguin Was My Toughest Opponent</desc>
+    <category>Sports non-event</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3481dd9ac4e5379d69e301fd22d830f6.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261201170600 +0530" stop="20261201174800 +0530" channel="jtv3553">
+    <title>Padelable - Playing For A Spot In The World Cup Qualification In Madrid</title>
+    <desc>The host documents the Netherlands men's padel team competing in the 2026 FIP World Cup European Qualifiers in Madrid, Spain.</desc>
+    <category>Sports non-event</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3481dd9ac4e5379d69e301fd22d830f6.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261201174800 +0530" stop="20261201182000 +0530" channel="jtv3553">
+    <title>Defending - Mauri Andrini</title>
+    <desc>Defending - Mauri Andrini</desc>
     <category>Special</category>
     <language>English</language>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3481dd9ac4e5379d69e301fd22d830f6.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261201193000 +0530" stop="20261201233000 +0530" channel="jtv3553">
-    <title>Padel Time TV HD</title>
-    <desc>Padel Time TV HD</desc>
+  <programme start="20261201182000 +0530" stop="20261201183400 +0530" channel="jtv3553">
+    <title>Smash - Mauri Andrini</title>
+    <desc>Smash - Mauri Andrini</desc>
     <category>Special</category>
     <language>English</language>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3481dd9ac4e5379d69e301fd22d830f6.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261201233000 +0530" stop="20261201235959 +0530" channel="jtv3553">
-    <title>Padel Time TV HD</title>
-    <desc>Padel Time TV HD</desc>
+  <programme start="20261201183400 +0530" stop="20261201190700 +0530" channel="jtv3553">
+    <title>Smash - Mauri Andrini</title>
+    <desc>Smash - Mauri Andrini</desc>
     <category>Special</category>
     <language>English</language>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3481dd9ac4e5379d69e301fd22d830f6.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202000000 +0530" stop="20261202033000 +0530" channel="jtv3553">
-    <title>Padel Time TV HD</title>
-    <desc>Padel Time TV HD</desc>
+  <programme start="20261201190700 +0530" stop="20261201223200 +0530" channel="jtv3553">
+    <title>Premier Padel Tennis</title>
+    <desc>Professional padel players compete in various prestigious tournaments as part of the Premier Padel, an international paddle tennis circuit.</desc>
+    <category>Racquet</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/7f08f993bc44dcff7f850ac7521f02a3.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261201223200 +0530" stop="20261201230000 +0530" channel="jtv3553">
+    <title>Martin Di Nenno - Farewell with Tello at the Premier Padel Malaga</title>
+    <desc>Martin Di Nenno - Farewell with Tello at the Premier Padel Malaga</desc>
+    <category>Series</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3481dd9ac4e5379d69e301fd22d830f6.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261201230000 +0530" stop="20261201232700 +0530" channel="jtv3553">
+    <title>Martin Di Nenno - P1 Tarragona Premier Padel</title>
+    <desc>Martin Di Nenno - P1 Tarragona Premier Padel</desc>
     <category>Special</category>
     <language>English</language>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3481dd9ac4e5379d69e301fd22d830f6.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202033000 +0530" stop="20261202073000 +0530" channel="jtv3553">
-    <title>Padel Time TV HD</title>
-    <desc>Padel Time TV HD</desc>
+  <programme start="20261201232700 +0530" stop="20261201233500 +0530" channel="jtv3553">
+    <title>Padel Time TV</title>
+    <desc>Padel Time TV</desc>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3481dd9ac4e5379d69e301fd22d830f6.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261201233500 +0530" stop="20261201235200 +0530" channel="jtv3553">
+    <title>Premier Padel</title>
+    <desc>Elite players compete in high-energy matches showcasing skill, strategy and athleticism in Premier Padel's thrilling tournament action.</desc>
+    <category>Tennis</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3d76b9b75894364068642890d1517509.jpg?width=700"/>
+    <episode-num system="onscreen">1</episode-num>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261201235200 +0530" stop="20261201235959 +0530" channel="jtv3553">
+    <title>Premier Padel</title>
+    <desc>Elite players compete in high-energy matches showcasing skill, strategy and athleticism in Premier Padel's thrilling tournament action.</desc>
+    <category>Tennis</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3d76b9b75894364068642890d1517509.jpg?width=700"/>
+    <episode-num system="onscreen">2</episode-num>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202000000 +0530" stop="20261202002300 +0530" channel="jtv3553">
+    <title>Premier Padel</title>
+    <desc>Elite players compete in high-energy matches showcasing skill, strategy and athleticism in Premier Padel's thrilling tournament action.</desc>
+    <category>Tennis</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3d76b9b75894364068642890d1517509.jpg?width=700"/>
+    <episode-num system="onscreen">2</episode-num>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202002300 +0530" stop="20261202023600 +0530" channel="jtv3553">
+    <title>Padel Tennis</title>
+    <desc>Professional athletes compete against each other in a series of padel tennis tournaments, with the aim of winning the esteemed title.</desc>
+    <category>Racquet</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/c99fe73c74fa35a1b6d3c025c78c81d6.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202023600 +0530" stop="20261202044400 +0530" channel="jtv3553">
+    <title>Pro Padel League</title>
+    <desc>Coverage of the North American padel tennis league.</desc>
+    <category>Racquet</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/e445b3a0547fe7bccbd52bf9adf3454f.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202044400 +0530" stop="20261202052600 +0530" channel="jtv3553">
+    <title>Inside Premier Padel with Rodrigo Ovide</title>
+    <desc>Inside Premier Padel with Rodrigo Ovide</desc>
+    <category>Documentary</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/103af759c46c9b0086f2287c99262339.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202052600 +0530" stop="20261202053800 +0530" channel="jtv3553">
+    <title>Padel Tactics</title>
+    <desc>Padel Tactics</desc>
+    <category>Series</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3481dd9ac4e5379d69e301fd22d830f6.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202053800 +0530" stop="20261202060400 +0530" channel="jtv3553">
+    <title>Martin Di Nenno - First semi-final with Tello</title>
+    <desc>Martin Di Nenno - First semi-final with Tello</desc>
+    <category>Series</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/918b02c86782bd4dccf7c48f079a658e.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202060400 +0530" stop="20261202062100 +0530" channel="jtv3553">
+    <title>Pro Padel League</title>
+    <desc>The Pro Padel League, the first professional padel league, launches a top-level team competition in the fastest growing sport in the world.</desc>
+    <category>Classic sport event</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/6b5d4770d70afed85bb6bdbfa081d970.jpg?width=700"/>
+    <episode-num system="onscreen">1</episode-num>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202062100 +0530" stop="20261202065300 +0530" channel="jtv3553">
+    <title>Martin Di Nenno - P1 Tarragona Premier Padel</title>
+    <desc>Martin Di Nenno - P1 Tarragona Premier Padel</desc>
     <category>Special</category>
     <language>English</language>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3481dd9ac4e5379d69e301fd22d830f6.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202073000 +0530" stop="20261202113000 +0530" channel="jtv3553">
-    <title>Padel Time TV HD</title>
-    <desc>Padel Time TV HD</desc>
-    <category>Special</category>
+  <programme start="20261202065300 +0530" stop="20261202083700 +0530" channel="jtv3553">
+    <title>Padel Time TV</title>
+    <desc>Padel Time TV</desc>
     <language>English</language>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3481dd9ac4e5379d69e301fd22d830f6.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202113000 +0530" stop="20261202153000 +0530" channel="jtv3553">
-    <title>Padel Time TV HD</title>
-    <desc>Padel Time TV HD</desc>
-    <category>Special</category>
+  <programme start="20261202083700 +0530" stop="20261202084400 +0530" channel="jtv3553">
+    <title>Bullpadel Show 06 Highlights</title>
+    <desc>Bullpadel Show 06 Highlights</desc>
+    <category>Racquet</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/550c68c2f4d8b456254aa3a8fe74c504.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202084400 +0530" stop="20261202092300 +0530" channel="jtv3553">
+    <title>A Day With</title>
+    <desc>A Day With</desc>
+    <category>Sports non-event</category>
     <language>English</language>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3481dd9ac4e5379d69e301fd22d830f6.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202092300 +0530" stop="20261202092900 +0530" channel="jtv3553">
+    <title>Alix Collombon: Beyond the Glass</title>
+    <desc>Alix Collombon: Beyond the Glass</desc>
+    <category>Documentary</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/71ec143b38bd08b2cebec29f681e4c41.jpg?width=700"/>
+    <episode-num system="onscreen">1</episode-num>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202092900 +0530" stop="20261202093400 +0530" channel="jtv3553">
+    <title>Alix Collombon: Beyond the Glass</title>
+    <desc>Alix Collombon: Beyond the Glass</desc>
+    <category>Documentary</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/71ec143b38bd08b2cebec29f681e4c41.jpg?width=700"/>
+    <episode-num system="onscreen">2</episode-num>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202093400 +0530" stop="20261202094400 +0530" channel="jtv3553">
+    <title>Alix Collombon: Beyond the Glass</title>
+    <desc>Alix Collombon: Beyond the Glass</desc>
+    <category>Documentary</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/71ec143b38bd08b2cebec29f681e4c41.jpg?width=700"/>
+    <episode-num system="onscreen">3</episode-num>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202094400 +0530" stop="20261202095000 +0530" channel="jtv3553">
+    <title>Alix Collombon: Beyond the Glass</title>
+    <desc>Alix Collombon: Beyond the Glass</desc>
+    <category>Documentary</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/71ec143b38bd08b2cebec29f681e4c41.jpg?width=700"/>
+    <episode-num system="onscreen">4</episode-num>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202095000 +0530" stop="20261202095700 +0530" channel="jtv3553">
+    <title>Alix Collombon: Beyond the Glass</title>
+    <desc>Alix Collombon: Beyond the Glass</desc>
+    <category>Documentary</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/71ec143b38bd08b2cebec29f681e4c41.jpg?width=700"/>
+    <episode-num system="onscreen">5</episode-num>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202095700 +0530" stop="20261202102700 +0530" channel="jtv3553">
+    <title>Inside The Life Of Louise Bahurel</title>
+    <desc>Inside The Life Of Louise Bahurel</desc>
+    <category>Sports non-event</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3481dd9ac4e5379d69e301fd22d830f6.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202102700 +0530" stop="20261202120200 +0530" channel="jtv3553">
+    <title>Pro Padel League</title>
+    <desc>Coverage of the North American padel tennis league.</desc>
+    <category>Racquet</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/e445b3a0547fe7bccbd52bf9adf3454f.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202120200 +0530" stop="20261202153000 +0530" channel="jtv3553">
+    <title>To Be Announced</title>
+    <desc>Programming to be announced.</desc>
+    <category>Special</category>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/e3a563fbcb1780abcbe387eb60f9353c.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202153000 +0530" stop="20261202193000 +0530" channel="jtv3553">
@@ -442378,7 +442727,7 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/2b856fb555ebe75ce81c2928c139333e.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202173700 +0530" stop="20261202175900 +0530" channel="jtv3587">
+  <programme start="20261202173700 +0530" stop="20261202182100 +0530" channel="jtv3587">
     <title>Super Stand Up</title>
     <desc>Super Stand Up</desc>
     <category>Educational</category>
@@ -442387,12 +442736,12 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <episode-num system="onscreen">2</episode-num>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202175900 +0530" stop="20261202182700 +0530" channel="jtv3587">
-    <title>Aadat</title>
-    <desc>Aadat</desc>
+  <programme start="20261202182100 +0530" stop="20261202182700 +0530" channel="jtv3587">
+    <title>Golpapdi</title>
+    <desc>Golpapdi</desc>
     <category>Drama</category>
     <language>Gujarati</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/1f5fe6a19db12cdebc48cdf4c689455c.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/f09099049f8729091ea96b1cb12d04c7.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202182700 +0530" stop="20261202191500 +0530" channel="jtv3587">
@@ -461094,7 +461443,7 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <credits><actor>Kartikeya Gummakonda (Devadas)</actor><actor>Neha Solanki (Suvasana)</actor><actor>Ravi Kishan (Jayram (John Wick))</actor><actor>Ajay (Seshu)</actor><actor>Rao Ramesh (Kshunaakar Rao)</actor><actor>Pragathi (Mamatha)</actor><actor>Satya Prakash (Ramdas)</actor><actor>Roll Rida (Kishore)</actor><actor>Ali (Dr. Nadiridinna)</actor><actor>Raghu Kumar Karumanchi (Ammudam)</actor><actor>Krishna Murali Posani</actor></credits>
     <rating><value>U/A-13</value></rating>
   </programme>
-  <programme start="20261201163000 +0530" stop="20261201172800 +0530" channel="jtv3629">
+  <programme start="20261201163000 +0530" stop="20261201182800 +0530" channel="jtv3629">
     <title>Om Bheem Bush</title>
     <desc>Three scientists arrive at a village in search of a treasure. However, things take a turn when they explore a haunted palace and discover black magic.</desc>
     <category>Dark comedy</category>
@@ -461103,7 +461452,7 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <credits><actor>Preity Mukhundhan (Jalaja)</actor><actor>Sree Vishnu (Krishnakanth "Krish" Gundagani/ Madhana Manoharudu / Madhana Manoharudu)</actor><actor>Priyadarshi Pulikonda (Vinay Gummadi)</actor><actor>Rahul Ramakrishna (Madhav Relangi)</actor><actor>Ayesha Khan (Ratthalu)</actor><actor>Kamakshi Bhaskarla (Neha Sharma)</actor><actor>Srikanth Iyengar (Principal Ranjith Vinukonda)</actor></credits>
     <rating><value>U/A-13</value></rating>
   </programme>
-  <programme start="20261201172800 +0530" stop="20261201195700 +0530" channel="jtv3629">
+  <programme start="20261201182800 +0530" stop="20261201195700 +0530" channel="jtv3629">
     <title>Rudrangi</title>
     <desc>Bheem Rao Deshmukh, a tyrant who oppresses his people, is drawn to a beautiful woman named Rudrangi and desires physical contact with her. In order to satisfy his obsession, he terrorises her village.</desc>
     <category>Action</category>
@@ -477368,10 +477717,13 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261201213000 +0530" stop="20261201223000 +0530" channel="jtv443">
-    <title>Asianet HD</title>
-    <desc>Asianet HD</desc>
-    <language>English</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/eef5c21ec6d4a352ae40b143b7e9da3b.jpg?width=700"/>
+    <title>Bigg Boss</title>
+    <desc>Contestants from different backgrounds live under the same roof and compete against each other by diligently completing various tasks to win the grand prize.</desc>
+    <category>Reality</category>
+    <language>Malayalam</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/e7d538917a9998b66099279f797bdc16.jpg?width=700"/>
+    <credits><actor>Mohanlal</actor></credits>
+    <episode-num system="onscreen">87</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261201223000 +0530" stop="20261201230000 +0530" channel="jtv443">
@@ -477467,10 +477819,13 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202120000 +0530" stop="20261202130000 +0530" channel="jtv443">
-    <title>Asianet HD</title>
-    <desc>Asianet HD</desc>
-    <language>English</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/eef5c21ec6d4a352ae40b143b7e9da3b.jpg?width=700"/>
+    <title>Bigg Boss</title>
+    <desc>Contestants from different backgrounds live under the same roof and compete against each other by diligently completing various tasks to win the grand prize.</desc>
+    <category>Reality</category>
+    <language>Malayalam</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/e7d538917a9998b66099279f797bdc16.jpg?width=700"/>
+    <credits><actor>Mohanlal</actor></credits>
+    <episode-num system="onscreen">87</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202130000 +0530" stop="20261202133000 +0530" channel="jtv443">
@@ -477662,10 +478017,13 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202213000 +0530" stop="20261202223000 +0530" channel="jtv443">
-    <title>Asianet HD</title>
-    <desc>Asianet HD</desc>
-    <language>English</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/eef5c21ec6d4a352ae40b143b7e9da3b.jpg?width=700"/>
+    <title>Bigg Boss</title>
+    <desc>Contestants from different backgrounds live under the same roof and compete against each other by diligently completing various tasks to win the grand prize.</desc>
+    <category>Reality</category>
+    <language>Malayalam</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/e7d538917a9998b66099279f797bdc16.jpg?width=700"/>
+    <credits><actor>Mohanlal</actor></credits>
+    <episode-num system="onscreen">88</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202223000 +0530" stop="20261202230000 +0530" channel="jtv443">
@@ -510473,89 +510831,23 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/4823c83eab0c929fb86ea8560c3605f5.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202000000 +0530" stop="20261202001500 +0530" channel="jtv520">
-    <title>In Depth</title>
-    <desc>The host sheds light on the latest updates related to a variety of important topics, ranging from society to politics and from technology to nature, discussing them in depth.</desc>
+  <programme start="20261202000000 +0530" stop="20261202003000 +0530" channel="jtv520">
+    <title>Sansad TV Special</title>
+    <desc>The host has a conversation with various experts from multiple fields of work regarding the latest news stories and developments around the country.</desc>
     <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/a4d822fc635db4f502a6af1a94051f31.jpg?width=700"/>
-    <credits><actor>Kriti Mishra</actor></credits>
-    <rating><value>U</value></rating>
-  </programme>
-  <programme start="20261202001500 +0530" stop="20261202003000 +0530" channel="jtv520">
-    <title>Sansad TV Special</title>
-    <desc>The host engages in a conversation with politician Amit Shah to learn about the challenges he faced in 20 years as a home minister.</desc>
-    <category>Nature</category>
-    <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/5f236951c1fe793c362fe1ee76226178.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/1e503c0823e8467014394fcab8421d4d.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202003000 +0530" stop="20261202010000 +0530" channel="jtv520">
-    <title>Perspective</title>
-    <desc>The host invites prominent individuals from different fields to share interesting insights into their careers, achievements and professional journeys.</desc>
+    <title>Deep Inside</title>
+    <desc>Deep Inside</desc>
     <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/202aa84cd2eae1ee9ec8295bd0339273.jpg?width=700"/>
-    <credits><actor>Stuart Norval</actor></credits>
-    <rating><value>TVG</value></rating>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/4823c83eab0c929fb86ea8560c3605f5.jpg?width=700"/>
+    <rating><value>U</value></rating>
   </programme>
   <programme start="20261202010000 +0530" stop="20261202013000 +0530" channel="jtv520">
-    <title>Likhawat</title>
-    <desc>The host invites a panel of South Asian creators and storytellers to discuss their creative process, writing style and inspirations.</desc>
-    <category>Talk</category>
-    <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/6043192d772619242a889953f19e8a95.jpg?width=700"/>
-    <rating><value>U</value></rating>
-  </programme>
-  <programme start="20261202013000 +0530" stop="20261202020000 +0530" channel="jtv520">
-    <title>National Security Services</title>
-    <desc>The host provides a detailed insight into the various national security service organisations that ensure security of the country.</desc>
-    <category>News</category>
-    <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/4b019acf78028b5c3056d0f4927e6b6a.jpg?width=700"/>
-    <rating><value>U</value></rating>
-  </programme>
-  <programme start="20261202020000 +0530" stop="20261202023000 +0530" channel="jtv520">
-    <title>Sansad TV Special</title>
-    <desc>The host engages in a conversation with politician Amit Shah to learn about the challenges he faced in 20 years as a home minister.</desc>
-    <category>Nature</category>
-    <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/5f236951c1fe793c362fe1ee76226178.jpg?width=700"/>
-    <rating><value>U</value></rating>
-  </programme>
-  <programme start="20261202023000 +0530" stop="20261202030000 +0530" channel="jtv520">
-    <title>Seeking Direct</title>
-    <desc>The host welcomes experts from various fields to discuss current national issues, who share insights on topics affecting the nation's growth and development.</desc>
-    <category>News</category>
-    <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/c7de944caa7cba21cc61e16be0936bf3.jpg?width=700"/>
-    <rating><value>U</value></rating>
-  </programme>
-  <programme start="20261202030000 +0530" stop="20261202031500 +0530" channel="jtv520">
-    <title>Sansad TV Special</title>
-    <desc>The host engages in a conversation with politician Amit Shah to learn about the challenges he faced in 20 years as a home minister.</desc>
-    <category>Nature</category>
-    <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/5f236951c1fe793c362fe1ee76226178.jpg?width=700"/>
-    <rating><value>U</value></rating>
-  </programme>
-  <programme start="20261202031500 +0530" stop="20261202033000 +0530" channel="jtv520">
-    <title>Sansad TV Special</title>
-    <desc>The host engages in a conversation with politician Amit Shah to learn about the challenges he faced in 20 years as a home minister.</desc>
-    <category>Nature</category>
-    <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/5f236951c1fe793c362fe1ee76226178.jpg?width=700"/>
-    <rating><value>U</value></rating>
-  </programme>
-  <programme start="20261202033000 +0530" stop="20261202034500 +0530" channel="jtv520">
-    <title>National Security Services</title>
-    <desc>The host provides a detailed insight into the various national security service organisations that ensure security of the country.</desc>
-    <category>News</category>
-    <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/4b019acf78028b5c3056d0f4927e6b6a.jpg?width=700"/>
-    <rating><value>U</value></rating>
-  </programme>
-  <programme start="20261202034500 +0530" stop="20261202040000 +0530" channel="jtv520">
     <title>In Depth</title>
     <desc>The host sheds light on the latest updates related to a variety of important topics, ranging from society to politics and from technology to nature, discussing them in depth.</desc>
     <category>News</category>
@@ -510564,36 +510856,68 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <credits><actor>Kriti Mishra</actor></credits>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202040000 +0530" stop="20261202043000 +0530" channel="jtv520">
-    <title>Likhawat</title>
-    <desc>The host invites a panel of South Asian creators and storytellers to discuss their creative process, writing style and inspirations.</desc>
-    <category>Talk</category>
+  <programme start="20261202013000 +0530" stop="20261202020000 +0530" channel="jtv520">
+    <title>Viksit Bharat @2047</title>
+    <desc>The host presents an extensive and comprehensive report on the various developmental and economic plans that are expected to take place by the year 2047.</desc>
+    <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/6043192d772619242a889953f19e8a95.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/ea2f7424648a6e8a253d38ab4fcf985a.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202020000 +0530" stop="20261202023000 +0530" channel="jtv520">
+    <title>Sarokaar</title>
+    <desc>The host presents information about the social, economic and political issues of the day and provides updates on current events.</desc>
+    <category>News</category>
+    <language>Hindi</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/17a64aead99dc99f20e3ee97df74c8fc.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202023000 +0530" stop="20261202030000 +0530" channel="jtv520">
+    <title>Documentary</title>
+    <desc>Bringing the best in television.</desc>
+    <category>Entertainment</category>
+    <language>Hindi</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/b3e19aa3486013525281cf2ba8c037c7.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202030000 +0530" stop="20261202033000 +0530" channel="jtv520">
+    <title>Yoddha</title>
+    <desc>The host shares inspiring stories of the Indian Armed Forces, highlighting their immense courage and dedication during the call of duty.</desc>
+    <category>News</category>
+    <language>Hindi</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/c98904e1280ab66551c7935f82ec5875.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202033000 +0530" stop="20261202040000 +0530" channel="jtv520">
+    <title>Explained AI</title>
+    <desc>The host engages in insightful discussions with experts about a wide variety of topics related to AI, including its applications, potential impacts and societal implications.</desc>
+    <category>Interview</category>
+    <language>Hindi</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/c286bed8952c5170c8a14fa011ac72b6.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202040000 +0530" stop="20261202043000 +0530" channel="jtv520">
+    <title>Samvidhaan Aur Sansodhan</title>
+    <desc>The host discusses the Indian Constitution with experts, highlighting key amendments and the legal evolution that ensures the document remains relevant to the nation's changing needs.</desc>
+    <category>Science</category>
+    <language>Hindi</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3ce0ff68c96b3cf4e3e7775f1a296013.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202043000 +0530" stop="20261202050000 +0530" channel="jtv520">
-    <title>Unique Polling Station</title>
-    <desc>The host explores unique polling stations across India, sharing insights and informative stories on their role in strengthening democracy and enhancing voter participation.</desc>
+    <title>Kalp Viriksh</title>
+    <desc>A religious expert addresses the viewers and delivers a discourse on the teachings from the Hindu scriptures in a detailed manner.</desc>
+    <category>Religious</category>
+    <language>Hindi</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/fcd34688c6a8248543a526ed81b7ce38.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202050000 +0530" stop="20261202053000 +0530" channel="jtv520">
+    <title>Sanskriti Yatra</title>
+    <desc>The host delves into India's vibrant culture, from its diverse religions and philosophies to its rich art and literature highlighting the country's heritage.</desc>
     <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3bf643c11c22e4cc05b8c93f4ab95fc4.jpg?width=700"/>
-    <rating><value>U</value></rating>
-  </programme>
-  <programme start="20261202050000 +0530" stop="20261202051500 +0530" channel="jtv520">
-    <title>Sansad TV Special</title>
-    <desc>The host engages in a conversation with politician Amit Shah to learn about the challenges he faced in 20 years as a home minister.</desc>
-    <category>Nature</category>
-    <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/5f236951c1fe793c362fe1ee76226178.jpg?width=700"/>
-    <rating><value>U</value></rating>
-  </programme>
-  <programme start="20261202051500 +0530" stop="20261202053000 +0530" channel="jtv520">
-    <title>Samvaad</title>
-    <desc>The host engages in a conversation with eminent personalities, who provide insight into the personal life and professional achievements.</desc>
-    <category>Interview</category>
-    <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/1ee43649f31347b566b2dbace405438f.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/e965b55b283fe7956c0bdfc518b5b48d.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202053000 +0530" stop="20261202060000 +0530" channel="jtv520">
@@ -511375,78 +511699,47 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202000000 +0530" stop="20261202003000 +0530" channel="jtv522">
-    <title>Question Hour</title>
-    <desc>A talk show wherein viewers can put forth their queries while the panel tries to answer them to the best of their ability.</desc>
-    <category>Politics</category>
+    <title>Sansad TV Special</title>
+    <desc>The host has a conversation with various experts from multiple fields of work regarding the latest news stories and developments around the country.</desc>
+    <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/a09a4aa4702fe2a5b32fda34a756270a.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/1e503c0823e8467014394fcab8421d4d.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202003000 +0530" stop="20261202010000 +0530" channel="jtv522">
-    <title>House Highlights</title>
-    <desc>The host sheds light on the latest news stories, updates and developments pertaining to the daily proceedings in the Lok Sabha and the Rajya Sabha.</desc>
+    <title>Deep Inside</title>
+    <desc>Deep Inside</desc>
     <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3f1f60734d9b7e116ffcdf526f03027e.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/ee5406d8db19a1a154cbbff9634e5f1f.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202010000 +0530" stop="20261202013000 +0530" channel="jtv522">
-    <title>National Security Services</title>
-    <desc>The host provides a detailed insight into the various national security service organisations that ensure security of the country.</desc>
+    <title>In Depth</title>
+    <desc>The host sheds light on the latest updates related to a variety of important topics, ranging from society to politics and from technology to nature, discussing them in depth.</desc>
     <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/4b019acf78028b5c3056d0f4927e6b6a.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/a4d822fc635db4f502a6af1a94051f31.jpg?width=700"/>
+    <credits><actor>Kriti Mishra</actor></credits>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202013000 +0530" stop="20261202020000 +0530" channel="jtv522">
-    <title>Hum Bharat Ke Log</title>
-    <desc>The host presents a detailed analysis of the latest developments and events in the country's political sphere and provides important updates.</desc>
+    <title>Viksit Bharat @2047</title>
+    <desc>The host presents an extensive and comprehensive report on the various developmental and economic plans that are expected to take place by the year 2047.</desc>
     <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/b2d7ffcac89a38340c1750e9bc4ce272.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/ea2f7424648a6e8a253d38ab4fcf985a.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202020000 +0530" stop="20261202023000 +0530" channel="jtv522">
-    <title>Question Hour</title>
-    <desc>A talk show wherein viewers can put forth their queries while the panel tries to answer them to the best of their ability.</desc>
-    <category>Politics</category>
+    <title>Sarokaar</title>
+    <desc>The host presents information about the social, economic and political issues of the day and provides updates on current events.</desc>
+    <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/a09a4aa4702fe2a5b32fda34a756270a.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/17a64aead99dc99f20e3ee97df74c8fc.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202023000 +0530" stop="20261202030000 +0530" channel="jtv522">
-    <title>House Highlights</title>
-    <desc>The host sheds light on the latest news stories, updates and developments pertaining to the daily proceedings in the Lok Sabha and the Rajya Sabha.</desc>
-    <category>News</category>
-    <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3f1f60734d9b7e116ffcdf526f03027e.jpg?width=700"/>
-    <rating><value>U</value></rating>
-  </programme>
-  <programme start="20261202030000 +0530" stop="20261202033000 +0530" channel="jtv522">
-    <title>Sansad TV Special</title>
-    <desc>The host has a conversation with various experts from multiple fields of work regarding the latest news stories and developments around the country.</desc>
-    <category>News</category>
-    <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/1e503c0823e8467014394fcab8421d4d.jpg?width=700"/>
-    <rating><value>U</value></rating>
-  </programme>
-  <programme start="20261202033000 +0530" stop="20261202040000 +0530" channel="jtv522">
-    <title>Indepth</title>
-    <desc>The host presents the detailed account of the latest updates pertaining to various political and socio-economic issues across the nation.</desc>
-    <category>News</category>
-    <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/0b496cfb9dfae8f92c8b7d191babb794.jpg?width=700"/>
-    <rating><value>TVG</value></rating>
-  </programme>
-  <programme start="20261202040000 +0530" stop="20261202043000 +0530" channel="jtv522">
-    <title>Sansad TV Special</title>
-    <desc>The host has a conversation with various experts from multiple fields of work regarding the latest news stories and developments around the country.</desc>
-    <category>News</category>
-    <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/1e503c0823e8467014394fcab8421d4d.jpg?width=700"/>
-    <rating><value>U</value></rating>
-  </programme>
-  <programme start="20261202043000 +0530" stop="20261202050000 +0530" channel="jtv522">
     <title>Documentary</title>
     <desc>Bringing the best in television.</desc>
     <category>Entertainment</category>
@@ -511454,12 +511747,52 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/b3e19aa3486013525281cf2ba8c037c7.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202050000 +0530" stop="20261202060000 +0530" channel="jtv522">
-    <title>Sangeet Studio</title>
-    <desc>The host engages in a conversation with eminent musicians, who provide insights into their personal life and professional music journey.</desc>
-    <category>Music</category>
+  <programme start="20261202030000 +0530" stop="20261202033000 +0530" channel="jtv522">
+    <title>Yoddha</title>
+    <desc>The host shares inspiring stories of the Indian Armed Forces, highlighting their immense courage and dedication during the call of duty.</desc>
+    <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/b6add14b61e60a01e5f8b79995b94614.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/c98904e1280ab66551c7935f82ec5875.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202033000 +0530" stop="20261202040000 +0530" channel="jtv522">
+    <title>Explained AI</title>
+    <desc>The host engages in insightful discussions with experts about a wide variety of topics related to AI, including its applications, potential impacts and societal implications.</desc>
+    <category>Interview</category>
+    <language>Hindi</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/c286bed8952c5170c8a14fa011ac72b6.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202040000 +0530" stop="20261202043000 +0530" channel="jtv522">
+    <title>Samvidhaan Aur Sansodhan</title>
+    <desc>The host discusses the Indian Constitution with experts, highlighting key amendments and the legal evolution that ensures the document remains relevant to the nation's changing needs.</desc>
+    <category>Science</category>
+    <language>Hindi</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3ce0ff68c96b3cf4e3e7775f1a296013.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202043000 +0530" stop="20261202050000 +0530" channel="jtv522">
+    <title>Kalp Viriksh</title>
+    <desc>A religious expert addresses the viewers and delivers a discourse on the teachings from the Hindu scriptures in a detailed manner.</desc>
+    <category>Religious</category>
+    <language>Hindi</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/fcd34688c6a8248543a526ed81b7ce38.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202050000 +0530" stop="20261202053000 +0530" channel="jtv522">
+    <title>Sanskriti Yatra</title>
+    <desc>The host delves into India's vibrant culture, from its diverse religions and philosophies to its rich art and literature highlighting the country's heritage.</desc>
+    <category>News</category>
+    <language>Hindi</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/e965b55b283fe7956c0bdfc518b5b48d.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202053000 +0530" stop="20261202060000 +0530" channel="jtv522">
+    <title>Documentary</title>
+    <desc>Bringing the best in television.</desc>
+    <category>Entertainment</category>
+    <language>Hindi</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/b3e19aa3486013525281cf2ba8c037c7.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202060000 +0530" stop="20261202063000 +0530" channel="jtv522">
@@ -547527,12 +547860,10 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261201223000 +0530" stop="20261201230000 +0530" channel="jtv580">
-    <title>Amazing North East Diaries</title>
-    <desc>The host delivers a detailed report on the North-Eastern states of India by shedding light on their culture, traditions and customs.</desc>
-    <category>News</category>
-    <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/8277160d5ee27a29f56cbf9befc8c147.jpg?width=700"/>
-    <episode-num system="onscreen">8</episode-num>
+    <title>DD bharati</title>
+    <desc>DD bharati</desc>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/51534322b9c346c068f3512b07a11c8e.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261201230000 +0530" stop="20261201233000 +0530" channel="jtv580">
@@ -603567,10 +603898,13 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261201113000 +0530" stop="20261201120000 +0530" channel="jtv689">
-    <title>Zee Kannada</title>
-    <desc>Zee Kannada</desc>
-    <language>English</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/b0991d2b719d2835af8a12645255f628.jpg?width=700"/>
+    <title>Jagadhatri</title>
+    <desc>Jagadhatri conceals her identity as a valiant intelligence officer seeking to vindicate her deceased mother. Subsequently, she faces a dilemma that divides her relatives and righteousness.</desc>
+    <category>Drama</category>
+    <language>Kannada</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/c58b101e7b3d797e00f93403d55139c5.jpg?width=700"/>
+    <credits><actor>Mokshitha Pai</actor><actor>Vijay Lalitha Surya</actor><actor>Kavitha Gowda</actor></credits>
+    <episode-num system="onscreen">45</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261201120000 +0530" stop="20261201123000 +0530" channel="jtv689">
@@ -603735,10 +604069,13 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261201210000 +0530" stop="20261201213000 +0530" channel="jtv689">
-    <title>Zee Kannada</title>
-    <desc>Zee Kannada</desc>
-    <language>English</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/b0991d2b719d2835af8a12645255f628.jpg?width=700"/>
+    <title>Jagadhatri</title>
+    <desc>Jagadhatri conceals her identity as a valiant intelligence officer seeking to vindicate her deceased mother. Subsequently, she faces a dilemma that divides her relatives and righteousness.</desc>
+    <category>Drama</category>
+    <language>Kannada</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/c58b101e7b3d797e00f93403d55139c5.jpg?width=700"/>
+    <credits><actor>Mokshitha Pai</actor><actor>Vijay Lalitha Surya</actor><actor>Kavitha Gowda</actor></credits>
+    <episode-num system="onscreen">46</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261201213000 +0530" stop="20261201223000 +0530" channel="jtv689">
@@ -603906,10 +604243,13 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <rating><value>U/A-13</value></rating>
   </programme>
   <programme start="20261202113000 +0530" stop="20261202120000 +0530" channel="jtv689">
-    <title>Zee Kannada</title>
-    <desc>Zee Kannada</desc>
-    <language>English</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/b0991d2b719d2835af8a12645255f628.jpg?width=700"/>
+    <title>Jagadhatri</title>
+    <desc>Jagadhatri conceals her identity as a valiant intelligence officer seeking to vindicate her deceased mother. Subsequently, she faces a dilemma that divides her relatives and righteousness.</desc>
+    <category>Drama</category>
+    <language>Kannada</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/c58b101e7b3d797e00f93403d55139c5.jpg?width=700"/>
+    <credits><actor>Mokshitha Pai</actor><actor>Vijay Lalitha Surya</actor><actor>Kavitha Gowda</actor></credits>
+    <episode-num system="onscreen">46</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202120000 +0530" stop="20261202123000 +0530" channel="jtv689">
@@ -604075,10 +604415,13 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202210000 +0530" stop="20261202213000 +0530" channel="jtv689">
-    <title>Zee Kannada</title>
-    <desc>Zee Kannada</desc>
-    <language>English</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/b0991d2b719d2835af8a12645255f628.jpg?width=700"/>
+    <title>Jagadhatri</title>
+    <desc>Jagadhatri conceals her identity as a valiant intelligence officer seeking to vindicate her deceased mother. Subsequently, she faces a dilemma that divides her relatives and righteousness.</desc>
+    <category>Drama</category>
+    <language>Kannada</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/c58b101e7b3d797e00f93403d55139c5.jpg?width=700"/>
+    <credits><actor>Mokshitha Pai</actor><actor>Vijay Lalitha Surya</actor><actor>Kavitha Gowda</actor></credits>
+    <episode-num system="onscreen">47</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202213000 +0530" stop="20261202223000 +0530" channel="jtv689">
@@ -609860,38 +610203,32 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202080000 +0530" stop="20261202083000 +0530" channel="jtv699">
-    <title>IFFK - Report</title>
-    <desc>The host presents latest updates and key developments pertaining to the International Film Festival of Kerala, a platform to celebrate cinematic excellence.</desc>
-    <category>News</category>
+    <title>Aval Ariyathe</title>
+    <desc>Aval Ariyathe</desc>
+    <category>Drama</category>
     <language>Malayalam</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/5cdac8c205c0e04047cb14da31a0749c.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/88641948f8fb6aa4276800c3414096ef.jpg?width=700"/>
+    <episode-num system="onscreen">7</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202083000 +0530" stop="20261202090000 +0530" channel="jtv699">
-    <title>Aksharajalakam</title>
-    <desc>The host provides a comprehensive and detailed insight into different literary works and introduces the audience to various novels.</desc>
-    <category>Art</category>
+    <title>Enswaram</title>
+    <desc>Popular and talented playback singers pay tribute to their teachers by singing some of their most favourite Malayalam songs.</desc>
+    <category>Music</category>
     <language>Malayalam</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/ebc4a2ea280eaa40de62a124d6568aae.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/eb02f250b262c0f2e202c9e70b59651f.jpg?width=700"/>
+    <episode-num system="onscreen">54</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202090000 +0530" stop="20261202100000 +0530" channel="jtv699">
-    <title>Samakalikam</title>
-    <desc>The host sheds light on the latest political, sports, entertainment and socio-economic updates from across the country and the world.</desc>
-    <category>News</category>
+    <title>Current Affairs</title>
+    <desc>A subject-matter expert provides a list of current affairs and guides the students to understand world events in a clear and concise manner.</desc>
+    <category>Educational</category>
     <language>Malayalam</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/38b4e9bf77f12ddc2f4d15885f8fc5ef.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/a9771a61321225af8ab83b335f673307.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202100000 +0530" stop="20261202101000 +0530" channel="jtv699">
-    <title>News Headlines</title>
-    <desc>The host presents the latest updates and headlines about social, economic and political issues around the world, offering an overview of global affairs.</desc>
-    <category>News</category>
-    <language>Malayalam</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/b52234ee25536c5d51d1004f93549770.jpg?width=700"/>
-    <rating><value>U</value></rating>
-  </programme>
-  <programme start="20261202101000 +0530" stop="20261202110000 +0530" channel="jtv699">
+  <programme start="20261202100000 +0530" stop="20261202110000 +0530" channel="jtv699">
     <title>Doctors Speak</title>
     <desc>The host teams up with doctors to shed light on the coronavirus disease (COVID-19), its symptoms, precautionary measures and when to get tested.</desc>
     <category>Health</category>
@@ -609899,7 +610236,7 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/1c2af4496dfabb9b8fba72576c1e79d3.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202110000 +0530" stop="20261202111000 +0530" channel="jtv699">
+  <programme start="20261202110000 +0530" stop="20261202113000 +0530" channel="jtv699">
     <title>Varthakal</title>
     <desc>The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
     <category>News</category>
@@ -609907,15 +610244,7 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/d751b0ba0e5da3e2a1a399e6a86b2c50.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202111000 +0530" stop="20261202113500 +0530" channel="jtv699">
-    <title>Employment News &amp; Career Guidance</title>
-    <desc>The host sheds light on the latest employment opportunities and experts and counsellors offer career advice to students and jobseekers.</desc>
-    <category>News</category>
-    <language>Malayalam</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/72d1c748c40b5d7244a674c487fc455e.jpg?width=700"/>
-    <rating><value>U</value></rating>
-  </programme>
-  <programme start="20261202113500 +0530" stop="20261202120000 +0530" channel="jtv699">
+  <programme start="20261202113000 +0530" stop="20261202120000 +0530" channel="jtv699">
     <title>Krishi Darshan</title>
     <desc>The host sheds light on important updates surrounding agriculture from across the nation whilst providing key inputs that can be of help to farmers.</desc>
     <category>Agriculture</category>
@@ -609923,20 +610252,22 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/9605eed321e00470ae1234bdc1992f0d.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202120000 +0530" stop="20261202121000 +0530" channel="jtv699">
-    <title>Varthakal</title>
-    <desc>The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
-    <category>News</category>
+  <programme start="20261202120000 +0530" stop="20261202123000 +0530" channel="jtv699">
+    <title>Adukkalayil Ninnu Arangathekku</title>
+    <desc>A housewife's journey from her kitchen to the spotlight unfolds as she pursues her culinary dreams, facing challenges and triumphs along the way.</desc>
+    <category>Theater</category>
     <language>Malayalam</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/d751b0ba0e5da3e2a1a399e6a86b2c50.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3b8631c6ef9f46fb10d58a7c70d7633f.jpg?width=700"/>
+    <episode-num system="onscreen">3</episode-num>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202121000 +0530" stop="20261202130000 +0530" channel="jtv699">
-    <title>Koottinoru Pattu</title>
-    <desc>The host interacts with singers who discuss their careers, perform some of their best songs and answer questions from the viewers.</desc>
-    <category>Music</category>
+  <programme start="20261202123000 +0530" stop="20261202130000 +0530" channel="jtv699">
+    <title>Akkidippuram Panchayath</title>
+    <desc>Bringing the best in television.</desc>
+    <category>Sitcom</category>
     <language>Malayalam</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/43b2e7d05a1f5d3ad27349cb44ab1ea9.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/6b574aca0eed23ff434274eaaaa0b960.jpg?width=700"/>
+    <episode-num system="onscreen">52</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202130000 +0530" stop="20261202133000 +0530" channel="jtv699">
@@ -609948,11 +610279,12 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202133000 +0530" stop="20261202140000 +0530" channel="jtv699">
-    <title>Cookery</title>
-    <desc>Talented home cooks and professional chefs reveal their culinary secrets, demonstrating simple yet innovative recipes. Their expertise transforms ordinary ingredients into extraordinary dishes.</desc>
-    <category>Cooking</category>
+    <title>Aval Ariyathe</title>
+    <desc>Aval Ariyathe</desc>
+    <category>Drama</category>
     <language>Malayalam</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/181739e4de862a737d3e74a7c8cd5d09.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/88641948f8fb6aa4276800c3414096ef.jpg?width=700"/>
+    <episode-num system="onscreen">7</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202140000 +0530" stop="20261202150000 +0530" channel="jtv699">
@@ -609963,7 +610295,7 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/1c2af4496dfabb9b8fba72576c1e79d3.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202150000 +0530" stop="20261202151000 +0530" channel="jtv699">
+  <programme start="20261202150000 +0530" stop="20261202153000 +0530" channel="jtv699">
     <title>Varthakal</title>
     <desc>The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
     <category>News</category>
@@ -609971,84 +610303,53 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/d751b0ba0e5da3e2a1a399e6a86b2c50.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202151000 +0530" stop="20261202153500 +0530" channel="jtv699">
-    <title>Hamare Padma</title>
-    <desc>The host presents the details of the Padma awardees and interviews them on their professional journey and notable achievements.</desc>
-    <category>News</category>
+  <programme start="20261202153000 +0530" stop="20261202160000 +0530" channel="jtv699">
+    <title>Megharaagam</title>
+    <desc>The host invites some of the most prominent personalities from the field of music and engages in a discussion with them regarding their careers.</desc>
+    <category>Talk</category>
     <language>Malayalam</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/5b9eaa89dfe3736f72d9e4b301d41615.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/a478a2285c2a9768885b754a8376eafc.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202153500 +0530" stop="20261202160000 +0530" channel="jtv699">
-    <title>Aksharajalakam</title>
-    <desc>The host provides a comprehensive and detailed insight into different literary works and introduces the audience to various novels.</desc>
-    <category>Art</category>
+  <programme start="20261202160000 +0530" stop="20261202170000 +0530" channel="jtv699">
+    <title>Current Affairs</title>
+    <desc>A subject-matter expert provides a list of current affairs and guides the students to understand world events in a clear and concise manner.</desc>
+    <category>Educational</category>
     <language>Malayalam</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/ebc4a2ea280eaa40de62a124d6568aae.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/a9771a61321225af8ab83b335f673307.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202160000 +0530" stop="20261202161000 +0530" channel="jtv699">
+  <programme start="20261202170000 +0530" stop="20261202173000 +0530" channel="jtv699">
     <title>Varthakal</title>
     <desc>The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
     <category>News</category>
     <language>Malayalam</language>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/d751b0ba0e5da3e2a1a399e6a86b2c50.jpg?width=700"/>
-    <rating><value>U</value></rating>
-  </programme>
-  <programme start="20261202161000 +0530" stop="20261202170000 +0530" channel="jtv699">
-    <title>Koottinoru Pattu</title>
-    <desc>The host interacts with singers who discuss their careers, perform some of their best songs and answer questions from the viewers.</desc>
-    <category>Music</category>
-    <language>Malayalam</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/43b2e7d05a1f5d3ad27349cb44ab1ea9.jpg?width=700"/>
-    <rating><value>U</value></rating>
-  </programme>
-  <programme start="20261202170000 +0530" stop="20261202172000 +0530" channel="jtv699">
-    <title>Varthakal / Nattu Varthakal</title>
-    <desc>The host presents the latest news and developments surrounding various socio-economic and political issues and provides updates on current events.</desc>
-    <category>News</category>
-    <language>Malayalam</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/341cf0cf1d8085c61a703081859c4227.jpg?width=700"/>
-    <rating><value>U</value></rating>
-  </programme>
-  <programme start="20261202172000 +0530" stop="20261202173000 +0530" channel="jtv699">
-    <title>Light Music</title>
-    <desc>A comprehensive compilation of songs which are smooth and relaxing, performed by different artists and singers is played back-to-back.</desc>
-    <category>Music</category>
-    <language>Malayalam</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/150dc34492f49707e7293392e375e0e0.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202173000 +0530" stop="20261202180000 +0530" channel="jtv699">
-    <title>Siet</title>
-    <desc>A subject-matter expert provides a comprehensive overview of various course-related topics in an easy-to-understand manner, using relevant examples.</desc>
-    <category>Educational</category>
+    <title>Heritage Bites</title>
+    <desc>The host explores the rich heritage, monuments and history of the region, while highlighting the glorious traditions and customs of the people.</desc>
+    <category>Art</category>
     <language>Malayalam</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/e37d7138ef754d5adbb20973fbaa62de.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/717b9548bc208f92371b19b053960de0.jpg?width=700"/>
+    <episode-num system="onscreen">90</episode-num>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202180000 +0530" stop="20261202181000 +0530" channel="jtv699">
-    <title>Varthakal</title>
-    <desc>The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports.</desc>
-    <category>News</category>
-    <language>Malayalam</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/d751b0ba0e5da3e2a1a399e6a86b2c50.jpg?width=700"/>
-    <rating><value>U</value></rating>
-  </programme>
-  <programme start="20261202181000 +0530" stop="20261202184500 +0530" channel="jtv699">
-    <title>Krishidarshan &amp; Farm News</title>
-    <desc>The host presents the latest news and updates from the agriculture sector and provides details of the latest farming technologies being developed and implemented.</desc>
+  <programme start="20261202180000 +0530" stop="20261202183000 +0530" channel="jtv699">
+    <title>Krishi Darshan</title>
+    <desc>The host sheds light on important updates surrounding agriculture from across the nation whilst providing key inputs that can be of help to farmers.</desc>
     <category>Agriculture</category>
     <language>Malayalam</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/84c03812fac39f2cb1d3241d6e39186b.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/9605eed321e00470ae1234bdc1992f0d.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202184500 +0530" stop="20261202185500 +0530" channel="jtv699">
-    <title>Chembai Music Festival</title>
-    <desc>Highlights of the famous Chembai Music Festival, held in tribute to honour the late Carnatic musician Chembai Vaidyanatha Bhagavathar.</desc>
-    <category>Music</category>
+  <programme start="20261202183000 +0530" stop="20261202185500 +0530" channel="jtv699">
+    <title>Ananthapurathu Ninnu Ananthapuriyilekku</title>
+    <desc>Ananthapurathu Ninnu Ananthapuriyilekku</desc>
+    <category>Documentary</category>
     <language>Malayalam</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/66f7bef70fdbeada7af8b7a28d6aaa3a.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/fe558bee27b80b4a4dec5276321a266c.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202185500 +0530" stop="20261202190000 +0530" channel="jtv699">
@@ -610067,39 +610368,56 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/d751b0ba0e5da3e2a1a399e6a86b2c50.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202193000 +0530" stop="20261202203000 +0530" channel="jtv699">
-    <title>Samakalikam</title>
-    <desc>The host sheds light on the latest political, sports, entertainment and socio-economic updates from across the country and the world.</desc>
-    <category>News</category>
+  <programme start="20261202193000 +0530" stop="20261202200000 +0530" channel="jtv699">
+    <title>Megharaagam</title>
+    <desc>The host invites some of the most prominent personalities from the field of music and engages in a discussion with them regarding their careers.</desc>
+    <category>Talk</category>
     <language>Malayalam</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/38b4e9bf77f12ddc2f4d15885f8fc5ef.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/a478a2285c2a9768885b754a8376eafc.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202200000 +0530" stop="20261202203000 +0530" channel="jtv699">
+    <title>Kilivathil</title>
+    <desc>The host invites talented artists who perform a collection of some of the most melodious songs composed by renowned musicians.</desc>
+    <category>Music</category>
+    <language>Malayalam</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/b9c46d6e743e328bfd08aaecec10f715.jpg?width=700"/>
+    <episode-num system="onscreen">91</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202203000 +0530" stop="20261202210000 +0530" channel="jtv699">
-    <title>IFFK - Report</title>
-    <desc>The host presents latest updates and key developments pertaining to the International Film Festival of Kerala, a platform to celebrate cinematic excellence.</desc>
-    <category>News</category>
-    <language>Malayalam</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/5cdac8c205c0e04047cb14da31a0749c.jpg?width=700"/>
+    <title>DD Malayalam</title>
+    <desc>DD Malayalam</desc>
+    <language>English</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/fe558bee27b80b4a4dec5276321a266c.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202210000 +0530" stop="20261202213000 +0530" channel="jtv699">
-    <title>X'mas Song</title>
-    <desc>A comprehensive compilation of some of the most popular Christmas songs and melodies produced by various famous musicians.</desc>
-    <category>Music</category>
+    <title>Adukkalayil Ninnu Arangathekku</title>
+    <desc>A housewife's journey from her kitchen to the spotlight unfolds as she pursues her culinary dreams, facing challenges and triumphs along the way.</desc>
+    <category>Theater</category>
     <language>Malayalam</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/fe6b8a37dc081a2679f2abb5e0076b1c.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3b8631c6ef9f46fb10d58a7c70d7633f.jpg?width=700"/>
+    <episode-num system="onscreen">3</episode-num>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202213000 +0530" stop="20261202223000 +0530" channel="jtv699">
-    <title>Koottinoru Pattu</title>
-    <desc>The host interacts with singers who discuss their careers, perform some of their best songs and answer questions from the viewers.</desc>
+  <programme start="20261202213000 +0530" stop="20261202220000 +0530" channel="jtv699">
+    <title>DD Grooves</title>
+    <desc>A comprehensive compilation of the latest and most popular songs sung by famous bands and artists from around the world.</desc>
     <category>Music</category>
     <language>Malayalam</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/43b2e7d05a1f5d3ad27349cb44ab1ea9.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/5a79125bc2a6dc202ae652dc685082db.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202223000 +0530" stop="20261202230000 +0530" channel="jtv699">
+  <programme start="20261202220000 +0530" stop="20261202230000 +0530" channel="jtv699">
+    <title>Current Affairs</title>
+    <desc>A subject-matter expert provides a list of current affairs and guides the students to understand world events in a clear and concise manner.</desc>
+    <category>Educational</category>
+    <language>Malayalam</language>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/a9771a61321225af8ab83b335f673307.jpg?width=700"/>
+    <rating><value>U</value></rating>
+  </programme>
+  <programme start="20261202230000 +0530" stop="20261202233000 +0530" channel="jtv699">
     <title>Krishi Darshan</title>
     <desc>The host sheds light on important updates surrounding agriculture from across the nation whilst providing key inputs that can be of help to farmers.</desc>
     <category>Agriculture</category>
@@ -610107,12 +610425,13 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/9605eed321e00470ae1234bdc1992f0d.jpg?width=700"/>
     <rating><value>U</value></rating>
   </programme>
-  <programme start="20261202230000 +0530" stop="20261202235959 +0530" channel="jtv699">
-    <title>Doctors Speak</title>
-    <desc>The host teams up with doctors to shed light on the coronavirus disease (COVID-19), its symptoms, precautionary measures and when to get tested.</desc>
-    <category>Health</category>
+  <programme start="20261202233000 +0530" stop="20261202235959 +0530" channel="jtv699">
+    <title>Kathakali</title>
+    <desc>The host invites various Kathakali artists to perform a series of classical dance routines that retell stories from Hindu scriptures through exquisite theatrical expression.</desc>
+    <category>Entertainment</category>
     <language>Malayalam</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/1c2af4496dfabb9b8fba72576c1e79d3.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3f4151cf7ae3945f29c9f6cd40a37114.jpg?width=700"/>
+    <episode-num system="onscreen">3</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261201000000 +0530" stop="20261201002000 +0530" channel="jtv701">
@@ -710896,14 +711215,16 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <category>News</category>
     <language>Hindi</language>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/abb07bdc09ebdf10bb4d0869363b306e.jpg?width=700"/>
+    <episode-num system="onscreen">1</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202063000 +0530" stop="20261202070000 +0530" channel="jtv927">
-    <title>Khabaraa Tahsil Ree Live</title>
-    <desc>The host presents information about the social, economic and political issues of the day and provides updates on current events, live.</desc>
+    <title>Khabaraa Tahsil Ree</title>
+    <desc>The host presents the latest political, social and economic news updates and developments from different tehsils of the state.</desc>
     <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/192c189d74cab00cb535d049df7952d9.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/abb07bdc09ebdf10bb4d0869363b306e.jpg?width=700"/>
+    <episode-num system="onscreen">3</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202070000 +0530" stop="20261202073000 +0530" channel="jtv927">
@@ -710912,6 +711233,7 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <category>News</category>
     <language>Hindi</language>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/6c7edb696d6d5492db6fce692329abf4.jpg?width=700"/>
+    <episode-num system="onscreen">1</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202073000 +0530" stop="20261202080000 +0530" channel="jtv927">
@@ -710924,10 +711246,11 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
   </programme>
   <programme start="20261202080000 +0530" stop="20261202083000 +0530" channel="jtv927">
     <title>Speed News</title>
-    <desc>The host presents the latest news stories about political, economic, social and cultural topics from all around the region.</desc>
+    <desc>The host sheds light on the latest news updates concerning the political, social, economic and sports fronts from across the nation and the world.</desc>
     <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/6cc23de2da6b777626a4e68a768585ce.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/1f03bc1b55be83264913337e17eefe8d.jpg?width=700"/>
+    <episode-num system="onscreen">2</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202083000 +0530" stop="20261202090000 +0530" channel="jtv927">
@@ -710936,22 +711259,25 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <category>Music</category>
     <language>Hindi</language>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/186059143c49b5dbe407133ec6174c4e.jpg?width=700"/>
+    <episode-num system="onscreen">2558</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202090000 +0530" stop="20261202093000 +0530" channel="jtv927">
     <title>National News</title>
-    <desc>The host presents the latest news updates and developments regarding social, economic and political issues from across the country.</desc>
+    <desc>The host sheds light on the latest news updates concerning the political, social, economic and sports fronts from across the nation.</desc>
     <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/c3f0189066454f4d75878b84aae6db92.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/ac25581e286d2b502206f4994a81689f.jpg?width=700"/>
+    <episode-num system="onscreen">1</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202093000 +0530" stop="20261202100000 +0530" channel="jtv927">
     <title>News Special</title>
-    <desc>The host presents the latest regional and national news, updates and developments across the nation and provides information on current events.</desc>
+    <desc>The host sheds light on the latest news updates concerning the political, social, economic and sports fronts from across the nation and the world.</desc>
     <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/81f307f931f6f8ea26d8a1c72309634b.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/b8b5be89b276c21b745d5add8a58aee2.jpg?width=700"/>
+    <episode-num system="onscreen">1</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202100000 +0530" stop="20261202103000 +0530" channel="jtv927">
@@ -710960,6 +711286,7 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <category>News</category>
     <language>Hindi</language>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/27a3ac6971d8855081278a7d3247f6bc.jpg?width=700"/>
+    <episode-num system="onscreen">1</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202103000 +0530" stop="20261202110000 +0530" channel="jtv927">
@@ -710968,14 +711295,16 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <category>News</category>
     <language>Hindi</language>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/27a3ac6971d8855081278a7d3247f6bc.jpg?width=700"/>
+    <episode-num system="onscreen">1</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202110000 +0530" stop="20261202113000 +0530" channel="jtv927">
     <title>Breaking Bulletin</title>
-    <desc>The host presents the latest news and updates from the world of politics, sports, economics, entertainment and business.</desc>
+    <desc>The host sheds light on the latest news updates concerning the political, social, economic and sports fronts from across the nation and the world.</desc>
     <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/9c03c68887ab72b0010f6363b36cd826.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/42ed0da7bbac379317fe7b15755f6415.jpg?width=700"/>
+    <episode-num system="onscreen">1</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202113000 +0530" stop="20261202120000 +0530" channel="jtv927">
@@ -710983,7 +711312,8 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <desc>The host sheds light on the latest news updates concerning the political, social, economic and sports fronts from across the nation and the world, live.</desc>
     <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/c746b02428cb56fb91c1d8fb8fa78ba9.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/9f3e84f559ac2798fadf78542b32f20b.jpg?width=700"/>
+    <episode-num system="onscreen">1</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202120000 +0530" stop="20261202123000 +0530" channel="jtv927">
@@ -710992,30 +711322,34 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <category>News</category>
     <language>Hindi</language>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/f6805fec7af0832d5ffc09d80ff33300.jpg?width=700"/>
+    <episode-num system="onscreen">1</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202123000 +0530" stop="20261202130000 +0530" channel="jtv927">
-    <title>Viral Hit Live</title>
-    <desc>The host presents the latest news stories and recent updates on significant matters that are going viral on social media, live.</desc>
-    <category>News</category>
+    <title>Viral Hits</title>
+    <desc>The host sheds light on the latest updates and developments pertaining to education, politics, sports and entertainment news, live.</desc>
+    <category>Music</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/3a370a5ea789157767764a38bffda51b.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/a60926e5f72be508a5b1ecff4f50e2fb.jpg?width=700"/>
+    <episode-num system="onscreen">955</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202130000 +0530" stop="20261202133000 +0530" channel="jtv927">
     <title>Hamara Rajasthan</title>
-    <desc>The host presents a comprehensive and detailed coverage of the latest news and developments from the state of Rajasthan.</desc>
+    <desc>The host sheds light on the latest political, economic, social and sports updates and top stories from the state of Rajasthan.</desc>
     <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/162fc145cd813ddbffe5412b150a53ce.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/bee1dcf928fa280516b5fa5c33a6a246.jpg?width=700"/>
+    <episode-num system="onscreen">1</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202133000 +0530" stop="20261202140000 +0530" channel="jtv927">
     <title>Hamara Rajasthan</title>
-    <desc>The host presents a comprehensive and detailed coverage of the latest news and developments from the state of Rajasthan.</desc>
+    <desc>The host sheds light on the latest political, economic, social and sports updates and top stories from the state of Rajasthan.</desc>
     <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/162fc145cd813ddbffe5412b150a53ce.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/bee1dcf928fa280516b5fa5c33a6a246.jpg?width=700"/>
+    <episode-num system="onscreen">1</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202140000 +0530" stop="20261202143000 +0530" channel="jtv927">
@@ -711027,19 +711361,21 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202143000 +0530" stop="20261202150000 +0530" channel="jtv927">
-    <title>Jungle</title>
-    <desc>A comprehensive and detailed insight into the variety of wildlife found in India and the reasons for their population decline.</desc>
+    <title>News Live</title>
+    <desc>The host sheds light on the latest news updates concerning the political, social, economic and sports fronts from across the nation and the world, live.</desc>
     <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/2972b90910f418ee40b9a94d249e13cc.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/9f3e84f559ac2798fadf78542b32f20b.jpg?width=700"/>
+    <episode-num system="onscreen">2</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202150000 +0530" stop="20261202153000 +0530" channel="jtv927">
     <title>Speed News</title>
-    <desc>The host presents the latest news stories about political, economic, social and cultural topics from all around the region.</desc>
+    <desc>The host sheds light on the latest news updates concerning the political, social, economic and sports fronts from across the nation and the world.</desc>
     <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/6cc23de2da6b777626a4e68a768585ce.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/1f03bc1b55be83264913337e17eefe8d.jpg?width=700"/>
+    <episode-num system="onscreen">3</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202153000 +0530" stop="20261202160000 +0530" channel="jtv927">
@@ -711048,22 +711384,25 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <category>Art</category>
     <language>Hindi</language>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/abe5c585772a9cfce5d8bcb03bb87ae0.jpg?width=700"/>
+    <episode-num system="onscreen">2664</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202160000 +0530" stop="20261202163000 +0530" channel="jtv927">
     <title>Hamara Rajasthan</title>
-    <desc>The host presents a comprehensive and detailed coverage of the latest news and developments from the state of Rajasthan.</desc>
+    <desc>The host sheds light on the latest political, economic, social and sports updates and top stories from the state of Rajasthan.</desc>
     <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/162fc145cd813ddbffe5412b150a53ce.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/bee1dcf928fa280516b5fa5c33a6a246.jpg?width=700"/>
+    <episode-num system="onscreen">2</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202163000 +0530" stop="20261202170000 +0530" channel="jtv927">
     <title>Hamara Rajasthan</title>
-    <desc>The host presents a comprehensive and detailed coverage of the latest news and developments from the state of Rajasthan.</desc>
+    <desc>The host sheds light on the latest political, economic, social and sports updates and top stories from the state of Rajasthan.</desc>
     <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/162fc145cd813ddbffe5412b150a53ce.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/bee1dcf928fa280516b5fa5c33a6a246.jpg?width=700"/>
+    <episode-num system="onscreen">2</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202170000 +0530" stop="20261202173000 +0530" channel="jtv927">
@@ -711080,6 +711419,7 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <category>News</category>
     <language>Hindi</language>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/abb07bdc09ebdf10bb4d0869363b306e.jpg?width=700"/>
+    <episode-num system="onscreen">1</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202180000 +0530" stop="20261202183000 +0530" channel="jtv927">
@@ -711088,6 +711428,7 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <category>News</category>
     <language>Hindi</language>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/abb07bdc09ebdf10bb4d0869363b306e.jpg?width=700"/>
+    <episode-num system="onscreen">2</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202183000 +0530" stop="20261202190000 +0530" channel="jtv927">
@@ -711096,22 +711437,25 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <category>News</category>
     <language>Hindi</language>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/9c480d90ba14027742829115a3be680d.jpg?width=700"/>
+    <episode-num system="onscreen">1</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202190000 +0530" stop="20261202193000 +0530" channel="jtv927">
     <title>Hamara Rajasthan</title>
-    <desc>The host presents a comprehensive and detailed coverage of the latest news and developments from the state of Rajasthan.</desc>
+    <desc>The host sheds light on the latest political, economic, social and sports updates and top stories from the state of Rajasthan.</desc>
     <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/162fc145cd813ddbffe5412b150a53ce.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/bee1dcf928fa280516b5fa5c33a6a246.jpg?width=700"/>
+    <episode-num system="onscreen">3</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202193000 +0530" stop="20261202200000 +0530" channel="jtv927">
     <title>Hamara Rajasthan</title>
-    <desc>The host presents a comprehensive and detailed coverage of the latest news and developments from the state of Rajasthan.</desc>
+    <desc>The host sheds light on the latest political, economic, social and sports updates and top stories from the state of Rajasthan.</desc>
     <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/162fc145cd813ddbffe5412b150a53ce.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/bee1dcf928fa280516b5fa5c33a6a246.jpg?width=700"/>
+    <episode-num system="onscreen">3</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202200000 +0530" stop="20261202203000 +0530" channel="jtv927">
@@ -711124,26 +711468,29 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
   </programme>
   <programme start="20261202203000 +0530" stop="20261202210000 +0530" channel="jtv927">
     <title>Speed News</title>
-    <desc>The host presents the latest news stories about political, economic, social and cultural topics from all around the region.</desc>
+    <desc>The host sheds light on the latest news updates concerning the political, social, economic and sports fronts from across the nation and the world.</desc>
     <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/6cc23de2da6b777626a4e68a768585ce.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/1f03bc1b55be83264913337e17eefe8d.jpg?width=700"/>
+    <episode-num system="onscreen">5</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202210000 +0530" stop="20261202213000 +0530" channel="jtv927">
-    <title>Nation at 9</title>
-    <desc>The host presents the latest news and developments regarding social, economic and political issues from India and across the world.</desc>
-    <category>Variety</category>
+    <title>News Blast</title>
+    <desc>The host sheds light on the latest updates and developments regarding various topics ranging from social issues and politics to health and business.</desc>
+    <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/8a45eecc24935abd267db0ade935cf56.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/f6805fec7af0832d5ffc09d80ff33300.jpg?width=700"/>
+    <episode-num system="onscreen">2</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202213000 +0530" stop="20261202220000 +0530" channel="jtv927">
     <title>News Special</title>
-    <desc>The host presents the latest regional and national news, updates and developments across the nation and provides information on current events.</desc>
+    <desc>The host sheds light on the latest news updates concerning the political, social, economic and sports fronts from across the nation and the world.</desc>
     <category>News</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/81f307f931f6f8ea26d8a1c72309634b.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/b8b5be89b276c21b745d5add8a58aee2.jpg?width=700"/>
+    <episode-num system="onscreen">1</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202220000 +0530" stop="20261202223000 +0530" channel="jtv927">
@@ -711152,14 +711499,17 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <category>News</category>
     <language>Hindi</language>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/27a3ac6971d8855081278a7d3247f6bc.jpg?width=700"/>
+    <episode-num system="onscreen">2</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202223000 +0530" stop="20261202230000 +0530" channel="jtv927">
-    <title>Speed News</title>
-    <desc>The host presents the latest news stories about political, economic, social and cultural topics from all around the region.</desc>
-    <category>News</category>
+    <title>Crime Files</title>
+    <desc>The host presents dramatised re-enactments of the country's most shocking and real-life criminal cases and their investigation.</desc>
+    <category>Crime</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/6cc23de2da6b777626a4e68a768585ce.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/89f27641f32c029e29887b202e4a7b1e.jpg?width=700"/>
+    <credits><director>Arunanjali Singh</director><director>Aijaz Alladitta Shaikh</director><director>Shiva Sohit K. Sarkar Thakuri</director><actor>Ravi Kishan</actor></credits>
+    <episode-num system="onscreen">68</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202230000 +0530" stop="20261202233000 +0530" channel="jtv927">
@@ -711171,11 +711521,12 @@ Hence the doctor along with his colleagues &amp; the two friends (whom were thou
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261202233000 +0530" stop="20261202235959 +0530" channel="jtv927">
-    <title>News Live</title>
-    <desc>The host sheds light on the latest news updates concerning the political, social, economic and sports fronts from across the nation and the world, live.</desc>
-    <category>News</category>
+    <title>Kya Kahte Hai Narendra Modi</title>
+    <desc>The host talks about Narendra Modi's speech and analyses his plans for the future as he addresses the public and shares his vision.</desc>
+    <category>Talk</category>
     <language>Hindi</language>
-    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/c746b02428cb56fb91c1d8fb8fa78ba9.jpg?width=700"/>
+    <icon src="https://jiotvimages.cdn.jio.com/dare_images/shows/epgdata/8e36a7836f579dfa3aea0425e89e356d.jpg?width=700"/>
+    <episode-num system="onscreen">197</episode-num>
     <rating><value>U</value></rating>
   </programme>
   <programme start="20261201000000 +0530" stop="20261201003000 +0530" channel="jtv929">
