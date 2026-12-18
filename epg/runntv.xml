@@ -1,64 +1,48 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <tv generator_info_name="RunnTV XMLTV Generator" source_info_name="RunnTV">
-  <channel id="blywcm">
-    <display-name>Eros Universe Bollywood Cinema</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/BLYWCM/Web/thumbnail/26a59852-eecf-4255-b59b-efeb012344fb.png"/>
+  <channel id="9xjalw">
+    <display-name>9X Jalwa</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/9XJALW/Mobile/thumbnail/1fc78aac-ac76-4f74-b0da-0b889cff39f8.png"/>
+  </channel>
+  <channel id="run9xm">
+    <display-name>9XM</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RUN9XM/Mobile/thumbnail/66e1721d-864f-46cf-a583-73c2837e5a75.png"/>
+  </channel>
+  <channel id="aajtak">
+    <display-name>Aaj Tak</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/AAJTAK/Web/thumbnail/a2189e3a-ab95-417f-9074-b33b12d6e743.png"/>
+  </channel>
+  <channel id="abpana">
+    <display-name>ABP Ananda</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ABPANA/Web/thumbnail/677e1366-c162-47dd-8ba6-ca44a19ccbc4.png"/>
+  </channel>
+  <channel id="abpasm">
+    <display-name>ABP Asmita</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ABPASM/Mobile/thumbnail/8574857e-c550-4838-97b9-9b971c1d8976.png"/>
+  </channel>
+  <channel id="abpmaj">
+    <display-name>ABP Majha</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ABPMAJ/Mobile/thumbnail/f07ad06d-c6ef-4154-a888-baeb3455205b.png"/>
+  </channel>
+  <channel id="abp_news">
+    <display-name>ABP NEWS</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ABPNEW/Web/thumbnail/logo_web.png"/>
   </channel>
   <channel id="altmov">
     <display-name>All Time Movies</display-name>
     <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ALTMOV/Web/thumbnail/6b0ed93c-db95-4d9b-8bad-a0c0245782c2.png"/>
   </channel>
-  <channel id="zeecin">
-    <display-name>Zee Cine Classic</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEECIN/Web/thumbnail/eb593beb-77b7-4a3c-90fa-1c9a2479acfb.png"/>
+  <channel id="amuspo">
+    <display-name>Amuzi Sports</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/AMUSPO/Web/thumbnail/22a7374c-1090-4a08-b461-57b7c777be64.png"/>
   </channel>
-  <channel id="blyflx">
-    <display-name>NH BollyFlix</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/BLYFLX/Web/thumbnail/a3b425cc-d6bd-4618-b78f-27c875df5da5.png"/>
+  <channel id="animax">
+    <display-name>Animax</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ANIMAX/Web/thumbnail/e6dae5fe-b72c-4363-94c2-6b41d5949a5b.png"/>
   </channel>
-  <channel id="p_supjio">
-    <display-name>Superfine Hindi</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_SUPJIO/Web/thumbnail/62d65198-5f33-4640-9ebf-d80d94d23507.png"/>
-  </channel>
-  <channel id="ersent">
-    <display-name>Eros Universe Entertainment</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ERSENT/Web/thumbnail/4b435974-1477-4e41-a8ea-bf05ddf4113b.png"/>
-  </channel>
-  <channel id="shemaroo-bollywood">
-    <display-name>Shemaroo Bollywood</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_SMRBOL/Web/thumbnail/logo_web.png"/>
-  </channel>
-  <channel id="p_runthr">
-    <display-name>Runn Thrillers</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_RUNTHR/Web/thumbnail/logo_web.png"/>
-  </channel>
-  <channel id="blygld">
-    <display-name>NH BollyGold</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/BLYGLD/Web/thumbnail/d4eada62-e3ab-48b9-afe7-44942db7cf00.png"/>
-  </channel>
-  <channel id="suptel">
-    <display-name>Superfine Telugu</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/SUPTEL/Web/thumbnail/2a77cbcc-4c18-4f09-bdc4-ba722efebe6d.png"/>
-  </channel>
-  <channel id="suptam">
-    <display-name>Superfine Tamil</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/SUPTAM/Web/thumbnail/22ccb58a-9662-4702-9340-341b18816788.png"/>
-  </channel>
-  <channel id="p_runact">
-    <display-name>Runn Action</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_RUNACT/Web/thumbnail/logo_web.png"/>
-  </channel>
-  <channel id="nhtamil">
-    <display-name>NH Tamil Gold</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NHTAMIL/Web/thumbnail/42a9f19b-4369-4e18-95a9-cd60d3f79169.png"/>
-  </channel>
-  <channel id="zeesfl">
-    <display-name>Zee South Flix</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEESFL/Web/thumbnail/7837e5a0-cf59-4fa5-9c7a-4453ef46f141.png"/>
-  </channel>
-  <channel id="rojmov">
-    <display-name>ROJA MOVIES</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ROJMOV/Web/thumbnail/6b874523-6513-40f3-9492-aff6a595ad98.png"/>
+  <channel id="b4ubho">
+    <display-name>B4U Bhojpuri</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/B4UBHO/Web/thumbnail/1843e74c-cf03-4baa-91f1-d81f925fb2a3.png"/>
   </channel>
   <channel id="b4ukad">
     <display-name>B4U Kadak</display-name>
@@ -68,129 +52,285 @@
     <display-name>B4U Movies</display-name>
     <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/B4UMOV/Mobile/thumbnail/da5513b7-b46e-4a45-9c56-08a4f2fc7d86.png"/>
   </channel>
-  <channel id="b4ubho">
-    <display-name>B4U Bhojpuri</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/B4UBHO/Web/thumbnail/1843e74c-cf03-4baa-91f1-d81f925fb2a3.png"/>
-  </channel>
-  <channel id="yrfmus">
-    <display-name>YRF Music</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/YRFMUS/Web/thumbnail/c736cc42-ce6c-43ad-a2a1-28e668ba4d49.png"/>
-  </channel>
-  <channel id="epimus">
-    <display-name>Epic Music</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/EPIMUS/Web/thumbnail/919eb232-55eb-421c-abdb-9888880fdb57.png"/>
-  </channel>
-  <channel id="run9xm">
-    <display-name>9XM</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RUN9XM/Mobile/thumbnail/66e1721d-864f-46cf-a583-73c2837e5a75.png"/>
-  </channel>
-  <channel id="shemaroo-filmigaane">
-    <display-name>Shemaroo Filmigaane</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_SMRFGN/Web/thumbnail/logo_web.png"/>
-  </channel>
   <channel id="b4umus">
     <display-name>B4U Music</display-name>
     <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/B4UMUS/Mobile/thumbnail/a7139e1a-3391-412c-9478-f8feb183f143.png"/>
   </channel>
-  <channel id="9xjalw">
-    <display-name>9X Jalwa</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/9XJALW/Mobile/thumbnail/1fc78aac-ac76-4f74-b0da-0b889cff39f8.png"/>
+  <channel id="carcar">
+    <display-name>Cartoon TV</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/CARCAR/Mobile/thumbnail/54317851-3356-4b71-85af-f36b5c0250ae.png"/>
   </channel>
-  <channel id="blyrag">
-    <display-name>NH BollyRaga</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/BLYRAG/Web/thumbnail/edac5b07-addf-45c8-97fb-77af5ff4831b.png"/>
+  <channel id="p_cinshf">
+    <display-name>Cineshorts Premiere</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_CINSHF/Web/thumbnail/logo_web.png"/>
   </channel>
-  <channel id="saghar">
-    <display-name>Saga Music Haryanvi</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/SAGHAR/Web/thumbnail/20e8e32d-8c49-409d-8757-8f58e139c0d9.png"/>
+  <channel id="cinply">
+    <display-name>Cineshorts-Playout-linear</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/CINPLY/Web/thumbnail/3e8c5885-401e-4ae8-a4c7-d67aa319b87d.png"/>
   </channel>
-  <channel id="sagmus">
-    <display-name>Saga Music</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/SAGMUS/Web/thumbnail/f25166ec-57f6-47af-bd0d-93fa3c662991.png"/>
+  <channel id="n18cnn">
+    <display-name>CNN News18</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/N18CNN/Web/thumbnail/c21f0390-e6a5-4bd9-85a5-8f17095f22c6.png"/>
   </channel>
-  <channel id="ptcmus">
-    <display-name>PTC Music</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PTCMUS/Web/thumbnail/518f2270-80c7-4e67-8824-618027dd71de.png"/>
+  <channel id="criusa">
+    <display-name>Cricket Gold USA</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/CRIUSA/Mobile/thumbnail/88e00abc-1b7b-45a9-b2e9-5bbed8a756e8.png"/>
   </channel>
-  <channel id="primus">
-    <display-name>PRIME MUSIC HD</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PRIMUS/Web/thumbnail/33215195-c2a5-4b0c-8673-db146e6d07c3.png"/>
+  <channel id="dicmed">
+    <display-name>Dice Media</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/DICMED/Web/thumbnail/0aa6a674-abc8-47d5-90ca-71bf92597042.png"/>
   </channel>
-  <channel id="zeecom">
-    <display-name>Zee Comedy Nation</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEECOM/Web/thumbnail/e1c3bbeb-c5eb-4bda-b34d-71039ce4193a.png"/>
+  <channel id="divbha">
+    <display-name>Divya Bhajan</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/DIVBHA/Mobile/thumbnail/c545dbe3-3a90-41dd-addf-2012badf35a4.png"/>
   </channel>
-  <channel id="epicri">
-    <display-name>Epic Crimes</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/EPICRI/Web/thumbnail/05cdcd76-5571-453c-ae5c-b60c13cbb878.png"/>
+  <channel id="divdiv">
+    <display-name>Divya TV</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/DIVDIV/Mobile/thumbnail/2e4bed94-9351-4ca8-9e99-9b2b6795ae5d.png"/>
   </channel>
-  <channel id="zeedil">
-    <display-name>Zee Dil Se</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEDIL/Web/thumbnail/129b4d55-4ecd-4576-8e1d-03f005c3ce54.png"/>
+  <channel id="docbay">
+    <display-name>DocuBay</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/DOCBAY/Web/thumbnail/6ec98665-3f62-4db1-ae8d-6858cc09d95f.png"/>
   </channel>
-  <channel id="animax">
-    <display-name>Animax</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ANIMAX/Web/thumbnail/e6dae5fe-b72c-4363-94c2-6b41d5949a5b.png"/>
-  </channel>
-  <channel id="mrbean">
-    <display-name>Mr Bean</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/MRBEAN/Web/thumbnail/1dcd90af-d67d-4b69-966b-fac3c70d350f.png"/>
-  </channel>
-  <channel id="pitcom">
-    <display-name>Pitaara Comedy</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PITCOM/Web/thumbnail/7dbe24ad-ae8e-4f50-a44c-dd7b2ea97ccc.png"/>
-  </channel>
-  <channel id="zeehor">
-    <display-name>Zee Horror Nights</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEHOR/Web/thumbnail/74b334dc-0c07-43ef-96b2-67ac4277635e.png"/>
-  </channel>
-  <channel id="p_supflm">
-    <display-name>Superfine Films</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_SUPFLM/Web/thumbnail/logo_web.png"/>
-  </channel>
-  <channel id="kcmkcm">
-    <display-name>KCM</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/KCMKCM/Web/thumbnail/fa04423f-8b1e-42a6-b372-6a07288e1517.png"/>
+  <channel id="dridri">
+    <display-name>Drive</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/DRIDRI/Mobile/thumbnail/61491ba4-e10b-41dc-aafc-da010990a4fc.png"/>
   </channel>
   <channel id="epibha">
     <display-name>Epic Bharat</display-name>
     <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/EPIBHA/Web/thumbnail/f97bbe0e-7d3e-4545-a1ee-d0423d64bd92.png"/>
   </channel>
-  <channel id="swasto">
-    <display-name>Swastik Stories</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/SWASTO/Web/thumbnail/5f09744f-ffd9-4ae1-8baa-324589fd171c.png"/>
+  <channel id="epibho">
+    <display-name>Epic Bhojpuri</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/EPIBHO/Web/thumbnail/0f70c8c4-1f06-4a64-a937-16793d801c2b.png"/>
   </channel>
-  <channel id="p_pktflm">
-    <display-name>Pocket Films</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_PKTFLM/Web/thumbnail/logo_web.png"/>
+  <channel id="epicri">
+    <display-name>Epic Crimes</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/EPICRI/Web/thumbnail/05cdcd76-5571-453c-ae5c-b60c13cbb878.png"/>
   </channel>
-  <channel id="jusgag">
-    <display-name>Just For Laugh Gags</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/JUSGAG/Mobile/thumbnail/325ec691-30b6-4f83-b158-ed37c8f6388e.png"/>
+  <channel id="epikid">
+    <display-name>Epic Kids</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/EPIKID/Web/thumbnail/c2508d05-17e7-4562-a3da-466a811122e2.png"/>
   </channel>
-  <channel id="pitara">
-    <display-name>Pitaara TV</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PITARA/Web/thumbnail/f80dc323-cd86-4001-ae97-f22f66da030b.png"/>
+  <channel id="epimus">
+    <display-name>Epic Music</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/EPIMUS/Web/thumbnail/919eb232-55eb-421c-abdb-9888880fdb57.png"/>
   </channel>
-  <channel id="kuting">
-    <display-name>Kutingg</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/KUTING/Web/thumbnail/e17460cc-7367-4740-8d17-4dcc0ca88a60.png"/>
+  <channel id="epictv">
+    <display-name>Epic TV</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/EPICTV/Web/thumbnail/1616ee00-74bc-4558-8b45-8ffc8ebe45a0.png"/>
   </channel>
-  <channel id="mahply">
-    <display-name>Mahua Play</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/MAHPLY/Web/thumbnail/ed72db6c-836f-4ea6-9f89-09863775897d.png"/>
+  <channel id="blywcm">
+    <display-name>Eros Universe Bollywood Cinema</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/BLYWCM/Web/thumbnail/26a59852-eecf-4255-b59b-efeb012344fb.png"/>
+  </channel>
+  <channel id="ersent">
+    <display-name>Eros Universe Entertainment</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ERSENT/Web/thumbnail/4b435974-1477-4e41-a8ea-bf05ddf4113b.png"/>
+  </channel>
+  <channel id="figfig">
+    <display-name>Fight TV</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/FIGFIG/Mobile/thumbnail/d6897b5a-de4d-4655-943a-106aafa7d130.png"/>
+  </channel>
+  <channel id="filcop">
+    <display-name>Filter Copy</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/FILCOP/Web/thumbnail/3dc5c491-2433-494e-a15e-2ebfd3baef65.png"/>
+  </channel>
+  <channel id="goagoa">
+    <display-name>Goal TV</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/GOAGOA/Mobile/thumbnail/6bb1bd7a-25c7-47fd-aa07-43c3155e73a8.png"/>
+  </channel>
+  <channel id="goodnw">
+    <display-name>Good News Today</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/GOODNW/Web/thumbnail/24d2d7f1-946c-4926-a5bb-92f0adea3c25.png"/>
+  </channel>
+  <channel id="gregld">
+    <display-name>Green Gold TV</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/GREGLD/Web/thumbnail/ce985205-5974-48c4-94d4-0d7551e94b85.png"/>
+  </channel>
+  <channel id="gtcnew">
+    <display-name>GTC News</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/GTCNEW/Web/thumbnail/2dd84780-dad8-4485-819e-afb57d0f0e1a.png"/>
   </channel>
   <channel id="gtcpun">
     <display-name>GTC Punjabi</display-name>
     <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/GTCPUN/Web/thumbnail/1f1b329c-f534-4206-80a2-173e0e75f154.png"/>
   </channel>
-  <channel id="punsho">
-    <display-name>Punjabi Shorts</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PUNSHO/Web/thumbnail/d41fab8a-7d24-4304-9dae-9b1952bb7201.png"/>
+  <channel id="hoohoo">
+    <display-name>Hoop TV</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/HOOHOO/Mobile/thumbnail/9eedcb6c-542b-4153-b5f9-524f0b6b0e5e.png"/>
   </channel>
-  <channel id="cinply">
-    <display-name>Cineshorts-Playout-linear</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/CINPLY/Web/thumbnail/3e8c5885-401e-4ae8-a4c7-d67aa319b87d.png"/>
+  <channel id="indtod">
+    <display-name>India Today</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/INDTOD/Web/thumbnail/2fd13d1b-27b9-4d4e-8c3a-79cf653b2d52.png"/>
+  </channel>
+  <channel id="journy">
+    <display-name>Journy</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/JOURNY/Web/thumbnail/ee6f181e-ffd8-4b27-aaaf-8b09609e2bf6.png"/>
+  </channel>
+  <channel id="jusgag">
+    <display-name>Just For Laugh Gags</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/JUSGAG/Mobile/thumbnail/325ec691-30b6-4f83-b158-ed37c8f6388e.png"/>
+  </channel>
+  <channel id="kcmkcm">
+    <display-name>KCM</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/KCMKCM/Web/thumbnail/fa04423f-8b1e-42a6-b372-6a07288e1517.png"/>
+  </channel>
+  <channel id="kuting">
+    <display-name>Kutingg</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/KUTING/Web/thumbnail/e17460cc-7367-4740-8d17-4dcc0ca88a60.png"/>
+  </channel>
+  <channel id="lookid">
+    <display-name>LooLoo Kids</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/LOOKID/Web/thumbnail/cf5efe29-152b-474c-a26c-cdec6c950e9a.png"/>
+  </channel>
+  <channel id="mahkhb">
+    <display-name>Mahua Khabar</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/MAHKHB/Web/thumbnail/8988666c-08ab-4d70-a22b-3f8fdc971f8e.png"/>
+  </channel>
+  <channel id="mahply">
+    <display-name>Mahua Play</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/MAHPLY/Web/thumbnail/ed72db6c-836f-4ea6-9f89-09863775897d.png"/>
+  </channel>
+  <channel id="mangot">
+    <display-name>Mango Mobile TV</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/MANGOT/Web/thumbnail/a34f6ed6-2c01-4c7e-9d46-97bb2a83de13.png"/>
+  </channel>
+  <channel id="mmaatv">
+    <display-name>MMA TV</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/MMAATV/Mobile/thumbnail/aa2ac48f-d5f3-4ad9-9025-19579e98b30e.png"/>
+  </channel>
+  <channel id="mrbean">
+    <display-name>Mr Bean</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/MRBEAN/Web/thumbnail/1dcd90af-d67d-4b69-966b-fac3c70d350f.png"/>
+  </channel>
+  <channel id="prd_navbht">
+    <display-name>Navbharat</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_NAVBHT/Web/thumbnail/logo_web.png"/>
+  </channel>
+  <channel id="ndteng">
+    <display-name>NDTV</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NDTENG/Web/thumbnail/1afc0cc1-efbe-4aad-b0ed-3a6c87f3c2a9.png"/>
+  </channel>
+  <channel id="ndtind">
+    <display-name>NDTV India</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NDTIND/Web/thumbnail/2dc7144b-aa7b-48e1-b050-23d0b3ef28bc.png"/>
+  </channel>
+  <channel id="ndtmar">
+    <display-name>NDTV Marathi</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NDTMAR/Web/thumbnail/3d8f708c-4e40-4319-87ec-c3781251f757.png"/>
+  </channel>
+  <channel id="ndtmpc">
+    <display-name>NDTV MPCG</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NDTMPC/Web/thumbnail/ad88da45-24bd-4797-992c-b575ae3434e8.png"/>
+  </channel>
+  <channel id="ndtpro">
+    <display-name>NDTV Profit</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NDTPRO/Web/thumbnail/3fb5b23f-4efa-4f3f-8d82-ccb64881ab45.png"/>
+  </channel>
+  <channel id="ndtraj">
+    <display-name>NDTV Rajasthan</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NDTRAJ/Web/thumbnail/42e3b49e-0cb7-4d4b-ac8f-b92600bcff10.png"/>
+  </channel>
+  <channel id="newnat">
+    <display-name>News Nation</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NEWNAT/Web/thumbnail/NEWS NATION Channel Logo.png"/>
+  </channel>
+  <channel id="nnbrjh">
+    <display-name>News State Bihar/JH</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNBRJH/Web/thumbnail/0bc7c29a-d308-4e2e-bfdc-c2f61629d20f.png"/>
+  </channel>
+  <channel id="nnmpcg">
+    <display-name>News State MP/CG</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNMPCG/Web/thumbnail/9f9d37e6-f0d4-4f11-a97f-00c8cb5913f6.png"/>
+  </channel>
+  <channel id="nnpbhr">
+    <display-name>News State Punjab/HR</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNPBHR/Web/thumbnail/b43717d4-5505-40d2-883e-9debd775ef4e.png"/>
+  </channel>
+  <channel id="nnatuk">
+    <display-name>News State UP/UK</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNATUK/Web/thumbnail/aa098647-c807-4387-9be0-61289f46ad44.png"/>
+  </channel>
+  <channel id="n18bng">
+    <display-name>News18 Bangla</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/N18BNG/Web/thumbnail/5a8831af-49ff-4bbe-80fb-c03c47366b21.png"/>
+  </channel>
+  <channel id="n18ind">
+    <display-name>News18 India</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/N18IND/Web/thumbnail/03c35150-97d3-46f4-87ce-3ae606e16d0e.png"/>
+  </channel>
+  <channel id="n18mpcg">
+    <display-name>News18 Madhya Pradesh / Chhattisgarh</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/N18MPCG/Web/thumbnail/8b278bd1-fb17-4c21-b6ba-cf29fa28f791.png"/>
+  </channel>
+  <channel id="n18mrt">
+    <display-name>News18 Marathi</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/N18MRT/Web/thumbnail/14b8f100-7b23-4b42-b54c-9fa5ee7de0e2.png"/>
+  </channel>
+  <channel id="n18pbhr">
+    <display-name>News18 Punjab Haryana</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/N18PBHR/Web/thumbnail/22f3e97a-33a8-4921-b8f8-1afe920022fc.png"/>
+  </channel>
+  <channel id="n18tml">
+    <display-name>News18 Tamil</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/N18TML/Web/thumbnail/38e688b5-2649-416a-bab3-15189380af65.png"/>
+  </channel>
+  <channel id="n18upuk">
+    <display-name>News18 Uttar Pradesh / Uttarakhand</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/N18UPUK/Web/thumbnail/0e1a0ad8-d9da-48e4-b4fb-bc928d0b5276.png"/>
+  </channel>
+  <channel id="tv9news9">
+    <display-name>News9</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/TV9NEWS9/Web/thumbnail/f39177fb-49a6-4104-9ccc-db5ee3354e73.png"/>
+  </channel>
+  <channel id="blyflx">
+    <display-name>NH BollyFlix</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/BLYFLX/Web/thumbnail/a3b425cc-d6bd-4618-b78f-27c875df5da5.png"/>
+  </channel>
+  <channel id="blygld">
+    <display-name>NH BollyGold</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/BLYGLD/Web/thumbnail/d4eada62-e3ab-48b9-afe7-44942db7cf00.png"/>
+  </channel>
+  <channel id="blyrag">
+    <display-name>NH BollyRaga</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/BLYRAG/Web/thumbnail/edac5b07-addf-45c8-97fb-77af5ff4831b.png"/>
+  </channel>
+  <channel id="nhtamil">
+    <display-name>NH Tamil Gold</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NHTAMIL/Web/thumbnail/42a9f19b-4369-4e18-95a9-cd60d3f79169.png"/>
+  </channel>
+  <channel id="p_nunutv">
+    <display-name>NuNu TV</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_NUNUTV/Web/thumbnail/logo_mobile.png"/>
+  </channel>
+  <channel id="outcha">
+    <display-name>Outdoor Channel</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/OUTCHA/Web/thumbnail/1dc96c12-1d58-4c1b-9b26-306974743b7e.png"/>
+  </channel>
+  <channel id="pitcom">
+    <display-name>Pitaara Comedy</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PITCOM/Web/thumbnail/7dbe24ad-ae8e-4f50-a44c-dd7b2ea97ccc.png"/>
+  </channel>
+  <channel id="pitara">
+    <display-name>Pitaara TV</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PITARA/Web/thumbnail/f80dc323-cd86-4001-ae97-f22f66da030b.png"/>
+  </channel>
+  <channel id="p_pktflm">
+    <display-name>Pocket Films</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_PKTFLM/Web/thumbnail/logo_web.png"/>
+  </channel>
+  <channel id="primus">
+    <display-name>PRIME MUSIC HD</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PRIMUS/Web/thumbnail/33215195-c2a5-4b0c-8673-db146e6d07c3.png"/>
+  </channel>
+  <channel id="ptcmus">
+    <display-name>PTC Music</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PTCMUS/Web/thumbnail/518f2270-80c7-4e67-8824-618027dd71de.png"/>
+  </channel>
+  <channel id="ptcnew">
+    <display-name>PTC News</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PTCNEW/Web/thumbnail/78f77f73-e0c9-4bfa-934e-748c60d1c06a.png"/>
   </channel>
   <channel id="ptcpun">
     <display-name>PTC Punjabi</display-name>
@@ -200,45 +340,13 @@
     <display-name>PTC Punjabi Gold</display-name>
     <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PTCGOL/Web/thumbnail/d43b3ca8-6963-4a91-9224-a9f701aa38e4.png"/>
   </channel>
-  <channel id="rojatv">
-    <display-name>ROJA TV</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ROJATV/Web/thumbnail/0a536aed-c034-4e31-afe1-84af0a123143.png"/>
+  <channel id="punsho">
+    <display-name>Punjabi Shorts</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PUNSHO/Web/thumbnail/d41fab8a-7d24-4304-9dae-9b1952bb7201.png"/>
   </channel>
-  <channel id="p_cinshf">
-    <display-name>Cineshorts Premiere</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_CINSHF/Web/thumbnail/logo_web.png"/>
-  </channel>
-  <channel id="dicmed">
-    <display-name>Dice Media</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/DICMED/Web/thumbnail/0aa6a674-abc8-47d5-90ca-71bf92597042.png"/>
-  </channel>
-  <channel id="docbay">
-    <display-name>DocuBay</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/DOCBAY/Web/thumbnail/6ec98665-3f62-4db1-ae8d-6858cc09d95f.png"/>
-  </channel>
-  <channel id="epibho">
-    <display-name>Epic Bhojpuri</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/EPIBHO/Web/thumbnail/0f70c8c4-1f06-4a64-a937-16793d801c2b.png"/>
-  </channel>
-  <channel id="epictv">
-    <display-name>Epic TV</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/EPICTV/Web/thumbnail/1616ee00-74bc-4558-8b45-8ffc8ebe45a0.png"/>
-  </channel>
-  <channel id="filcop">
-    <display-name>Filter Copy</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/FILCOP/Web/thumbnail/3dc5c491-2433-494e-a15e-2ebfd3baef65.png"/>
-  </channel>
-  <channel id="mangot">
-    <display-name>Mango Mobile TV</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/MANGOT/Web/thumbnail/a34f6ed6-2c01-4c7e-9d46-97bb2a83de13.png"/>
-  </channel>
-  <channel id="p_runshf">
-    <display-name>Runn Short Films</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_RUNSHF/Web/thumbnail/logo_web.png"/>
-  </channel>
-  <channel id="rpbctv">
-    <display-name>Republic TV</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RPBCTV/Web/thumbnail/bd2d2d53-fc47-421a-b58a-a49f3da47d5a.png"/>
+  <channel id="rbngla">
+    <display-name>Republic Bangla</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RBNGLA/Web/thumbnail/8f6e4793-8039-4baf-b031-f8a4266ca27d.png"/>
   </channel>
   <channel id="rbhart">
     <display-name>Republic Bharat</display-name>
@@ -248,53 +356,101 @@
     <display-name>Republic Business</display-name>
     <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RBUSNS/Web/thumbnail/0612c2a9-b7f2-4adb-8e84-338a3b06c9e3.png"/>
   </channel>
+  <channel id="rkanda">
+    <display-name>Republic Kannada</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RKANDA/Web/thumbnail/2edbf53c-b596-447d-a3b8-83f0fb5bb431.png"/>
+  </channel>
+  <channel id="rpbctv">
+    <display-name>Republic TV</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RPBCTV/Web/thumbnail/bd2d2d53-fc47-421a-b58a-a49f3da47d5a.png"/>
+  </channel>
+  <channel id="rojmov">
+    <display-name>ROJA MOVIES</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ROJMOV/Web/thumbnail/6b874523-6513-40f3-9492-aff6a595ad98.png"/>
+  </channel>
+  <channel id="rojatv">
+    <display-name>ROJA TV</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ROJATV/Web/thumbnail/0a536aed-c034-4e31-afe1-84af0a123143.png"/>
+  </channel>
+  <channel id="p_runact">
+    <display-name>Runn Action</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_RUNACT/Web/thumbnail/logo_web.png"/>
+  </channel>
+  <channel id="p_runshf">
+    <display-name>Runn Short Films</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_RUNSHF/Web/thumbnail/logo_web.png"/>
+  </channel>
+  <channel id="p_runthr">
+    <display-name>Runn Thrillers</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_RUNTHR/Web/thumbnail/logo_web.png"/>
+  </channel>
+  <channel id="sagmus">
+    <display-name>Saga Music</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/SAGMUS/Web/thumbnail/f25166ec-57f6-47af-bd0d-93fa3c662991.png"/>
+  </channel>
+  <channel id="saghar">
+    <display-name>Saga Music Haryanvi</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/SAGHAR/Web/thumbnail/20e8e32d-8c49-409d-8757-8f58e139c0d9.png"/>
+  </channel>
+  <channel id="shemaroo-bollywood">
+    <display-name>Shemaroo Bollywood</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_SMRBOL/Web/thumbnail/logo_web.png"/>
+  </channel>
+  <channel id="shemaroo-filmigaane">
+    <display-name>Shemaroo Filmigaane</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_SMRFGN/Web/thumbnail/logo_web.png"/>
+  </channel>
+  <channel id="sikrat">
+    <display-name>Sikh Ratnavali</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/SIKRAT/Web/thumbnail/16451ec3-88b2-4dfa-91db-585da3bd3e96.png"/>
+  </channel>
+  <channel id="p_supflm">
+    <display-name>Superfine Films</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_SUPFLM/Web/thumbnail/logo_web.png"/>
+  </channel>
+  <channel id="p_supjio">
+    <display-name>Superfine Hindi</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_SUPJIO/Web/thumbnail/62d65198-5f33-4640-9ebf-d80d94d23507.png"/>
+  </channel>
+  <channel id="suptam">
+    <display-name>Superfine Tamil</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/SUPTAM/Web/thumbnail/22ccb58a-9662-4702-9340-341b18816788.png"/>
+  </channel>
+  <channel id="suptel">
+    <display-name>Superfine Telugu</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/SUPTEL/Web/thumbnail/2a77cbcc-4c18-4f09-bdc4-ba722efebe6d.png"/>
+  </channel>
+  <channel id="swasto">
+    <display-name>Swastik Stories</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/SWASTO/Web/thumbnail/5f09744f-ffd9-4ae1-8baa-324589fd171c.png"/>
+  </channel>
   <channel id="tv9bha">
     <display-name>TV9 Bharatvarsh</display-name>
     <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/TV9BHA/Web/thumbnail/4eaef931-e0a5-449e-90aa-aa4da623b0c0.png"/>
   </channel>
-  <channel id="newnat">
-    <display-name>News Nation</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NEWNAT/Web/thumbnail/NEWS NATION Channel Logo.png"/>
+  <channel id="tv9mar">
+    <display-name>TV9 Marathi</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/TV9MAR/Mobile/thumbnail/ae52c8c0-1da5-4083-998d-64b094f441b2.png"/>
   </channel>
-  <channel id="abp_news">
-    <display-name>ABP NEWS</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ABPNEW/Web/thumbnail/logo_web.png"/>
-  </channel>
-  <channel id="zeenew">
-    <display-name>Zee News</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEENEW/Web/thumbnail/99e36171-d860-4a5a-a731-e81687c36060.png"/>
+  <channel id="tv9tel">
+    <display-name>TV9 Telugu</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/TV9TEL/Mobile/thumbnail/8266b9a7-0c86-4afd-b655-0740ec7605c2.png"/>
   </channel>
   <channel id="wiowio">
     <display-name>WION</display-name>
     <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/WIOWIO/Web/thumbnail/136a19aa-2c3f-4926-9877-695c4f77dd30.png"/>
   </channel>
-  <channel id="abpmaj">
-    <display-name>ABP Majha</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ABPMAJ/Mobile/thumbnail/f07ad06d-c6ef-4154-a888-baeb3455205b.png"/>
+  <channel id="wfishn">
+    <display-name>World Fishing Network</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/WFISHN/Web/thumbnail/4fa48c57-905a-4ab5-8786-1a6e5b3ed5a3.png"/>
   </channel>
-  <channel id="abpasm">
-    <display-name>ABP Asmita</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ABPASM/Mobile/thumbnail/8574857e-c550-4838-97b9-9b971c1d8976.png"/>
+  <channel id="xtrspo">
+    <display-name>XTREM Sports</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/XTRSPO/Mobile/thumbnail/c72df825-0310-4388-bdc4-26855d832871.png"/>
   </channel>
-  <channel id="abpana">
-    <display-name>ABP Ananda</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ABPANA/Web/thumbnail/677e1366-c162-47dd-8ba6-ca44a19ccbc4.png"/>
-  </channel>
-  <channel id="nnbrjh">
-    <display-name>News State Bihar/JH</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNBRJH/Web/thumbnail/0bc7c29a-d308-4e2e-bfdc-c2f61629d20f.png"/>
-  </channel>
-  <channel id="rbngla">
-    <display-name>Republic Bangla</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RBNGLA/Web/thumbnail/8f6e4793-8039-4baf-b031-f8a4266ca27d.png"/>
-  </channel>
-  <channel id="nnmpcg">
-    <display-name>News State MP/CG</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNMPCG/Web/thumbnail/9f9d37e6-f0d4-4f11-a97f-00c8cb5913f6.png"/>
-  </channel>
-  <channel id="nnpbhr">
-    <display-name>News State Punjab/HR</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNPBHR/Web/thumbnail/b43717d4-5505-40d2-883e-9debd775ef4e.png"/>
+  <channel id="yrfmus">
+    <display-name>YRF Music</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/YRFMUS/Web/thumbnail/c736cc42-ce6c-43ad-a2a1-28e668ba4d49.png"/>
   </channel>
   <channel id="zee24g">
     <display-name>Zee 24 Ghanta</display-name>
@@ -316,217 +472,61 @@
     <display-name>Zee Bihar Jharkhand</display-name>
     <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEBHJH/Web/thumbnail/6d8d8e98-6490-46ce-8d50-fa635c668c72.png"/>
   </channel>
+  <channel id="zeebus">
+    <display-name>Zee Business</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEBUS/Web/thumbnail/0baf2feb-838b-4fc8-89f5-4fbba9d3e5ac.png"/>
+  </channel>
+  <channel id="zeecin">
+    <display-name>Zee Cine Classic</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEECIN/Web/thumbnail/eb593beb-77b7-4a3c-90fa-1c9a2479acfb.png"/>
+  </channel>
+  <channel id="zeecom">
+    <display-name>Zee Comedy Nation</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEECOM/Web/thumbnail/e1c3bbeb-c5eb-4bda-b34d-71039ce4193a.png"/>
+  </channel>
   <channel id="zeednh">
     <display-name>Zee Delhi NCR Haryana</display-name>
     <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEDNH/Web/thumbnail/142ee851-f9e9-45a3-81b7-64bae61e3df0.png"/>
+  </channel>
+  <channel id="zeedil">
+    <display-name>Zee Dil Se</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEDIL/Web/thumbnail/129b4d55-4ecd-4576-8e1d-03f005c3ce54.png"/>
+  </channel>
+  <channel id="zeehor">
+    <display-name>Zee Horror Nights</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEHOR/Web/thumbnail/74b334dc-0c07-43ef-96b2-67ac4277635e.png"/>
   </channel>
   <channel id="zeeknw">
     <display-name>Zee Kannada News</display-name>
     <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEKNW/Web/thumbnail/46a9b743-0b0e-4282-aadd-2fa0cfa8184b.png"/>
   </channel>
-  <channel id="rkanda">
-    <display-name>Republic Kannada</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RKANDA/Web/thumbnail/2edbf53c-b596-447d-a3b8-83f0fb5bb431.png"/>
-  </channel>
-  <channel id="gtcnew">
-    <display-name>GTC News</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/GTCNEW/Web/thumbnail/2dd84780-dad8-4485-819e-afb57d0f0e1a.png"/>
-  </channel>
-  <channel id="zeebus">
-    <display-name>Zee Business</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEBUS/Web/thumbnail/0baf2feb-838b-4fc8-89f5-4fbba9d3e5ac.png"/>
-  </channel>
   <channel id="zeempc">
     <display-name>Zee MP Chhattisgarh</display-name>
     <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEMPC/Web/thumbnail/ba30dc20-c1ec-485e-a103-c62fedd0ef44.png"/>
   </channel>
-  <channel id="tv9news9">
-    <display-name>News9</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/TV9NEWS9/Web/thumbnail/f39177fb-49a6-4104-9ccc-db5ee3354e73.png"/>
+  <channel id="zeenew">
+    <display-name>Zee News</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEENEW/Web/thumbnail/99e36171-d860-4a5a-a731-e81687c36060.png"/>
   </channel>
   <channel id="zeephp">
     <display-name>Zee Punjab Haryana HP</display-name>
     <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEPHP/Web/thumbnail/507e4430-4ebd-4558-b163-c5e8197aee49.png"/>
   </channel>
-  <channel id="zeetel">
-    <display-name>Zee Telugu News</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEETEL/Web/thumbnail/ddbbe00e-fd57-4585-8fb9-e889b6ea194b.png"/>
-  </channel>
   <channel id="zeeraj">
     <display-name>Zee Rajasthan News</display-name>
     <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEERAJ/Web/thumbnail/9535573d-33d5-4fb0-92a9-d6d19be7737b.png"/>
   </channel>
+  <channel id="zeesfl">
+    <display-name>Zee South Flix</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEESFL/Web/thumbnail/7837e5a0-cf59-4fa5-9c7a-4453ef46f141.png"/>
+  </channel>
+  <channel id="zeetel">
+    <display-name>Zee Telugu News</display-name>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEETEL/Web/thumbnail/ddbbe00e-fd57-4585-8fb9-e889b6ea194b.png"/>
+  </channel>
   <channel id="zeupuk">
     <display-name>Zee UP UK</display-name>
     <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEUPUK/Web/thumbnail/209512f6-62fb-4e69-b71c-019fe39b6dcb.png"/>
-  </channel>
-  <channel id="nnatuk">
-    <display-name>News State UP/UK</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNATUK/Web/thumbnail/aa098647-c807-4387-9be0-61289f46ad44.png"/>
-  </channel>
-  <channel id="tv9mar">
-    <display-name>TV9 Marathi</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/TV9MAR/Mobile/thumbnail/ae52c8c0-1da5-4083-998d-64b094f441b2.png"/>
-  </channel>
-  <channel id="tv9tel">
-    <display-name>TV9 Telugu</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/TV9TEL/Mobile/thumbnail/8266b9a7-0c86-4afd-b655-0740ec7605c2.png"/>
-  </channel>
-  <channel id="mahkhb">
-    <display-name>Mahua Khabar</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/MAHKHB/Web/thumbnail/8988666c-08ab-4d70-a22b-3f8fdc971f8e.png"/>
-  </channel>
-  <channel id="ptcnew">
-    <display-name>PTC News</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PTCNEW/Web/thumbnail/78f77f73-e0c9-4bfa-934e-748c60d1c06a.png"/>
-  </channel>
-  <channel id="prd_navbht">
-    <display-name>Navbharat</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_NAVBHT/Web/thumbnail/logo_web.png"/>
-  </channel>
-  <channel id="n18tml">
-    <display-name>News18 Tamil</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/N18TML/Web/thumbnail/38e688b5-2649-416a-bab3-15189380af65.png"/>
-  </channel>
-  <channel id="aajtak">
-    <display-name>Aaj Tak</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/AAJTAK/Web/thumbnail/a2189e3a-ab95-417f-9074-b33b12d6e743.png"/>
-  </channel>
-  <channel id="ndteng">
-    <display-name>NDTV</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NDTENG/Web/thumbnail/1afc0cc1-efbe-4aad-b0ed-3a6c87f3c2a9.png"/>
-  </channel>
-  <channel id="goodnw">
-    <display-name>Good News Today</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/GOODNW/Web/thumbnail/24d2d7f1-946c-4926-a5bb-92f0adea3c25.png"/>
-  </channel>
-  <channel id="n18mpcg">
-    <display-name>News18 Madhya Pradesh / Chhattisgarh</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/N18MPCG/Web/thumbnail/8b278bd1-fb17-4c21-b6ba-cf29fa28f791.png"/>
-  </channel>
-  <channel id="n18ind">
-    <display-name>News18 India</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/N18IND/Web/thumbnail/03c35150-97d3-46f4-87ce-3ae606e16d0e.png"/>
-  </channel>
-  <channel id="n18mrt">
-    <display-name>News18 Marathi</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/N18MRT/Web/thumbnail/14b8f100-7b23-4b42-b54c-9fa5ee7de0e2.png"/>
-  </channel>
-  <channel id="ndtmar">
-    <display-name>NDTV Marathi</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NDTMAR/Web/thumbnail/3d8f708c-4e40-4319-87ec-c3781251f757.png"/>
-  </channel>
-  <channel id="n18pbhr">
-    <display-name>News18 Punjab Haryana</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/N18PBHR/Web/thumbnail/22f3e97a-33a8-4921-b8f8-1afe920022fc.png"/>
-  </channel>
-  <channel id="ndtmpc">
-    <display-name>NDTV MPCG</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NDTMPC/Web/thumbnail/ad88da45-24bd-4797-992c-b575ae3434e8.png"/>
-  </channel>
-  <channel id="ndtraj">
-    <display-name>NDTV Rajasthan</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NDTRAJ/Web/thumbnail/42e3b49e-0cb7-4d4b-ac8f-b92600bcff10.png"/>
-  </channel>
-  <channel id="ndtpro">
-    <display-name>NDTV Profit</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NDTPRO/Web/thumbnail/3fb5b23f-4efa-4f3f-8d82-ccb64881ab45.png"/>
-  </channel>
-  <channel id="indtod">
-    <display-name>India Today</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/INDTOD/Web/thumbnail/2fd13d1b-27b9-4d4e-8c3a-79cf653b2d52.png"/>
-  </channel>
-  <channel id="n18bng">
-    <display-name>News18 Bangla</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/N18BNG/Web/thumbnail/5a8831af-49ff-4bbe-80fb-c03c47366b21.png"/>
-  </channel>
-  <channel id="n18cnn">
-    <display-name>CNN News18</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/N18CNN/Web/thumbnail/c21f0390-e6a5-4bd9-85a5-8f17095f22c6.png"/>
-  </channel>
-  <channel id="ndtind">
-    <display-name>NDTV India</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NDTIND/Web/thumbnail/2dc7144b-aa7b-48e1-b050-23d0b3ef28bc.png"/>
-  </channel>
-  <channel id="n18upuk">
-    <display-name>News18 Uttar Pradesh / Uttarakhand</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/N18UPUK/Web/thumbnail/0e1a0ad8-d9da-48e4-b4fb-bc928d0b5276.png"/>
-  </channel>
-  <channel id="gregld">
-    <display-name>Green Gold TV</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/GREGLD/Web/thumbnail/ce985205-5974-48c4-94d4-0d7551e94b85.png"/>
-  </channel>
-  <channel id="carcar">
-    <display-name>Cartoon TV</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/CARCAR/Mobile/thumbnail/54317851-3356-4b71-85af-f36b5c0250ae.png"/>
-  </channel>
-  <channel id="p_nunutv">
-    <display-name>NuNu TV</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_NUNUTV/Web/thumbnail/logo_mobile.png"/>
-  </channel>
-  <channel id="epikid">
-    <display-name>Epic Kids</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/EPIKID/Web/thumbnail/c2508d05-17e7-4562-a3da-466a811122e2.png"/>
-  </channel>
-  <channel id="lookid">
-    <display-name>LooLoo Kids</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/LOOKID/Web/thumbnail/cf5efe29-152b-474c-a26c-cdec6c950e9a.png"/>
-  </channel>
-  <channel id="criusa">
-    <display-name>Cricket Gold USA</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/CRIUSA/Mobile/thumbnail/88e00abc-1b7b-45a9-b2e9-5bbed8a756e8.png"/>
-  </channel>
-  <channel id="amuspo">
-    <display-name>Amuzi Sports</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/AMUSPO/Web/thumbnail/22a7374c-1090-4a08-b461-57b7c777be64.png"/>
-  </channel>
-  <channel id="goagoa">
-    <display-name>Goal TV</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/GOAGOA/Mobile/thumbnail/6bb1bd7a-25c7-47fd-aa07-43c3155e73a8.png"/>
-  </channel>
-  <channel id="figfig">
-    <display-name>Fight TV</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/FIGFIG/Mobile/thumbnail/d6897b5a-de4d-4655-943a-106aafa7d130.png"/>
-  </channel>
-  <channel id="mmaatv">
-    <display-name>MMA TV</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/MMAATV/Mobile/thumbnail/aa2ac48f-d5f3-4ad9-9025-19579e98b30e.png"/>
-  </channel>
-  <channel id="dridri">
-    <display-name>Drive</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/DRIDRI/Mobile/thumbnail/61491ba4-e10b-41dc-aafc-da010990a4fc.png"/>
-  </channel>
-  <channel id="hoohoo">
-    <display-name>Hoop TV</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/HOOHOO/Mobile/thumbnail/9eedcb6c-542b-4153-b5f9-524f0b6b0e5e.png"/>
-  </channel>
-  <channel id="xtrspo">
-    <display-name>XTREM Sports</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/XTRSPO/Mobile/thumbnail/c72df825-0310-4388-bdc4-26855d832871.png"/>
-  </channel>
-  <channel id="outcha">
-    <display-name>Outdoor Channel</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/OUTCHA/Web/thumbnail/1dc96c12-1d58-4c1b-9b26-306974743b7e.png"/>
-  </channel>
-  <channel id="journy">
-    <display-name>Journy</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/JOURNY/Web/thumbnail/ee6f181e-ffd8-4b27-aaaf-8b09609e2bf6.png"/>
-  </channel>
-  <channel id="wfishn">
-    <display-name>World Fishing Network</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/WFISHN/Web/thumbnail/4fa48c57-905a-4ab5-8786-1a6e5b3ed5a3.png"/>
-  </channel>
-  <channel id="divdiv">
-    <display-name>Divya TV</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/DIVDIV/Mobile/thumbnail/2e4bed94-9351-4ca8-9e99-9b2b6795ae5d.png"/>
-  </channel>
-  <channel id="divbha">
-    <display-name>Divya Bhajan</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/DIVBHA/Mobile/thumbnail/c545dbe3-3a90-41dd-addf-2012badf35a4.png"/>
-  </channel>
-  <channel id="sikrat">
-    <display-name>Sikh Ratnavali</display-name>
-    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/SIKRAT/Web/thumbnail/16451ec3-88b2-4dfa-91db-585da3bd3e96.png"/>
   </channel>
   <programme channel="9xjalw" start="20261218163000 +0000" stop="20261218182959 +0000">
     <title lang="en">Jalwa Classics</title>
@@ -59697,193 +59697,570 @@ it.</desc>
     <title lang="en">PKTFLM_SHF_00194</title>
   </programme>
   <programme channel="p_pktflm" start="20261218165320 +0000" stop="20261218170607 +0000">
-    <title lang="en">PKTFLM_SHF_00275</title>
+    <title lang="en">The Last Act</title>
+    <desc lang="en">"THE LAST ACT" follows Chitra, a method actor known for her ability to fully immerse herself into any role. However, as she prepares for her latest performance, she begins to lose touch with reality, seamlessly transitioning between characters and struggling to discern where her performances end and her true self begins.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/15550b6b-4ada-409c-b4d3-bd1456e4e03c.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261218170608 +0000" stop="20261218172615 +0000">
-    <title lang="en">PKTFLM_SHF_00365</title>
+    <title lang="en">Uyire</title>
+    <desc lang="en">'Uyire' explores the feeling of Love &amp; how differently it is perceived from its actual implied meaning, whilst being a social commentary on the class system that is habitually rooted in Urban cities. Indrajit &amp; Zoya, two contrasting individuals try to find a space where both of them feel respected. The film explores how an individual's upbringing, background, class, responsibilities, shapes their mindset, which ultimately leave Indrajit &amp; Zoya at a stage of uncertainty.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/fb78d3c3-2ffb-44e6-a5c4-450480b07c31.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261218172615 +0000" stop="20261218174338 +0000">
-    <title lang="en">PKTFLM_SHF_00342</title>
+    <title lang="en">The Perception</title>
+    <desc lang="en">This story follows the journey of a professional photographer and a poor cycle rickshaw driver in Mumbai at the end of spring. Through various incidents on the road, their perceptions of each other change, highlighting the contrast between their social statuses. Ultimately, their experiences weave together to create a beautiful narrative of understanding and connection.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>U - All Ages</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/2a110b5f-2e7b-4333-9239-1f77db016dd4.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261218174339 +0000" stop="20261218175449 +0000">
-    <title lang="en">PKTFLM_SHF_00288</title>
+    <title lang="en">Prowl</title>
+    <desc lang="en">A young girl pays a visit to a mysterious stranger after connecting with him through a dating site. What follows is either a cautionary tale or a parable, based on how you view it.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/9a240f56-15b5-4b79-9f8a-396625467b05.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261218175449 +0000" stop="20261218183457 +0000">
-    <title lang="en">PKTFLM_SHF_00353</title>
+    <title lang="en">Woh Khaas</title>
+    <desc lang="en">A business tycoon bored with his monotonous work-life escapes from his corporate setup for a day and ends up meeting a girl, who like a dream changes him upside down in a real ‘Filmy Manner’. Woh Khaas is a jazzy tribute to Bollywood romances that tries to combine the reality of love and the flamboyance of Indian cinema in an entertaining and enriching way.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>U - All Ages</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/6e80839b-828b-44bc-a406-da3e12de45a4.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261218183458 +0000" stop="20261218185058 +0000">
-    <title lang="en">PKTFLM_SHF_00297</title>
+    <title lang="en">Trp</title>
+    <desc lang="en">A victims father tries to get justice for his daughter despite the failed situation system in place.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/4a863004-3aa3-440f-8e35-b99ee6293a2a.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261218185058 +0000" stop="20261218191007 +0000">
-    <title lang="en">PKTFLM_SHF_00312</title>
+    <title lang="en">Uljhe Ho Kyun</title>
+    <desc lang="en">Fitness influencer Abhay’s quirky habit of messaging his first likes leads him to Srishti, a corporate workaholic. As sparks fly, their contrasting worlds collide in a playful yet unpredictable romance. Will their chemistry sizzle or turn to ashes? A fun, fiery take on modern love.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/40007cf4-9979-4f0a-a81b-d613746c2038.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261218191007 +0000" stop="20261218193347 +0000">
-    <title lang="en">PKTFLM_SHF_00344</title>
+    <title lang="en">Writer</title>
+    <desc lang="en">A quiet evening between a writer and his wife unravels into a surreal exploration of love, memory, and hidden truths. As reality shifts, so do the stories they’ve been telling themselves—and each other.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/ef980955-6c7d-4464-8a4d-135b4c57bde2.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261218193347 +0000" stop="20261218195002 +0000">
-    <title lang="en">PKTFLM_SHF_00264</title>
+    <title lang="en">The Decision</title>
+    <desc lang="en">The Struggle of a Female Actress in the Film Industry: A young woman faces difficulties when working with a demanding director who creates a stressful environment. She expresses her concerns to the producer, but he reacts angrily and uses harsh language toward her. Will the actress decide to find a way to work together or stand up for herself?</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/e08c1f46-9993-455a-b98a-2790089d7d64.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261218195002 +0000" stop="20261218210300 +0000">
-    <title lang="en">PKTFLM_SHF_00306</title>
+    <title lang="en">Humraz</title>
+    <desc lang="en">This is the story of a couple who tried to raise their voice against the undesirable practice of one community. Hamraz is a witness to the hero playing Ravanahatha and the incidents that happened to him... Sometimes the image that looks white is also black... Humraz is a story full of mysteries... The curtain will soon fall on all the secrets and the real story will come out in front of everyone..</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/ac331aef-9970-44af-afd8-0e73c8372a5b.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261218210301 +0000" stop="20261218212400 +0000">
-    <title lang="en">PKTFLM_SHF_00276</title>
+    <title lang="en">Swad Anusar</title>
+    <desc lang="en">A rich businessman loses his memory after a blow to the head but returns home alive after being thought dead. His family doesn't believe him and he realizes they may have conspired to kill him. He dies after eating poisoned food his wife prepared. His family admits their plot, but he will return with greater vengeance.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/db8ba47c-d2da-4f0b-88b3-dcffc9cbacea.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261218212401 +0000" stop="20261218215307 +0000">
-    <title lang="en">PKTFLM_SHF_00271</title>
+    <title lang="en">The Footage</title>
+    <desc lang="en">A spy dies in an elevator leaving a message on the CCTV footage. A lip-reader is called to find out what he said</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/839fdb3d-1e4e-4e1f-b8a7-aa530e815cc3.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261218215307 +0000" stop="20261218221535 +0000">
-    <title lang="en">PKTFLM_SHF_00266</title>
+    <title lang="en">Two Strangers</title>
+    <desc lang="en">This narrative revolves around a man with a scientific background, unwaveringly devoted to science and sceptical of miracles. He’s dealing with a mysterious health condition, leaving every doctor surprised. It’s like a puzzle and everyone around him is clueless about it. In a surprising twist, destiny intervenes to miraculously resolve his health issue, and he remains oblivious to this extraordinary turn of events, adding a layer of intrigue to the unfolding narrative.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/b4d83b04-c5f7-49bc-8f9e-95baaabc7940.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261218221536 +0000" stop="20261218223509 +0000">
-    <title lang="en">PKTFLM_SHF_00299</title>
+    <title lang="en">The Unsent Letter</title>
+    <desc lang="en">Nidhi is haunted by her past; she's caged in it when suddenly she gets interrupted by a waiter asking for her order. After she pulls herself together, she realizes that the waiter had called her by her name. Nidhi finds out that the waiter is a man from her past. She is now left with a choice to face her nightmare and finally let go of everything that has haunted her till now or to continue living her life in a cage.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/86846cd7-a912-415a-ab59-ce35ea38ec60.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261218223509 +0000" stop="20261218231033 +0000">
-    <title lang="en">PKTFLM_SHF_00292</title>
+    <title lang="en">The Please Book</title>
+    <desc lang="en">Dora is a small girl from a rich family who lives with her father, a busy businessman. Due to his busy schedule, he is unable to spend quality time with her. Dora is very lonely and she does not have any friends. Her loneliness ends when one day she finds an old diary with “The Please Book” written on its cover. Soon she discovers it’s not an ordinary diary but a magical book. She believes that whatever you write in The Please Book, comes true.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>U - All Ages</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/398a9bb6-05b0-4496-b541-b6766a689840.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261218231033 +0000" stop="20261218234153 +0000">
-    <title lang="en">PKTFLM_SHF_00218</title>
+    <title lang="en">Yaantrik</title>
+    <desc lang="en">Siddharth is a novelist. He is known for his different types of writing patterns. He always talks to his soul for some creative suggestions. Now he wants to write about a character called "Yaantrik". Siddharth wants to write a book on Yaantrik but this time as an experiment he wants to become a Yaantrik and then write a book. He will follow the routine of Yaantrik. His inner soul is not convinced with this idea. After being blocked in his own idea how his inner soul helped him out is the film.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/c6f73e39-ba5a-458c-88de-5379a00b3dfe.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261218234153 +0000" stop="20261218235702 +0000">
-    <title lang="en">PKTFLM_SHF_00065</title>
+    <title lang="en">Tohfa</title>
+    <desc lang="en">A gentleman bestowed upon his cherished wife an incredibly valuable and heartwarming present, yet fate had a different plan in store for their journey.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>U - All Ages</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/PKTFLM_SHF_00065.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261218235702 +0000" stop="20261219002158 +0000">
-    <title lang="en">PKTFLM_SHF_00356</title>
+    <title lang="en">Vansh</title>
+    <desc lang="en">Dive into the powerful narrative of Vansh, a heartfelt short film from Vidyarthi Studios &amp; Pocket Films, that explores the societal pressures surrounding gender expectations. This gripping tale follows a father's fierce desire for a son over his beloved daughter, shedding light on deep-seated beliefs and cultural traditions. As he grapples with his emotions, this poignant story opens a discussion about love, acceptance, and true parenthood. Don’t miss this eye-opening film that promises to challenge perceptions and evoke empathy.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/7d68c8b9-4941-4155-9696-92226182e1a9.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219002158 +0000" stop="20261219005058 +0000">
-    <title lang="en">PKTFLM_SHF_00321</title>
+    <title lang="en">Love Range</title>
+    <desc lang="en">In the bustling metro city of Mumbai, Ayush and Roohi's lives are turned upside down by the COVID-19 pandemic. When Ayush loses his job, Roohi decides to start a tiffin service to support the family, but Raj's traditional views and wounded ego create tension as he struggles with the idea of his wife being the breadwinner.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>U - All Ages</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/adde4ac3-3706-4ecf-b330-7666ee76197d.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219005058 +0000" stop="20261219012019 +0000">
-    <title lang="en">PKTFLM_SHF_00347</title>
+    <title lang="en">Suta</title>
+    <desc lang="en">Suta (The Daughter) is the story of a bold and smart daughter who fights for the sacrifices of her mother which went unnoticed in the family. She emerges victorious and sees that her mother gains back her confidence.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/fff5829e-56cf-4fb4-a8c7-0e0463b7bf13.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219012020 +0000" stop="20261219015125 +0000">
-    <title lang="en">PKTFLM_SHF_00355</title>
+    <title lang="en">Catharsis</title>
+    <desc lang="en">A poignant journey of a man forced onto a path of self-discovery, exploring the depths of the human mind and spirit.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/0aa9c4bf-e80b-4004-8285-0fc0be112466.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219015125 +0000" stop="20261219022411 +0000">
-    <title lang="en">PKTFLM_SHF_00254</title>
+    <title lang="en">Threes A Couple</title>
+    <desc lang="en">3 Lives Change after they cross each other's path on one auspicious night.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/2aa84687-2b12-463b-b84c-2f4dcf819145.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219022412 +0000" stop="20261219023652 +0000">
-    <title lang="en">PKTFLM_SHF_00227</title>
+    <title lang="en">Tithlee</title>
+    <desc lang="en">Yamini, newly married, is getting ready to meet her mother-in-law, Reema's, friends and family. Reema suggests that Yamini should appear more presentable at the party and implies a preference for fair skin. Both Yamini and Reema's son, Ankush, want to challenge this prejudice, but they have different approaches.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>U - All Ages</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/d74cf032-dcce-4fd5-9341-822d0fdbb5b0.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219023652 +0000" stop="20261219030230 +0000">
-    <title lang="en">PKTFLM_SHF_00371</title>
+    <title lang="en">Kahwa</title>
+    <desc lang="en">Set in July 2016, in the kashmir valley, post the encounter of militant Burhan Wadi, a period that had resulted in the loss of almost 70 lives and injured over 11000 people. A young CRPF official called Surkhab is sent to kashmir as a part of his very first posting along with a few other officers in the very first week of this curfew. Although he so posted in a small base where the clashes were not seen, yet he senses a feeling of fear and tense throughout. Surkhab who is very proud &amp; committed army officer and at the same time mesmerised by the beauty of the valley and often wonders why a place so beautiful feels like a war zone. He arrives in the area and is assigned to maintain peace during the volatile period. He is determined to do his job with utmost sincerity and discipline. During one of his rounds, Surkhab meets Shaukhat, a tea seller, who is initially reluctant to interact with him due to the ongoing tensions. However, Surkhab insists on having a cup of tea with him, and slowly, they start talking about their lives and experiences. Shaukat has a grandson who loves to play cricket but is snatched the freedom of doing so due to the curfew. He gets together with some of his adult friends and they often secretly play gully cricket. As the curfew continues, Surkhab and Shaukat's bond grows stronger, and they discuss the unrest in the neighborhood, their families, and their dreams for a peaceful future. Despite their initial differences, Surkhab and Shaukhat find a common ground of acceptance and understanding over their shared cups of tea.However, this new found equation is put to the test when an unexpected event takes place, forcing them to confront their beliefs and loyalties. Kahwa is a story of how two individuals from vastly different backgrounds and ideologies can come together and form a bond of acceptance and empathy, even in the face of adversity.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>U - All Ages</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/f461ff7a-3133-44e6-95a2-9c3e93bd3cf7.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219030230 +0000" stop="20261219032819 +0000">
-    <title lang="en">PKTFLM_SHF_00377</title>
+    <title lang="en">Vishaad</title>
+    <desc lang="en">When a weary inspector is drawn to a reclusive scientist’s house on the edge of a quiet town, his investigation takes an unexpected turn. What begins as a routine inquiry slowly unfolds into an encounter with memory itself where loss finds an intangible resonance, and silence begins to speak. Vishaad is a lyrical meditation on grief, time, and the fragile human desire to regurgitate all that the heart has tried to bury.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>U - All Ages</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/df85800e-b09f-4962-a998-e7dd6ffe191d.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219032820 +0000" stop="20261219035745 +0000">
-    <title lang="en">PKTFLM_SHF_00236</title>
+    <title lang="en">Aflatoon</title>
+    <desc lang="en">A narrative unfolding the tale of two brothers residing far from their home, eager to dispatch a sweet treat to their unwell father.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/92c0f064-5770-45c2-9799-9bbb3676c48b.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219035745 +0000" stop="20261219043009 +0000">
-    <title lang="en">PKTFLM_SHF_00328</title>
+    <title lang="en">Ansh</title>
+    <desc lang="en">When Nidhi visits an orphanage with hopes of adopting, she is confronted by the unresolved trauma of losing her own child to kidnapping. As she battles grief and depression, she must find a way to heal and embrace life again. A poignant tale of loss, resilience, and the power of hope.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/698e44c0-92d3-4603-abe3-379134edc38e.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219043010 +0000" stop="20261219045746 +0000">
-    <title lang="en">PKTFLM_SHF_00346</title>
+    <title lang="en">Akhiri Parchi</title>
+    <desc lang="en">This movie serves as an inspirational tool for kids, helping them grasp the extent of their parents' sacrifices and efforts to ensure their lives are comfortable and fulfilling, despite challenging circumstances. It aims to convey a powerful message, encouraging children to maximize their available resources and strive for their best.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>U - All Ages</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/306dbf60-181b-4cc2-a785-64b7df83026b.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219045747 +0000" stop="20261219051610 +0000">
-    <title lang="en">PKTFLM_SHF_00064</title>
+    <title lang="en">Abba Ki Chaddi</title>
+    <desc lang="en">in Small town where she lives.. Whose husband used to bother her a lot and was responsible for everything, One day suddenly her husband starts fearing her in the name of his father's stick.she does not like his words,makes</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>A - 18+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/PKTFLM_SHF_00064.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219051610 +0000" stop="20261219062943 +0000">
-    <title lang="en">PKTFLM_SHF_00007</title>
+    <title lang="en">Baggage</title>
+    <desc lang="en">The film is about Sara’s journey as she goes about understanding her role in the greater scheme of things. Sara - who has lost her twin sister to a mysterious vanishing - is trying to come to grips with her loss.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>A - 18+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/PKTFLM_SHF_00007.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219062943 +0000" stop="20261219065412 +0000">
-    <title lang="en">PKTFLM_SHF_00080</title>
+    <title lang="en">Barat</title>
+    <desc lang="en">A Typical miser starts picking up a mysterious trail of money only to find out something unearthly lurking around!</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-16+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/PKTFLM_SHF_00080.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219065412 +0000" stop="20261219070358 +0000">
-    <title lang="en">PKTFLM_SHF_00285</title>
+    <title lang="en">Antahakaran</title>
+    <desc lang="en">As a devout Hindu seeks vengeance, his two associates with conflicting ideologies attempt to manipulate him.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/71fa5b68-eb71-4662-b151-5bdc4d00d214.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219070358 +0000" stop="20261219072501 +0000">
-    <title lang="en">PKTFLM_SHF_00055</title>
+    <title lang="en">A Notice</title>
+    <desc lang="en">Notice is a Hindi short film about a couple and the distance which gets created due a loss, it is about the unsaid things in a relationships.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>U - All Ages</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/PKTFLM_SHF_00055.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219072502 +0000" stop="20261219075348 +0000">
-    <title lang="en">PKTFLM_SHF_00280</title>
+    <title lang="en">A Tale Of An Onion Witch  Chapter 2</title>
+    <desc lang="en">One year after the mysterious events of part 1, a newly married couple comes across a lady who claims to be Mangla. They are warned about the 150-year-old Witch that wanders around at night asking for an Onion. Things go haywire when a small girl knocks for help at midnight.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/98435ee3-d7e3-4429-b8df-126fdc442d87.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219075348 +0000" stop="20261219082422 +0000">
-    <title lang="en">PKTFLM_SHF_00244</title>
+    <title lang="en">Adhure Poore Se Hum</title>
+    <desc lang="en">Two college time friends embark on a long drive on a Sunday morning, leaving their bustling city lives behind. As they amble through the hilly roads, they reveal to each other, their old longings and hidden pasts. Their rose tinted nostalgia is broken and they come face to face with their imperfect lives.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>U - All Ages</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/c75aa75f-f6e5-4500-99c4-4350da75c16e.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219082422 +0000" stop="20261219090423 +0000">
-    <title lang="en">PKTFLM_SHF_00314</title>
+    <title lang="en">Aam Ka Achaar</title>
+    <desc lang="en">Haunted by the riots that took his parents 20 years ago, Karan confronts the man who once loved him as a son—yet betrayed him in the worst way. Torn between revenge and forgiveness, he seeks meaning in the madness. A powerful story of loss, betrayal, and the fight for redemption.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/16eb8846-f7e9-492a-ab6b-f2817c1a3c18.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219090424 +0000" stop="20261219091404 +0000">
-    <title lang="en">PKTFLM_SHF_00197</title>
+    <title lang="en">Be Khush</title>
+    <desc lang="en">Be Khush' is a satire and commentary on commercialism and the society we live in. In a dystopian world, where happiness is scarce and nobody is happy, comes 'Be Khush'. A pill which can provide you happiness on any occasion. But what happens, when someone starts giving away happiness for free?</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/787a068e-0eca-4fec-a4da-788516388c2f.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219091405 +0000" stop="20261219093257 +0000">
-    <title lang="en">PKTFLM_SHF_00071</title>
+    <title lang="en">An Astrologer's Day</title>
+    <desc lang="en">Based on a short story by R.K. Narayan from Malgudi Days. A normal day in the life of an astrologer reveals a lot about him.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-16+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/PKTFLM_SHF_00071.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219093257 +0000" stop="20261219100534 +0000">
-    <title lang="en">PKTFLM_SHF_00048</title>
+    <title lang="en">10.30 Lets Go To School</title>
+    <desc lang="en">Disha is an ordinary village girl with dreams like any other kid. Not only does she love her father unconditionally, but also her books and school. Life takes an unexpected turn when her Baba and Bua decide to discontinue their education. Her fate is about to meet that of thousands of other children who drop out of school every year. However, it is not so easy to give up. She is intelligent, confident and above all, determined to get back what she rightfully deserves, her right to dream!</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-7+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/PKTFLM_SHF_00048.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219100535 +0000" stop="20261219103138 +0000">
-    <title lang="en">PKTFLM_SHF_00348</title>
+    <title lang="en">Ahsaas</title>
+    <desc lang="en">Ahsaas is the emotional journey of Sana, a devoted wife caught in society’s definition of a “complete woman.” As childlessness becomes a burden, her husband’s support becomes her strength—leading them to seek help and reclaim their peace, together.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>U - All Ages</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_PKTFLM/Mobile/coverart/bee4bd64-d32f-43ad-b9ed-a4732e91aadc.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219103138 +0000" stop="20261219104445 +0000">
-    <title lang="en">PKTFLM_SHF_00075</title>
+    <title lang="en">Arundeep Singh</title>
+    <desc lang="en">A man with a speech disorder who even struggles to do his day to day activities will face his greatest fear of dating a woman.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/PKTFLM_SHF_00075.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219104445 +0000" stop="20261219112556 +0000">
-    <title lang="en">PKTFLM_SHF_00025</title>
+    <title lang="en">Family</title>
+    <desc lang="en">Anvith's friend Karthik is leaving school and moving to another city as his parents are getting divorced. This news makes Anvith very sad. The reason for their divorce which Karthik reveals to Anvith is a regular heated argument between Karthik's parents. Then Anvith also starts noticing the same argument between his parents. So, Anvith decides to do everything right so that their parents don't fight, but end up ruining everything which leads to a more heated argument.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>U - All Ages</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/PKTFLM_SHF_00025.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219112557 +0000" stop="20261219114300 +0000">
-    <title lang="en">PKTFLM_SHF_00233</title>
+    <title lang="en">Bahar Aa Chaman Prakash</title>
+    <desc lang="en">Bahar Aa Chaman Prakash" delves into the story of a man reluctant to marry his lifelong acquaintance. Shutting himself away and avoiding his father, he faces the girl his father wishes him to wed. When she joins him and locks themselves in a room, they emerge with a revelation connected to the man's inner struggles. Will his father embrace this truth?</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/2ef2dec8-94de-437b-abf1-635aed280f65.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219114300 +0000" stop="20261219114904 +0000">
-    <title lang="en">PKTFLM_SHF_00070</title>
+    <title lang="en">Alvida</title>
+    <desc lang="en">Break-ups can be hard, but sometimes they are necessary. Sometimes, you need all your strength to let go and say ... Alvida.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>U - All Ages</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/PKTFLM_SHF_00070.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219114904 +0000" stop="20261219121106 +0000">
-    <title lang="en">PKTFLM_SHF_00067</title>
+    <title lang="en">ABC</title>
+    <desc lang="en">For some people life is about triumph against all odds, for some; life is only about complexities. Some walk through this road aimlessly and some; actually become the bridge. ABC is a short film that showcases the dichotomy between two extreme yet simple individuals. It is an empowering film which has the dexterity &amp; optimism to resonate amongst all sections of audience. As humans, we do tend to forget that we are but one world than just mere economy, that it can just take one human, just one moment, just one action to turn around the paths of millions. ABC; is just a sweet gentle reminder of this thought.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>U - All Ages</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/PKTFLM_SHF_00067.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219121106 +0000" stop="20261219123323 +0000">
-    <title lang="en">PKTFLM_SHF_00069</title>
+    <title lang="en">Agarbatti</title>
+    <desc lang="en">Bhola, who is mentally challenged but still manages to survive by himself, selling incense sticks on the roads. An accident takes place near bhola, he doesn’t see the person clearly who is driving the car. Will he be able to tell the police about this incident?</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/PKTFLM_SHF_00069.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219123324 +0000" stop="20261219125655 +0000">
-    <title lang="en">PKTFLM_SHF_00136</title>
+    <title lang="en">Harmless</title>
+    <desc lang="en">A boy down on his luck. A girl looking for thrills. A plot is hatched. A kidnapping is staged. As far as crimes go, this one seems harmless. But, as with all things, there is a price to pay. A hefty price. Harmless begins as a crime-thriller and develops into a dramatic adventure with a little bit of romance thrown in.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/PKTFLM_SHF_00136.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219125655 +0000" stop="20261219130818 +0000">
-    <title lang="en">PKTFLM_SHF_00029</title>
+    <title lang="en">Hack-her</title>
+    <desc lang="en">Shraddha, about to leave for America through a Corporate that is currently under attack by a hacker, who is on run by the police and is currently on every news channel. Between all this is Vishesh, who truly loves Shraddha, and now even she is going, just like his parents, leaving him all alone. But not everything we see is true, a hacker on a mission, a girl with ambitions, and a lover, sounds good right? But who is who? Do we know the entire truth? Find out everything in our upcoming short film "Hack-Her"</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>U - All Ages</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/PKTFLM_SHF_00029.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219130818 +0000" stop="20261219133131 +0000">
-    <title lang="en">PKTFLM_SHF_00028</title>
+    <title lang="en">Girl In Red</title>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-16+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/PKTFLM_SHF_00028.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219133132 +0000" stop="20261219135250 +0000">
-    <title lang="en">PKTFLM_SHF_00267</title>
+    <title lang="en">Ketaki</title>
+    <desc lang="en">At dusk in Mumbai, 22-year-old Ava hoped for a moment with her neighbor Harry, who hurried past, preoccupied. At home, Harry revealed stolen cash from a bank robbery. When Aaron demanded the money at gunpoint, Harry shot him dead. Hearing the shots, Ava discovered the scene and, confessing her love for Harry, chose to stay. They buried Aaron, symbolizing a new beginning. As they prepared to flee, Ava's past caught up with them, leading to another gunshot as they escaped, with the haunting "Behri Duniya" playing on.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/bd27be69-e000-4e35-b271-0acdedbb82ec.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219135251 +0000" stop="20261219141215 +0000">
-    <title lang="en">PKTFLM_SHF_00132</title>
+    <title lang="en">Green Screen</title>
+    <desc lang="en">One day he find something and with the help of his friend, try to fulfill his dream. But, fate has a different game. The world of the 'Haves' and their desire for the little things in lives that eludes them and the desires invoked by Screen, which teaches us to salivate over things we never knew, otherwise existed. Sometimes small things matter the most.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>U - All Ages</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/PKTFLM_SHF_00132.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219141215 +0000" stop="20261219143712 +0000">
-    <title lang="en">PKTFLM_SHF_00033</title>
+    <title lang="en">Housewarming</title>
+    <desc lang="en">A short film signifying how the energies we invite into our house affect us.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-16+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/PKTFLM_SHF_00033.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219143712 +0000" stop="20261219150804 +0000">
-    <title lang="en">PKTFLM_SHF_00135</title>
+    <title lang="en">Harshit</title>
+    <desc lang="en">This film is inspired by Shakespeare's Hamlet, written by Dhruva Harsh. It contains all the Shakespearean elements like, betrayal, love, hatred, revenge, sexual jealousy, poetic justice and dilemma of existence. Harshit is a protagonist synonymous to Hamlet, a Hindu boy living in a Muslim dominated area in Mumbai, India, loves Rahila, his neighbour. Later on fate plays a game in which two innocents, Harshit n Rahila are trapped.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>A - 18+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/PKTFLM_SHF_00135.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219150804 +0000" stop="20261219155008 +0000">
-    <title lang="en">PKTFLM_SHF_00223</title>
+    <title lang="en">Pravaah The Flow</title>
+    <desc lang="en">This story is about this Nature photographer Shivoham. Through his travel, he likes to explore and capture wonderful, breath taking creations of nature and places. But how can a journey be complete, without interesting escapades? 5 different locations, 5 different interactions revealing the darkest secrets, depth of life, deep hidden emotions and finally, ending the journey with an experience that leaves him all rejuvenated…as if he had a new birth and gets him all set for the next one.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/463af047-cde9-4135-872a-1a6d9986192b.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219155008 +0000" stop="20261219160624 +0000">
-    <title lang="en">PKTFLM_SHF_00133</title>
+    <title lang="en">Gutargu</title>
+    <desc lang="en">Gutargu is a romantic Hindi short story about a guy a girl who admire each other, and are falling for each other secretly. Their unusual love story takes place on a rooftop. Will their love story have a happy ending?</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/PKTFLM_SHF_00133.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219160624 +0000" stop="20261219161541 +0000">
-    <title lang="en">PKTFLM_SHF_00256</title>
+    <title lang="en">Horror Chapters</title>
+    <desc lang="en">Many horror events, interaction with super natural possibilities. Exploring the Paranormal</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/df09cf88-7d48-4c6d-99c3-edb0cdec2763.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219161541 +0000" stop="20261219163630 +0000">
-    <title lang="en">PKTFLM_SHF_00151</title>
+    <title lang="en">Kamera</title>
+    <desc lang="en">He is a 12 years old boy, who works in a garbage dump and lives in the slum along with his mother. Both have different ideologies towards life. He is a staunch believer of being positive and has a dream of spreading smiles. But, his mother is a frustrated woman. While working, he finds a digital camera in the dump. His friend tells him that people smile whenever you point it towards them. He soon realizes the same and gets all thrilled to spread smiles including his mother. Unfortunately, the camera gets lost and all his dreams get shattered. What happens next is the core of the film. The story revolves around the perception of a small kid who wants to follow his dreams.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>U - All Ages</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/PKTFLM_SHF_00151.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219163630 +0000" stop="20261219165620 +0000">
-    <title lang="en">PKTFLM_SHF_00240</title>
+    <title lang="en">Hearts Awash In Sapphire Light</title>
+    <desc lang="en">Hearts Awash in Sapphire Light unfolds the tale of two individuals who encounter each other one evening, initially under less-than-ideal circumstances. At first, they engage in petty arguments over trivial matters. However, as time passes, the undeniable power of their connection becomes evident, serving as a poignant reminder that sometimes, the most extraordinary journeys take place within the depths of our own hearts.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/web/cover/b88f4426-2732-4fa9-826f-645665462135.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219165621 +0000" stop="20261219172009 +0000">
-    <title lang="en">PKTFLM_SHF_00032</title>
+    <title lang="en">Holding Back</title>
+    <desc lang="en">Short Film Holding back a short film is based on a true incident in 1999, of Shiva, a young man suffering from blood cancer and who, unfortunately, passed away during the journey while traveling by train from Bangalore to Chennai, for a friend’s marriage. Shiva was traveling with his mom and elder cousin Suresh. This film deals with the mother’s emotional journey of her son’s death. The pivotal character- Mother, is played by the national award winner Seema Biswas, popularly known for her role in and as the Bandit Queen; while Father is played by national award-winning director-writer Ananth Mahadevan; Coolie is played by Aditya Lakhia (Kachra) of Lagaan fame; Cousin brother is played by Raj Arjun, main lead in Shabri and Kaalo, Shiva, the son is played by Kunal Kumar with supporting roles played by Marathi theatre and film veterans, Pradeep Patwardhan and Jaywanth Wadekar. Background score is to be given by Anurag Saikia, the national award winner for the music of Yugadrashta in 2014. The camerawork is done by Pushpank Gawade who won the best award for Cinematography for the film Kaalo in South Africa film festival 2012.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>U - All Ages</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/PKTFLM_SHF_00032.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219172010 +0000" stop="20261219174640 +0000">
-    <title lang="en">PKTFLM_SHF_00338</title>
+    <title lang="en">Hum Types</title>
+    <desc lang="en">Charu, a girl from high society, faces her own struggles. One night, she meets Makrand, a boy from a low social class. Initially, their class difference creates a barrier, but as they spend time together, Charu realizes they share more similarities than differences. Through moments of vulnerability and connection, they discover their common humanity.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-13+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/cd6cf0ad-fe24-4d37-b383-6a97d47ce3d1.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219174641 +0000" stop="20261219175741 +0000">
-    <title lang="en">PKTFLM_SHF_00130</title>
+    <title lang="en">Girgit</title>
+    <desc lang="en">The film is an adaptation of Anton Chekhov's short story Chameleon. It tells a cheeky tale of injustice and corruption exposing the insincerity of public officials and selfish interests that aggravate or subdue their actions.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>U - All Ages</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/PKTFLM_SHF_00130.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219175741 +0000" stop="20261219182427 +0000">
-    <title lang="en">PKTFLM_SHF_00152</title>
+    <title lang="en">Kajal</title>
+    <desc lang="en">Like all elements, humans have a saturation point. What happens when a woman a constantly bullied by her boss, harassed by strangers and abused by her husband finds an abandoned package one night? A package that holds an answer to all her demons. A package that triggers an inner change in her the moment that she lays eyes on it. Kohl captures a turning point in the life of a woman, in a world claimed by men.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>UA-16+</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/PKTFLM_SHF_00152.png"/>
   </programme>
   <programme channel="p_pktflm" start="20261219182427 +0000" stop="20261219183514 +0000">
-    <title lang="en">PKTFLM_SHF_00139</title>
+    <title lang="en">Hey Listen!</title>
+    <desc lang="en">After a few years of their breakup, Dhruv and Vidya finally got in touch with each other and decide to meet at the same place they used to hang out. All the memories were flashed, which lead them into a huge fight mixed with a lot of emotions that were buried within them years ago, and follows into an open end to the story.</desc>
+    <language>Hindi</language>
+    <rating>
+      <value>U - All Ages</value>
+    </rating>
+    <icon src="https://dnuk7lvye3m03.cloudfront.net/runntv/partners/PKTFLM/poster/mobile/cover/PKTFLM_SHF_00139.png"/>
   </programme>
   <programme channel="p_runact" start="20261218150510 +0000" stop="20261218165734 +0000">
     <title lang="en">The Catcher Was A Spy</title>
