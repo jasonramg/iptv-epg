@@ -21,7 +21,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          fetch-depth: 1
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -44,5 +44,25 @@ jobs:
           fi
 
           git commit -m "Update EPG status table"
-          git pull --rebase origin main
-          git push
+
+          for attempt in 1 2 3 4 5; do
+            if git push origin HEAD:main; then
+              echo "EPG status table updated."
+              exit 0
+            fi
+
+            echo "Push failed (attempt ${attempt}); refreshing latest main..."
+            sleep $((attempt * 5))
+            git fetch --depth 1 origin main || true
+            git reset --hard origin/main
+            python .github/scripts/update_status.py
+            git add README.md
+            if git diff --cached --quiet; then
+              echo "No changes to commit after refresh."
+              exit 0
+            fi
+            git commit -m "Update EPG status table"
+          done
+
+          echo "Failed to publish EPG status table after 5 attempts."
+          exit 1
