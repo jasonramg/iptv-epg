@@ -1,0 +1,67 @@
+name: Compact EPG History
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 20 * * 0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: compact-history
+  cancel-in-progress: false
+
+jobs:
+  compact:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout snapshot
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Squash history to current snapshot
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch --depth 1 origin main
+          BASE_SHA=$(git rev-parse origin/main)
+
+          for i in 1 2 3; do
+            TREE=$(git rev-parse "${BASE_SHA}^{tree}")
+            NEW_COMMIT=$(git commit-tree "$TREE" -m "Compact EPG history snapshot ($(TZ=Asia/Kolkata date '+%Y-%m-%d %H:%M IST'))")
+            if git push --force-with-lease=refs/heads/main:${BASE_SHA} origin "${NEW_COMMIT}:refs/heads/main"; then
+              echo "Compacted main to single commit ${NEW_COMMIT}."
+              exit 0
+            fi
+            echo "Main changed while compacting (attempt ${i}); retrying..."
+            sleep 5
+            git fetch --depth 1 origin main
+            BASE_SHA=$(git rev-parse origin/main)
+          done
+          echo "Compaction failed because main kept changing."
+          exit 1
+
+      - name: Send Telegram report
+        if: always()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          JOB_STATUS: ${{ job.status }}
+          EVENT_NAME: ${{ github.event_name }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if [ -z "${TELEGRAM_BOT_TOKEN}" ] || [ -z "${TELEGRAM_CHAT_ID}" ]; then
+            echo "Telegram secrets are not configured; skipping report."
+            exit 0
+          fi
+          case "${JOB_STATUS}" in
+            success) ICON="OK" ;;
+            cancelled|skipped) ICON="WARN" ;;
+            *) ICON="FAIL" ;;
+          esac
+          MESSAGE=$(printf '[%s] EPG History Cleanup: %s\n\nRepository: %s\nWorkflow: %s\nTrigger: %s\nTime: %s\nRun: %s'             "$ICON" "$JOB_STATUS" "${{ github.repository }}" "${{ github.workflow }}"             "$EVENT_NAME" "$(TZ=Asia/Kolkata date '+%Y-%m-%d %H:%M:%S IST')" "$RUN_URL")
+          curl -sS --max-time 30 -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage"             --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}"             --data-urlencode "text=${MESSAGE}"             --data-urlencode "disable_web_page_preview=true" >/dev/null || echo "Telegram notification failed."
