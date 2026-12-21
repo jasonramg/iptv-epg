@@ -82,10 +82,12 @@ epg/
 ├── airtel.xml       airtel.xml.gz
 ├── dishtv.xml       dishtv.xml.gz
 ├── jiotv.xml        jiotv.xml.gz
+├── plextv.xml       plextv.xml.gz
 ├── runntv.xml       runntv.xml.gz
 ├── slingtv.xml      slingtv.xml.gz
 ├── sundirectgo.xml  sundirectgo.xml.gz
 ├── sunnxt.xml       sunnxt.xml.gz
+├── swifttv.xml      swifttv.xml.gz
 ├── tataplay.xml     tataplay.xml.gz
 ├── vzy.xml          vzy.xml.gz
 ├── yupptv.xml       yupptv.xml.gz
