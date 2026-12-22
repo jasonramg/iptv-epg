@@ -1,332 +1,10 @@
 [
     {
-        "id": "blyflx",
-        "name": "NH BollyFlix",
-        "category": "Movies",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/BLYFLX/Web/thumbnail/a3b425cc-d6bd-4618-b78f-27c875df5da5.png",
-        "stream": "https://nh-runntv-blyflx.cdn.runn.tv/nhstdz/stream/blyflx/playlist.m3u8"
-    },
-    {
-        "id": "blygld",
-        "name": "NH BollyGold",
-        "category": "Movies",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/BLYGLD/Web/thumbnail/d4eada62-e3ab-48b9-afe7-44942db7cf00.png",
-        "stream": "https://nh-runntv-blygld.cdn.runn.tv/nhstdz/stream/blygld/playlist.m3u8"
-    },
-    {
-        "id": "blywcm",
-        "name": "Eros Universe Bollywood Cinema",
-        "category": "Movies",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/BLYWCM/Web/thumbnail/26a59852-eecf-4255-b59b-efeb012344fb.png",
-        "stream": "https://eros-blywdcnm.cdn.runn.tv/eros/stream/blywcm/playlist.m3u8"
-    },
-    {
-        "id": "rojmov",
-        "name": "ROJA MOVIES",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ROJMOV/Web/thumbnail/6b874523-6513-40f3-9492-aff6a595ad98.png",
-        "stream": "https://rojadigital.cdn.runn.tv/rojamovies/rojamovies/index.m3u8"
-    },
-    {
-        "id": "zeesfl",
-        "name": "Zee South Flix",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEESFL/Web/thumbnail/7837e5a0-cf59-4fa5-9c7a-4453ef46f141.png",
-        "stream": "https://zfast.cdn.runn.tv/zfast/stream/zeesfl/ext/playlist.m3u8"
-    },
-    {
         "id": "ersent",
         "name": "Eros Universe Entertainment",
         "category": "Movies",
         "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ERSENT/Web/thumbnail/4b435974-1477-4e41-a8ea-bf05ddf4113b.png",
         "stream": "https://eros-entrtnmnt.cdn.runn.tv/eros/stream/ersent/playlist.m3u8"
-    },
-    {
-        "id": "blyrag",
-        "name": "NH BollyRaga",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/BLYRAG/Web/thumbnail/edac5b07-addf-45c8-97fb-77af5ff4831b.png",
-        "stream": "https://nh-runntv-blyrag.cdn.runn.tv/nhstdz/stream/blyrag/playlist.m3u8"
-    },
-    {
-        "id": "sagmus",
-        "name": "Saga Music",
-        "category": "Music",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/SAGMUS/Web/thumbnail/f25166ec-57f6-47af-bd0d-93fa3c662991.png",
-        "stream": "https://runntv.kableone.com/hls/live/2111218/SagaMusic/master.m3u8"
-    },
-    {
-        "id": "epimus",
-        "name": "Epic Music",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/EPIMUS/Web/thumbnail/919eb232-55eb-421c-abdb-9888880fdb57.png",
-        "stream": "https://epicmusic.cdn.runn.tv/master.m3u8"
-    },
-    {
-        "id": "ptcmus",
-        "name": "PTC Music",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PTCMUS/Web/thumbnail/518f2270-80c7-4e67-8824-618027dd71de.png",
-        "stream": "https://ptc.cdn.runn.tv/ptc_musicCDN/master/playlist.m3u8"
-    },
-    {
-        "id": "p_pktflm",
-        "name": "Pocket Films",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_PKTFLM/Web/thumbnail/logo_web.png",
-        "stream": "https://pktflm.cdn.runn.tv/runntv/stream/p_pktflm/playlist.m3u8"
-    },
-    {
-        "id": "pitcom",
-        "name": "Pitaara Comedy",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PITCOM/Web/thumbnail/7dbe24ad-ae8e-4f50-a44c-dd7b2ea97ccc.png",
-        "stream": "https://pitaaratv.cdn.runn.tv/ptnr-RunnTV/title-Pitaara_Comedy/v1/vglive-sk-217489/playlist.m3u8"
-    },
-    {
-        "id": "pitara",
-        "name": "Pitaara TV",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PITARA/Web/thumbnail/f80dc323-cd86-4001-ae97-f22f66da030b.png",
-        "stream": "https://pitaaratv.cdn.runn.tv/ptnr-RunnTV/title-PitaaraTV_NonSSAI/v1/vglive-sk-326599/playlist.m3u8"
-    },
-    {
-        "id": "swasto",
-        "name": "Swastik Stories",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/SWASTO/Web/thumbnail/5f09744f-ffd9-4ae1-8baa-324589fd171c.png",
-        "stream": "https://amg14122-amg14122c1-amgplt0249.playout.now3.amagi.tv/playout/amg14122/amg14122c1/amgplt0249/amgplt0249.m3u8"
-    },
-    {
-        "id": "mangot",
-        "name": "Mango Mobile TV",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/MANGOT/Web/thumbnail/a34f6ed6-2c01-4c7e-9d46-97bb2a83de13.png",
-        "stream": "https://amg01911-amg01911c2-amgplt0249.playout.now3.amagi.tv/playout/amg01911/amg01911c2/amgplt0249/amgplt0249.m3u8"
-    },
-    {
-        "id": "dicmed",
-        "name": "Dice Media",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/DICMED/Web/thumbnail/0aa6a674-abc8-47d5-90ca-71bf92597042.png",
-        "stream": "https://dicemedia.cdn.runn.tv/pocketaces/stream/dicmed/playlist.m3u8"
-    },
-    {
-        "id": "filcop",
-        "name": "Filter Copy",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/FILCOP/Web/thumbnail/3dc5c491-2433-494e-a15e-2ebfd3baef65.png",
-        "stream": "https://filtercopy.cdn.runn.tv/pocketaces/stream/fltrcopy/playlist.m3u8"
-    },
-    {
-        "id": "gtcpun",
-        "name": "GTC Punjabi",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/GTCPUN/Web/thumbnail/1f1b329c-f534-4206-80a2-173e0e75f154.png",
-        "stream": "https://gtc.ottlive.co.in/gtcpunjabi/index.m3u8"
-    },
-    {
-        "id": "punsho",
-        "name": "Punjabi Shorts",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PUNSHO/Web/thumbnail/d41fab8a-7d24-4304-9dae-9b1952bb7201.png",
-        "stream": "https://gtc.ottlive.co.in/punjabshort/index.m3u8"
-    },
-    {
-        "id": "kuting",
-        "name": "Kutingg",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/KUTING/Web/thumbnail/e17460cc-7367-4740-8d17-4dcc0ca88a60.png",
-        "stream": "https://balajitelefilms-runntv.vgcdn.net/vglive-sk-864130/v1/019d675553f51ea540a815e5635b31/019d67562bdd1ea540a815e5635b34/playlist.m3u8"
-    },
-    {
-        "id": "zeecom",
-        "name": "Zee Comedy Nation",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEECOM/Web/thumbnail/e1c3bbeb-c5eb-4bda-b34d-71039ce4193a.png",
-        "stream": "https://zfast.cdn.runn.tv/zfast/stream/zeecom/ext/playlist.m3u8"
-    },
-    {
-        "id": "epicri",
-        "name": "Epic Crimes",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/EPICRI/Web/thumbnail/05cdcd76-5571-453c-ae5c-b60c13cbb878.png",
-        "stream": "https://epiccrimes.cdn.runn.tv/master.m3u8"
-    },
-    {
-        "id": "epibha",
-        "name": "Epic Bharat",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/EPIBHA/Web/thumbnail/f97bbe0e-7d3e-4545-a1ee-d0423d64bd92.png",
-        "stream": "https://epicbharat.cdn.runn.tv/master.m3u8"
-    },
-    {
-        "id": "ptcgol",
-        "name": "PTC Punjabi Gold",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PTCGOL/Web/thumbnail/d43b3ca8-6963-4a91-9224-a9f701aa38e4.png",
-        "stream": "https://ptc.cdn.runn.tv/ptc_punjabi_goldCDN/master/playlist.m3u8"
-    },
-    {
-        "id": "zeehor",
-        "name": "Zee Horror Nights",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEHOR/Web/thumbnail/74b334dc-0c07-43ef-96b2-67ac4277635e.png",
-        "stream": "https://zfast.cdn.runn.tv/zfast/stream/zeehor/ext/playlist.m3u8"
-    },
-    {
-        "id": "epictv",
-        "name": "Epic TV",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/EPICTV/Web/thumbnail/1616ee00-74bc-4558-8b45-8ffc8ebe45a0.png",
-        "stream": "https://epictv.cdn.runn.tv/master.m3u8"
-    },
-    {
-        "id": "epibho",
-        "name": "Epic Bhojpuri",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/EPIBHO/Web/thumbnail/0f70c8c4-1f06-4a64-a937-16793d801c2b.png",
-        "stream": "https://epicbhojpuri.cdn.runn.tv/master.m3u8"
-    },
-    {
-        "id": "docbay",
-        "name": "DocuBay",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/DOCBAY/Web/thumbnail/6ec98665-3f62-4db1-ae8d-6858cc09d95f.png",
-        "stream": "https://epicdocubay.cdn.runn.tv/master.m3u8"
-    },
-    {
-        "id": "ptcpun",
-        "name": "PTC Punjabi",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PTCPUN/Web/thumbnail/ce1682d5-f45a-4927-aa85-14d3df903255.png",
-        "stream": "https://ptc.cdn.runn.tv/ptc_punjabiCDN/master/playlist.m3u8"
-    },
-    {
-        "id": "zeedil",
-        "name": "Zee Dil Se",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEDIL/Web/thumbnail/129b4d55-4ecd-4576-8e1d-03f005c3ce54.png",
-        "stream": "https://zfast.cdn.runn.tv/zfast/stream/zeedil/ext/playlist.m3u8"
-    },
-    {
-        "id": "rojatv",
-        "name": "ROJA TV",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ROJATV/Web/thumbnail/0a536aed-c034-4e31-afe1-84af0a123143.png",
-        "stream": "https://rojadigital.cdn.runn.tv/rojatv/rojatv/index.m3u8"
-    },
-    {
-        "id": "newnat",
-        "name": "News Nation",
-        "category": "News",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NEWNAT/Web/thumbnail/NEWS NATION Channel Logo.png",
-        "stream": "https://newsnation.cdn.runn.tv/national/master_nnna_runntv.m3u8"
-    },
-    {
-        "id": "nnatuk",
-        "name": "News State UP/UK",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNATUK/Web/thumbnail/aa098647-c807-4387-9be0-61289f46ad44.png",
-        "stream": "https://newsnation.cdn.runn.tv/nnup/master_nnup_runntv.m3u8"
-    },
-    {
-        "id": "nnmpcg",
-        "name": "News State MP/CG",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNMPCG/Web/thumbnail/9f9d37e6-f0d4-4f11-a97f-00c8cb5913f6.png",
-        "stream": "https://newsnation.cdn.runn.tv/nnmp/master_nnmp_runntv.m3u8"
-    },
-    {
-        "id": "nnbrjh",
-        "name": "News State Bihar/JH",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNBRJH/Web/thumbnail/0bc7c29a-d308-4e2e-bfdc-c2f61629d20f.png",
-        "stream": "https://newsnation.cdn.runn.tv/nnbrjh/master_nnbrjh_runntv.m3u8"
-    },
-    {
-        "id": "nnpbhr",
-        "name": "News State Punjab/HR",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNPBHR/Web/thumbnail/b43717d4-5505-40d2-883e-9debd775ef4e.png",
-        "stream": "https://newsnation.cdn.runn.tv/nnpunj/master_nnpunj_runntv.m3u8"
-    },
-    {
-        "id": "gtcnew",
-        "name": "GTC News",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/GTCNEW/Web/thumbnail/2dd84780-dad8-4485-819e-afb57d0f0e1a.png",
-        "stream": "https://gtc.ottlive.co.in/gtcnews/index.m3u8"
-    },
-    {
-        "id": "rkanda",
-        "name": "Republic Kannada",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RKANDA/Web/thumbnail/2edbf53c-b596-447d-a3b8-83f0fb5bb431.png",
-        "stream": "https://rkannada.cdn.runn.tv/amg01218c4/hls.m3u8"
-    },
-    {
-        "id": "rpbctv",
-        "name": "Republic TV",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RPBCTV/Web/thumbnail/bd2d2d53-fc47-421a-b58a-a49f3da47d5a.png",
-        "stream": "https://republictv.cdn.runn.tv/amg01218c6/hls.m3u8"
-    },
-    {
-        "id": "rbusns",
-        "name": "Republic Business",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RBUSNS/Web/thumbnail/0612c2a9-b7f2-4adb-8e84-338a3b06c9e3.png",
-        "stream": "https://rbusiness.cdn.runn.tv/amg01218c8/hls.m3u8"
-    },
-    {
-        "id": "rbhart",
-        "name": "Republic Bharat",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RBHART/Web/thumbnail/d61817ba-3ddf-4617-8ec7-cc0e4c1f89ad.png",
-        "stream": "https://rbharat.cdn.runn.tv/amg01218c7/hls.m3u8"
-    },
-    {
-        "id": "rbngla",
-        "name": "Republic Bangla",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RBNGLA/Web/thumbnail/8f6e4793-8039-4baf-b031-f8a4266ca27d.png",
-        "stream": "https://rbangla.cdn.runn.tv/amg01218c5/hls.m3u8"
-    },
-    {
-        "id": "ptcnew",
-        "name": "PTC News",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PTCNEW/Web/thumbnail/78f77f73-e0c9-4bfa-934e-748c60d1c06a.png",
-        "stream": "https://ptc.cdn.runn.tv/ptc_newsCDN/master/playlist.m3u8"
-    },
-    {
-        "id": "epikid",
-        "name": "Epic Kids",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/EPIKID/Web/thumbnail/c2508d05-17e7-4562-a3da-466a811122e2.png",
-        "stream": "https://epickids.cdn.runn.tv/master.m3u8"
-    },
-    {
-        "id": "amuspo",
-        "name": "Amuzi Sports",
-        "category": "Sports",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/AMUSPO/Web/thumbnail/22a7374c-1090-4a08-b461-57b7c777be64.png",
-        "stream": "https://amuzi-sports.cdn.runn.tv/amuzisports/stream/amzspt/playlist.m3u8"
-    },
-    {
-        "id": "divdiv",
-        "name": "Divya TV",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/DIVDIV/Mobile/thumbnail/2e4bed94-9351-4ca8-9e99-9b2b6795ae5d.png",
-        "stream": "https://pitaaratv.cdn.runn.tv/ptnr-RunnTV/title-DivyaTV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/vglive-sk-906482/playlist.m3u8"
-    },
-    {
-        "id": "sikrat",
-        "name": "Sikh Ratnavali",
-        "category": "Entertainment",
-        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/SIKRAT/Web/thumbnail/16451ec3-88b2-4dfa-91db-585da3bd3e96.png",
-        "stream": "https://runntv.kableone.com/hls/live/2111218/SikhRatnavali/master.m3u8"
     },
     {
         "id": "altmov",
@@ -350,6 +28,20 @@
         "stream": "https://runthr.cdn.runn.tv/runntv/stream/p_runthr/playlist.m3u8"
     },
     {
+        "id": "blyflx",
+        "name": "NH BollyFlix",
+        "category": "Movies",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/BLYFLX/Web/thumbnail/a3b425cc-d6bd-4618-b78f-27c875df5da5.png",
+        "stream": "https://nh-runntv-blyflx.cdn.runn.tv/nhstdz/stream/blyflx/playlist.m3u8"
+    },
+    {
+        "id": "blywcm",
+        "name": "Eros Universe Bollywood Cinema",
+        "category": "Movies",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/BLYWCM/Web/thumbnail/26a59852-eecf-4255-b59b-efeb012344fb.png",
+        "stream": "https://eros-blywdcnm.cdn.runn.tv/eros/stream/blywcm/playlist.m3u8"
+    },
+    {
         "id": "p_supjio",
         "name": "Superfine Hindi",
         "category": "Entertainment",
@@ -362,6 +54,13 @@
         "category": "Entertainment",
         "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_SMRBOL/Web/thumbnail/logo_web.png",
         "stream": "https://smr-runntv-blywd.cdn.runn.tv/shemaroo/stream/smrbol/playlist.m3u8"
+    },
+    {
+        "id": "blygld",
+        "name": "NH BollyGold",
+        "category": "Movies",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/BLYGLD/Web/thumbnail/d4eada62-e3ab-48b9-afe7-44942db7cf00.png",
+        "stream": "https://nh-runntv-blygld.cdn.runn.tv/nhstdz/stream/blygld/playlist.m3u8"
     },
     {
         "id": "suptel",
@@ -392,6 +91,20 @@
         "stream": "https://nhtamil.cdn.runn.tv/nhstdz/stream/nhtamil/playlist.m3u8"
     },
     {
+        "id": "zeesfl",
+        "name": "Zee South Flix",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEESFL/Web/thumbnail/7837e5a0-cf59-4fa5-9c7a-4453ef46f141.png",
+        "stream": "https://zfast.cdn.runn.tv/zfast/stream/zeesfl/ext/playlist.m3u8"
+    },
+    {
+        "id": "rojmov",
+        "name": "ROJA MOVIES",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ROJMOV/Web/thumbnail/6b874523-6513-40f3-9492-aff6a595ad98.png",
+        "stream": "https://rojadigital.cdn.runn.tv/rojamovies/rojamovies/index.m3u8"
+    },
+    {
         "id": "b4ukad",
         "name": "B4U Kadak",
         "category": "Entertainment",
@@ -411,6 +124,13 @@
         "category": "Entertainment",
         "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/B4UBHO/Web/thumbnail/1843e74c-cf03-4baa-91f1-d81f925fb2a3.png",
         "stream": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8"
+    },
+    {
+        "id": "epimus",
+        "name": "Epic Music",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/EPIMUS/Web/thumbnail/919eb232-55eb-421c-abdb-9888880fdb57.png",
+        "stream": "https://epicmusic.cdn.runn.tv/master.m3u8"
     },
     {
         "id": "run9xm",
@@ -448,11 +168,32 @@
         "stream": "https://9x.cdn.runn.tv/9X_Jalwa/master.m3u8"
     },
     {
+        "id": "blyrag",
+        "name": "NH BollyRaga",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/BLYRAG/Web/thumbnail/edac5b07-addf-45c8-97fb-77af5ff4831b.png",
+        "stream": "https://nh-runntv-blyrag.cdn.runn.tv/nhstdz/stream/blyrag/playlist.m3u8"
+    },
+    {
         "id": "saghar",
         "name": "Saga Music Haryanvi",
         "category": "Music",
         "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/SAGHAR/Web/thumbnail/20e8e32d-8c49-409d-8757-8f58e139c0d9.png",
         "stream": "https://runntv.kableone.com/hls/live/2111218/SagaHaryanvi/master.m3u8"
+    },
+    {
+        "id": "sagmus",
+        "name": "Saga Music",
+        "category": "Music",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/SAGMUS/Web/thumbnail/f25166ec-57f6-47af-bd0d-93fa3c662991.png",
+        "stream": "https://runntv.kableone.com/hls/live/2111218/SagaMusic/master.m3u8"
+    },
+    {
+        "id": "ptcmus",
+        "name": "PTC Music",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PTCMUS/Web/thumbnail/518f2270-80c7-4e67-8824-618027dd71de.png",
+        "stream": "https://ptc.cdn.runn.tv/ptc_musicCDN/master/playlist.m3u8"
     },
     {
         "id": "primus",
@@ -462,6 +203,20 @@
         "stream": "https://primenetwork.rojadigital.com/prime/music/index.m3u8"
     },
     {
+        "id": "zeecom",
+        "name": "Zee Comedy Nation",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEECOM/Web/thumbnail/e1c3bbeb-c5eb-4bda-b34d-71039ce4193a.png",
+        "stream": "https://zfast.cdn.runn.tv/zfast/stream/zeecom/ext/playlist.m3u8"
+    },
+    {
+        "id": "epicri",
+        "name": "Epic Crimes",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/EPICRI/Web/thumbnail/05cdcd76-5571-453c-ae5c-b60c13cbb878.png",
+        "stream": "https://epiccrimes.cdn.runn.tv/master.m3u8"
+    },
+    {
         "id": "animax",
         "name": "Animax",
         "category": "Entertainment",
@@ -469,11 +224,32 @@
         "stream": "https://animax.cdn.runn.tv/amg02159c9/hls.m3u8"
     },
     {
+        "id": "zeedil",
+        "name": "Zee Dil Se",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEDIL/Web/thumbnail/129b4d55-4ecd-4576-8e1d-03f005c3ce54.png",
+        "stream": "https://zfast.cdn.runn.tv/zfast/stream/zeedil/ext/playlist.m3u8"
+    },
+    {
         "id": "mrbean",
         "name": "Mr Bean",
         "category": "Entertainment",
         "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/MRBEAN/Web/thumbnail/1dcd90af-d67d-4b69-966b-fac3c70d350f.png",
         "stream": "https://mrbeanus.cdn.runn.tv/master.m3u8"
+    },
+    {
+        "id": "pitcom",
+        "name": "Pitaara Comedy",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PITCOM/Web/thumbnail/7dbe24ad-ae8e-4f50-a44c-dd7b2ea97ccc.png",
+        "stream": "https://pitaaratv.cdn.runn.tv/ptnr-RunnTV/title-Pitaara_Comedy/v1/vglive-sk-217489/playlist.m3u8"
+    },
+    {
+        "id": "zeehor",
+        "name": "Zee Horror Nights",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ZEEHOR/Web/thumbnail/74b334dc-0c07-43ef-96b2-67ac4277635e.png",
+        "stream": "https://zfast.cdn.runn.tv/zfast/stream/zeehor/ext/playlist.m3u8"
     },
     {
         "id": "p_supflm",
@@ -490,11 +266,46 @@
         "stream": "https://kcm.cdn.runn.tv/amg02159c10/hls.m3u8"
     },
     {
+        "id": "epibha",
+        "name": "Epic Bharat",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/EPIBHA/Web/thumbnail/f97bbe0e-7d3e-4545-a1ee-d0423d64bd92.png",
+        "stream": "https://epicbharat.cdn.runn.tv/master.m3u8"
+    },
+    {
+        "id": "swasto",
+        "name": "Swastik Stories",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/SWASTO/Web/thumbnail/5f09744f-ffd9-4ae1-8baa-324589fd171c.png",
+        "stream": "https://amg14122-amg14122c1-amgplt0249.playout.now3.amagi.tv/playout/amg14122/amg14122c1/amgplt0249/amgplt0249.m3u8"
+    },
+    {
+        "id": "p_pktflm",
+        "name": "Pocket Films",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_PKTFLM/Web/thumbnail/logo_web.png",
+        "stream": "https://pktflm.cdn.runn.tv/runntv/stream/p_pktflm/playlist.m3u8"
+    },
+    {
         "id": "jusgag",
         "name": "Just For Laugh Gags",
         "category": "Entertainment",
         "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/JUSGAG/Mobile/thumbnail/325ec691-30b6-4f83-b158-ed37c8f6388e.png",
         "stream": "https://streams2.sofast.tv/ptnr-runntv/title-JUST_FOR_LAUGHS_GAGS/sofastplayout/4c727f82-d2ec-4a07-870c-49a6f22ee6f9_0_HLS/manifest.m3u8"
+    },
+    {
+        "id": "pitara",
+        "name": "Pitaara TV",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PITARA/Web/thumbnail/f80dc323-cd86-4001-ae97-f22f66da030b.png",
+        "stream": "https://pitaaratv.cdn.runn.tv/ptnr-RunnTV/title-PitaaraTV_NonSSAI/v1/vglive-sk-326599/playlist.m3u8"
+    },
+    {
+        "id": "kuting",
+        "name": "Kutingg",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/KUTING/Web/thumbnail/e17460cc-7367-4740-8d17-4dcc0ca88a60.png",
+        "stream": "https://balajitelefilms-runntv.vgcdn.net/vglive-sk-864130/v1/019d675553f51ea540a815e5635b31/019d67562bdd1ea540a815e5635b34/playlist.m3u8"
     },
     {
         "id": "mahply",
@@ -504,11 +315,88 @@
         "stream": "https://mahua-play.cdn.runn.tv/mahuaplayjio/index.m3u8"
     },
     {
+        "id": "gtcpun",
+        "name": "GTC Punjabi",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/GTCPUN/Web/thumbnail/1f1b329c-f534-4206-80a2-173e0e75f154.png",
+        "stream": "https://gtc.ottlive.co.in/gtcpunjabi/index.m3u8"
+    },
+    {
+        "id": "punsho",
+        "name": "Punjabi Shorts",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PUNSHO/Web/thumbnail/d41fab8a-7d24-4304-9dae-9b1952bb7201.png",
+        "stream": "https://gtc.ottlive.co.in/punjabshort/index.m3u8"
+    },
+    {
+        "id": "ptcpun",
+        "name": "PTC Punjabi",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PTCPUN/Web/thumbnail/ce1682d5-f45a-4927-aa85-14d3df903255.png",
+        "stream": "https://ptc.cdn.runn.tv/ptc_punjabiCDN/master/playlist.m3u8"
+    },
+    {
+        "id": "ptcgol",
+        "name": "PTC Punjabi Gold",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PTCGOL/Web/thumbnail/d43b3ca8-6963-4a91-9224-a9f701aa38e4.png",
+        "stream": "https://ptc.cdn.runn.tv/ptc_punjabi_goldCDN/master/playlist.m3u8"
+    },
+    {
+        "id": "rojatv",
+        "name": "ROJA TV",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ROJATV/Web/thumbnail/0a536aed-c034-4e31-afe1-84af0a123143.png",
+        "stream": "https://rojadigital.cdn.runn.tv/rojatv/rojatv/index.m3u8"
+    },
+    {
         "id": "p_cinshf",
         "name": "Cineshorts Premiere",
         "category": "Entertainment",
         "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_CINSHF/Web/thumbnail/logo_web.png",
         "stream": "https://cinshf.cdn.runn.tv/runntv/stream/p_cinshf/playlist.m3u8"
+    },
+    {
+        "id": "dicmed",
+        "name": "Dice Media",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/DICMED/Web/thumbnail/0aa6a674-abc8-47d5-90ca-71bf92597042.png",
+        "stream": "https://dicemedia.cdn.runn.tv/pocketaces/stream/dicmed/playlist.m3u8"
+    },
+    {
+        "id": "docbay",
+        "name": "DocuBay",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/DOCBAY/Web/thumbnail/6ec98665-3f62-4db1-ae8d-6858cc09d95f.png",
+        "stream": "https://epicdocubay.cdn.runn.tv/master.m3u8"
+    },
+    {
+        "id": "epibho",
+        "name": "Epic Bhojpuri",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/EPIBHO/Web/thumbnail/0f70c8c4-1f06-4a64-a937-16793d801c2b.png",
+        "stream": "https://epicbhojpuri.cdn.runn.tv/master.m3u8"
+    },
+    {
+        "id": "epictv",
+        "name": "Epic TV",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/EPICTV/Web/thumbnail/1616ee00-74bc-4558-8b45-8ffc8ebe45a0.png",
+        "stream": "https://epictv.cdn.runn.tv/master.m3u8"
+    },
+    {
+        "id": "filcop",
+        "name": "Filter Copy",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/FILCOP/Web/thumbnail/3dc5c491-2433-494e-a15e-2ebfd3baef65.png",
+        "stream": "https://filtercopy.cdn.runn.tv/pocketaces/stream/fltrcopy/playlist.m3u8"
+    },
+    {
+        "id": "mangot",
+        "name": "Mango Mobile TV",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/MANGOT/Web/thumbnail/a34f6ed6-2c01-4c7e-9d46-97bb2a83de13.png",
+        "stream": "https://amg01911-amg01911c2-amgplt0249.playout.now3.amagi.tv/playout/amg01911/amg01911c2/amgplt0249/amgplt0249.m3u8"
     },
     {
         "id": "p_runshf",
@@ -518,11 +406,39 @@
         "stream": "https://runshf.cdn.runn.tv/runntv/stream/p_runshf/playlist.m3u8"
     },
     {
+        "id": "rpbctv",
+        "name": "Republic TV",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RPBCTV/Web/thumbnail/bd2d2d53-fc47-421a-b58a-a49f3da47d5a.png",
+        "stream": "https://republictv.cdn.runn.tv/amg01218c6/hls.m3u8"
+    },
+    {
+        "id": "rbhart",
+        "name": "Republic Bharat",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RBHART/Web/thumbnail/d61817ba-3ddf-4617-8ec7-cc0e4c1f89ad.png",
+        "stream": "https://rbharat.cdn.runn.tv/amg01218c7/hls.m3u8"
+    },
+    {
+        "id": "rbusns",
+        "name": "Republic Business",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RBUSNS/Web/thumbnail/0612c2a9-b7f2-4adb-8e84-338a3b06c9e3.png",
+        "stream": "https://rbusiness.cdn.runn.tv/amg01218c8/hls.m3u8"
+    },
+    {
         "id": "tv9bha",
         "name": "TV9 Bharatvarsh",
         "category": "News",
         "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/TV9BHA/Web/thumbnail/4eaef931-e0a5-449e-90aa-aa4da623b0c0.png",
         "stream": "https://tv9-bharatvarsh.cdn.runn.tv/amg01106c2/hls.m3u8"
+    },
+    {
+        "id": "newnat",
+        "name": "News Nation",
+        "category": "News",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NEWNAT/Web/thumbnail/NEWS NATION Channel Logo.png",
+        "stream": "https://newsnation.cdn.runn.tv/national/master_nnna_runntv.m3u8"
     },
     {
         "id": "abp_news",
@@ -565,6 +481,34 @@
         "category": "News",
         "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/ABPANA/Web/thumbnail/677e1366-c162-47dd-8ba6-ca44a19ccbc4.png",
         "stream": "https://abpnews.cdn.runn.tv/2042873/ananda/master.m3u8"
+    },
+    {
+        "id": "nnbrjh",
+        "name": "News State Bihar/JH",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNBRJH/Web/thumbnail/0bc7c29a-d308-4e2e-bfdc-c2f61629d20f.png",
+        "stream": "https://newsnation.cdn.runn.tv/nnbrjh/master_nnbrjh_runntv.m3u8"
+    },
+    {
+        "id": "rbngla",
+        "name": "Republic Bangla",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RBNGLA/Web/thumbnail/8f6e4793-8039-4baf-b031-f8a4266ca27d.png",
+        "stream": "https://rbangla.cdn.runn.tv/amg01218c5/hls.m3u8"
+    },
+    {
+        "id": "nnmpcg",
+        "name": "News State MP/CG",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNMPCG/Web/thumbnail/9f9d37e6-f0d4-4f11-a97f-00c8cb5913f6.png",
+        "stream": "https://newsnation.cdn.runn.tv/nnmp/master_nnmp_runntv.m3u8"
+    },
+    {
+        "id": "nnpbhr",
+        "name": "News State Punjab/HR",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNPBHR/Web/thumbnail/b43717d4-5505-40d2-883e-9debd775ef4e.png",
+        "stream": "https://newsnation.cdn.runn.tv/nnpunj/master_nnpunj_runntv.m3u8"
     },
     {
         "id": "zee24g",
@@ -616,6 +560,20 @@
         "stream": "https://d1lxidc0d3upz1.cloudfront.net/index.m3u8"
     },
     {
+        "id": "rkanda",
+        "name": "Republic Kannada",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/RKANDA/Web/thumbnail/2edbf53c-b596-447d-a3b8-83f0fb5bb431.png",
+        "stream": "https://rkannada.cdn.runn.tv/amg01218c4/hls.m3u8"
+    },
+    {
+        "id": "gtcnew",
+        "name": "GTC News",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/GTCNEW/Web/thumbnail/2dd84780-dad8-4485-819e-afb57d0f0e1a.png",
+        "stream": "https://gtc.ottlive.co.in/gtcnews/index.m3u8"
+    },
+    {
         "id": "zeebus",
         "name": "Zee Business",
         "category": "Entertainment",
@@ -665,6 +623,13 @@
         "stream": "https://d3t3lft1dr8hgc.cloudfront.net/index.m3u8"
     },
     {
+        "id": "nnatuk",
+        "name": "News State UP/UK",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNATUK/Web/thumbnail/aa098647-c807-4387-9be0-61289f46ad44.png",
+        "stream": "https://newsnation.cdn.runn.tv/nnup/master_nnup_runntv.m3u8"
+    },
+    {
         "id": "tv9mar",
         "name": "TV9 Marathi",
         "category": "News",
@@ -684,6 +649,13 @@
         "category": "Entertainment",
         "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/MAHKHB/Web/thumbnail/8988666c-08ab-4d70-a22b-3f8fdc971f8e.png",
         "stream": "https://mahua-khabar.cdn.runn.tv/mahuakhabarjio/index.m3u8"
+    },
+    {
+        "id": "ptcnew",
+        "name": "PTC News",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PTCNEW/Web/thumbnail/78f77f73-e0c9-4bfa-934e-748c60d1c06a.png",
+        "stream": "https://ptc.cdn.runn.tv/ptc_newsCDN/master/playlist.m3u8"
     },
     {
         "id": "prd_navbht",
@@ -777,6 +749,13 @@
         "stream": "https://nunutv.cdn.runn.tv/runntv/stream/p_nunutv/playlist.m3u8"
     },
     {
+        "id": "epikid",
+        "name": "Epic Kids",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/EPIKID/Web/thumbnail/c2508d05-17e7-4562-a3da-466a811122e2.png",
+        "stream": "https://epickids.cdn.runn.tv/master.m3u8"
+    },
+    {
         "id": "lookid",
         "name": "LooLoo Kids",
         "category": "Kids",
@@ -789,6 +768,13 @@
         "category": "Sports",
         "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/CRIUSA/Mobile/thumbnail/88e00abc-1b7b-45a9-b2e9-5bbed8a756e8.png",
         "stream": "https://streams2.sofast.tv/ptnr-runntv/title-CricketGold/sofastplayout/CricketGold/manifest.m3u8"
+    },
+    {
+        "id": "amuspo",
+        "name": "Amuzi Sports",
+        "category": "Sports",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/AMUSPO/Web/thumbnail/22a7374c-1090-4a08-b461-57b7c777be64.png",
+        "stream": "https://amuzi-sports.cdn.runn.tv/amuzisports/stream/amzspt/playlist.m3u8"
     },
     {
         "id": "goagoa",
@@ -854,10 +840,24 @@
         "stream": "https://d2t2wzmt57zj34.cloudfront.net/scheduler/scheduleMaster/477.m3u8"
     },
     {
+        "id": "divdiv",
+        "name": "Divya TV",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/DIVDIV/Mobile/thumbnail/2e4bed94-9351-4ca8-9e99-9b2b6795ae5d.png",
+        "stream": "https://pitaaratv.cdn.runn.tv/ptnr-RunnTV/title-DivyaTV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/vglive-sk-906482/playlist.m3u8"
+    },
+    {
         "id": "divbha",
         "name": "Divya Bhajan",
         "category": "Entertainment",
         "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/DIVBHA/Mobile/thumbnail/c545dbe3-3a90-41dd-addf-2012badf35a4.png",
         "stream": "https://pitaaratv.cdn.runn.tv/ptnr-RUNNTV/title-Divya_Bhajan_NONSSAI/v1/vglive-sk-987805/playlist.m3u8"
+    },
+    {
+        "id": "sikrat",
+        "name": "Sikh Ratnavali",
+        "category": "Entertainment",
+        "logo": "https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/SIKRAT/Web/thumbnail/16451ec3-88b2-4dfa-91db-585da3bd3e96.png",
+        "stream": "https://runntv.kableone.com/hls/live/2111218/SikhRatnavali/master.m3u8"
     }
 ]
