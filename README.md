@@ -98,8 +98,8 @@ epg/
 └── zee5.xml           zee5.xml.gz
 ```
 
-Each provider also has a `.history.json` file that tracks channel lineups and
-renames between runs.
+Channel lineup history is kept in a private cache and is not published in this
+repository.
 
 ---
 
