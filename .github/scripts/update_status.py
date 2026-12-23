@@ -1,17 +1,21 @@
 from __future__ import annotations
 
+import gzip
 import json
 import os
 import re
 import subprocess
 import urllib.error
 import urllib.request
-from datetime import datetime, timezone
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 REPO_EPG_DIR = Path("epg")
 STATE_REPO = os.environ.get("GITHUB_REPOSITORY", "jasonramg/iptv-epg")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
+IST = timezone(timedelta(hours=5, minutes=30))
+XMLTV_TIME_FORMATS = ("%Y%m%d%H%M%S %z", "%Y%m%d%H%M%S")
 
 PROVIDER_NAMES = {
     "airtel": "Airtel",
@@ -24,10 +28,50 @@ PROVIDER_NAMES = {
     "sunnxt": "Sun NXT",
     "swifttv": "Swift TV",
     "tataplay": "Tata Play",
+    "tataplaysmart": "TataPlay Smart",
     "vzy": "VZY",
     "yupptv": "YuppTV",
     "zee5": "ZEE5",
 }
+
+
+def parse_xmltv_time(value: str | None) -> datetime | None:
+    if not value:
+        return None
+    value = value.strip()
+    for fmt in XMLTV_TIME_FORMATS:
+        try:
+            parsed = datetime.strptime(value, fmt)
+        except ValueError:
+            continue
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=timezone.utc)
+        return parsed
+    return None
+
+
+def epg_coverage_days(gz_path: Path) -> int | None:
+    """Count distinct IST calendar dates covered by programmes in the guide."""
+    dates = set()
+    try:
+        with gzip.open(gz_path, "rb") as stream:
+            for _, elem in ET.iterparse(stream, events=("end",)):
+                if elem.tag == "programme":
+                    start = parse_xmltv_time(elem.attrib.get("start"))
+                    stop = parse_xmltv_time(elem.attrib.get("stop"))
+                    if start is not None and stop is not None and stop > start:
+                        first_day = start.astimezone(IST).date()
+                        last_day = (
+                            stop - timedelta(microseconds=1)
+                        ).astimezone(IST).date()
+                        current = first_day
+                        while current <= last_day:
+                            dates.add(current)
+                            current += timedelta(days=1)
+                elem.clear()
+    except (OSError, EOFError, ET.ParseError):
+        return None
+    return len(dates) or None
 
 
 def api_last_commit(path: str) -> datetime | None:
@@ -99,7 +143,7 @@ def main() -> None:
     now = datetime.now(timezone.utc)
     rows = []
 
-    for file in sorted(REPO_EPG_DIR.glob("*.xml.gz")):
+    for index, file in enumerate(sorted(REPO_EPG_DIR.glob("*.xml.gz")), start=1):
         provider = file.stem.replace(".xml", "")
         commit_time = api_last_commit(file.name) or git_last_commit(file.name)
         if commit_time is None:
@@ -111,6 +155,10 @@ def main() -> None:
             status = "🟢 Fresh" if age_seconds < 24 * 3600 else "🔴 Stale"
 
         size = format_size(file.stat().st_size)
+        days = epg_coverage_days(file)
+        days_label = (
+            f"{days} day" if days == 1 else f"{days} days" if days else "—"
+        )
         xml_url = (
             f"https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/{provider}.xml"
         )
@@ -119,13 +167,13 @@ def main() -> None:
         )
         display = PROVIDER_NAMES.get(provider, provider.title())
         rows.append(
-            f"| **{display}** | {updated} | {size} | {status} | "
+            f"| {index} | **{display}** | {days_label} | {updated} | {size} | {status} | "
             f"[XML]({xml_url}) · [GZ]({gz_url}) |"
         )
 
     table = [
-        "| Provider | Last Updated | Size (GZ) | Status | Download |",
-        "|:---------|:-------------|-----------:|:------:|:---------|",
+        "| Sr. No. | Provider | EPG Days | Last Updated | Size (GZ) | Status | Download |",
+        "|--------:|:---------|---------:|:-------------|-----------:|:------:|:---------|",
         *rows,
         "",
         f"_Status last checked: {now.strftime('%d %b %Y, %H:%M UTC')}_",
