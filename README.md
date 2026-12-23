@@ -21,21 +21,22 @@
 <!-- EPG_STATUS_START -->
 | Provider | Last Updated | Size (GZ) | Status | Download |
 |:---------|:-------------|-----------:|:------:|:---------|
-| **Airtel** | 9h ago | 2.9 MB | 🟢 Fresh | [XML](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml) · [GZ](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml.gz) |
-| **Dish TV** | 11h ago | 2.0 MB | 🟢 Fresh | [XML](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml) · [GZ](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml.gz) |
-| **JioTV** | 2m ago | 2.8 MB | 🟢 Fresh | [XML](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml) · [GZ](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml.gz) |
+| **Airtel** | 10h ago | 2.9 MB | 🟢 Fresh | [XML](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml) · [GZ](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/airtel.xml.gz) |
+| **Dish TV** | 12h ago | 2.0 MB | 🟢 Fresh | [XML](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml) · [GZ](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/dishtv.xml.gz) |
+| **JioTV** | 45m ago | 2.8 MB | 🟢 Fresh | [XML](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml) · [GZ](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/jiotv.xml.gz) |
 | **Plex TV** | 11h ago | 2.4 MB | 🟢 Fresh | [XML](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/plextv.xml) · [GZ](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/plextv.xml.gz) |
-| **RunNTV** | just now | 942 KB | 🟢 Fresh | [XML](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/runntv.xml) · [GZ](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/runntv.xml.gz) |
-| **Sling TV** | 1h ago | 10 KB | 🟢 Fresh | [XML](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/slingtv.xml) · [GZ](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/slingtv.xml.gz) |
-| **SunDirect GO** | 1h ago | 2.2 MB | 🟢 Fresh | [XML](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/sundirectgo.xml) · [GZ](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/sundirectgo.xml.gz) |
-| **Sun NXT** | 3h ago | 196 KB | 🟢 Fresh | [XML](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/sunnxt.xml) · [GZ](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/sunnxt.xml.gz) |
-| **Swift TV** | 11h ago | 184 KB | 🟢 Fresh | [XML](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/swifttv.xml) · [GZ](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/swifttv.xml.gz) |
-| **Tata Play** | 7h ago | 1.8 MB | 🟢 Fresh | [XML](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/tataplay.xml) · [GZ](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/tataplay.xml.gz) |
+| **RunNTV** | 43m ago | 942 KB | 🟢 Fresh | [XML](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/runntv.xml) · [GZ](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/runntv.xml.gz) |
+| **Sling TV** | 2h ago | 10 KB | 🟢 Fresh | [XML](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/slingtv.xml) · [GZ](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/slingtv.xml.gz) |
+| **SunDirect GO** | 2h ago | 2.2 MB | 🟢 Fresh | [XML](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/sundirectgo.xml) · [GZ](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/sundirectgo.xml.gz) |
+| **Sun NXT** | 4h ago | 196 KB | 🟢 Fresh | [XML](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/sunnxt.xml) · [GZ](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/sunnxt.xml.gz) |
+| **Swift TV** | 12h ago | 184 KB | 🟢 Fresh | [XML](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/swifttv.xml) · [GZ](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/swifttv.xml.gz) |
+| **Tata Play** | 8h ago | 1.8 MB | 🟢 Fresh | [XML](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/tataplay.xml) · [GZ](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/tataplay.xml.gz) |
+| **Tataplaysmart** | just now | 1.3 MB | 🟢 Fresh | [XML](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/tataplaysmart.xml) · [GZ](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/tataplaysmart.xml.gz) |
 | **VZY** | 4h ago | 740 KB | 🟢 Fresh | [XML](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/vzy.xml) · [GZ](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/vzy.xml.gz) |
 | **YuppTV** | 5h ago | 359 KB | 🟢 Fresh | [XML](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/yupptv.xml) · [GZ](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/yupptv.xml.gz) |
-| **ZEE5** | 6h ago | 898 KB | 🟢 Fresh | [XML](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/zee5.xml) · [GZ](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/zee5.xml.gz) |
+| **ZEE5** | 7h ago | 898 KB | 🟢 Fresh | [XML](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/zee5.xml) · [GZ](https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/zee5.xml.gz) |
 
-_Status last checked: 23 Dec 2026, 12:53 UTC_
+_Status last checked: 23 Dec 2026, 13:36 UTC_
 <!-- EPG_STATUS_END -->
 
 **Legend:** 🟢 updated within the last 24 hours · 🔴 older than 24 hours
