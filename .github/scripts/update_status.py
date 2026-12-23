@@ -8,13 +8,12 @@ import subprocess
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from pathlib import Path
 
 REPO_EPG_DIR = Path("epg")
 STATE_REPO = os.environ.get("GITHUB_REPOSITORY", "jasonramg/iptv-epg")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
-IST = timezone(timedelta(hours=5, minutes=30))
 XMLTV_TIME_FORMATS = ("%Y%m%d%H%M%S %z", "%Y%m%d%H%M%S")
 
 PROVIDER_NAMES = {
@@ -51,8 +50,14 @@ def parse_xmltv_time(value: str | None) -> datetime | None:
 
 
 def epg_coverage_days(gz_path: Path) -> int | None:
-    """Count distinct IST calendar dates covered by programmes in the guide."""
-    dates = set()
+    """Estimate guide length from coverage window, rounded to nearest day.
+
+    Using the earliest programme start and latest programme stop avoids
+    counting a single programme that crosses midnight (or starts before the
+    main guide window) as an extra calendar day.
+    """
+    earliest = None
+    latest = None
     try:
         with gzip.open(gz_path, "rb") as stream:
             for _, elem in ET.iterparse(stream, events=("end",)):
@@ -60,36 +65,32 @@ def epg_coverage_days(gz_path: Path) -> int | None:
                     start = parse_xmltv_time(elem.attrib.get("start"))
                     stop = parse_xmltv_time(elem.attrib.get("stop"))
                     if start is not None and stop is not None and stop > start:
-                        first_day = start.astimezone(IST).date()
-                        last_day = (
-                            stop - timedelta(microseconds=1)
-                        ).astimezone(IST).date()
-                        current = first_day
-                        while current <= last_day:
-                            dates.add(current)
-                            current += timedelta(days=1)
+                        if earliest is None or start < earliest:
+                            earliest = start
+                        if latest is None or stop > latest:
+                            latest = stop
                 elem.clear()
     except (OSError, EOFError, ET.ParseError):
         return None
-    return len(dates) or None
+    if earliest is None or latest is None or latest <= earliest:
+        return None
+    days = (latest - earliest).total_seconds() / 86400
+    return max(1, int(days + 0.5))
 
 
 def api_last_commit(path: str) -> datetime | None:
-    if not TOKEN:
-        return None
     url = (
         f"https://api.github.com/repos/{STATE_REPO}/commits"
         f"?path=epg/{path}&sha=main&per_page=1"
     )
-    request = urllib.request.Request(
-        url,
-        headers={
-            "Authorization": f"Bearer {TOKEN}",
-            "Accept": "application/vnd.github+json",
-            "X-GitHub-Api-Version": "2022-11-28",
-            "User-Agent": "epg-status-updater",
-        },
-    )
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+        "User-Agent": "epg-status-updater",
+    }
+    if TOKEN:
+        headers["Authorization"] = f"Bearer {TOKEN}"
+    request = urllib.request.Request(url, headers=headers)
     try:
         with urllib.request.urlopen(request, timeout=25) as response:
             data = json.loads(response.read().decode("utf-8"))
