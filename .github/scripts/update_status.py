@@ -12,7 +12,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 REPO_EPG_DIR = Path("epg")
-STATE_REPO = os.environ.get("GITHUB_REPOSITORY", "jasonramg/iptv-epg")
+STATE_REPO = os.environ.get("GITHUB_REPOSITORY", "epgforge/iptv-epg")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 XMLTV_TIME_FORMATS = ("%Y%m%d%H%M%S %z", "%Y%m%d%H%M%S")
 
@@ -161,10 +161,10 @@ def main() -> None:
             f"{days} day" if days == 1 else f"{days} days" if days else "—"
         )
         xml_url = (
-            f"https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/{provider}.xml"
+            f"https://raw.githubusercontent.com/epgforge/iptv-epg/main/epg/{provider}.xml"
         )
         gz_url = (
-            f"https://raw.githubusercontent.com/jasonramg/iptv-epg/main/epg/{provider}.xml.gz"
+            f"https://raw.githubusercontent.com/epgforge/iptv-epg/main/epg/{provider}.xml.gz"
         )
         display = PROVIDER_NAMES.get(provider, provider.title())
         rows.append(

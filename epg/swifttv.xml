@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv generator-info-name="Swift TV XMLTV Generator" generator-info-url="https://github.com/jasonramg/iptv-epg">
+<tv generator-info-name="Swift TV XMLTV Generator" generator-info-url="https://github.com/epgforge/iptv-epg">
   <channel id="153">
     <display-name>B4U Movies</display-name>
     <icon src="https://testbucketgermane.s3.eu-north-1.amazonaws.com/channel_logos/B4U/movies.png" />

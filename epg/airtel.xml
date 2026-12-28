@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv generator-info-name="Airtel Xstream XMLTV Generator" generator-info-url="https://github.com/jasonramg/iptv-epg">
+<tv generator-info-name="Airtel Xstream XMLTV Generator" generator-info-url="https://github.com/epgforge/iptv-epg">
   <channel id="LIVETV_LIVETVCHANNEL_SYMAND_PICTURES_HD">
     <display-name>&amp; Pictures HD</display-name>
     <icon src="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SYMAND_PICTURES_HD/images/LOGO_HD/LOGO_HD_image.png" />

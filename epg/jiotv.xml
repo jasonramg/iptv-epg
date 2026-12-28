@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv generator-info-name="JioTV XMLTV Generator" generator-info-url="https://github.com/jasonramg">
+<tv generator-info-name="JioTV XMLTV Generator" generator-info-url="https://github.com/epgforge">
   <channel id="jtv1059">
     <display-name>TEST3 HD</display-name>
     <icon src="https://jiotvimages.cdn.jio.com/dare_images/images/Test03_HD.png?width=200" />

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv generator-info-name="YuppTV XMLTV Generator" generator-info-url="https://github.com/jasonramg">
+<tv generator-info-name="YuppTV XMLTV Generator" generator-info-url="https://github.com/epgforge">
   <channel id="11">
     <display-name lang="en">India Today News</display-name>
     <icon src="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/sktmeu.png" />

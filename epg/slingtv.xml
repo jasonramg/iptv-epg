@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv generator-info-name="IPTV EPG" generator-info-url="https://github.com/jasonramg/iptv-epg" source-info-name="Sling TV">
+<tv generator-info-name="IPTV EPG" generator-info-url="https://github.com/epgforge/iptv-epg" source-info-name="Sling TV">
     <channel id="aa5117428194499e8bdbb8ee2a14297d">
         <display-name lang="en">B4U Music</display-name>
         <icon src="http://p-img.movetv.com/images/fd740de0a778f5ab268b379d96591696eda44b92" />

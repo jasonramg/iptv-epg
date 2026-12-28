@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv generator-info-name="Plex TV XMLTV Generator" generator-info-url="https://github.com/jasonramg/iptv-epg" source-info-name="epg.provider.plex.tv">
+<tv generator-info-name="Plex TV XMLTV Generator" generator-info-url="https://github.com/epgforge/iptv-epg" source-info-name="epg.provider.plex.tv">
   <channel id="698f7631338300003d436270-66628a708dfc36b8c8a399c0">
     <display-name>FIFA+</display-name>
     <icon src="https://provider-static.plex.tv/epg/cms/production/6b52cbd4-3af5-47cc-92eb-eebc85ad5fb2/FIFA__Logo_Rectangle_1500x1000_WHT.png" />
