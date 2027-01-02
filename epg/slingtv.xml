@@ -24,9 +24,6 @@
         <display-name lang="en">YRF Music</display-name>
         <icon src="http://p-img.movetv.com/1280x720/196a15781456a01e024336fc52320df8.png" />
     </channel>
-    <programme channel="843f6fa3cba14180b469fe198b73532f" start="20270102160000 +0000" stop="20270102161800 +0000">
-        <title lang="en">Sony KAL • Click here to browse all available programs</title>
-    </programme>
     <programme channel="843f6fa3cba14180b469fe198b73532f" start="20270102161800 +0000" stop="20270102164300 +0000">
         <title lang="en">Baal Veer</title>
         <desc lang="en">Following the magical adventures of Baal Veer in fairyland.</desc>
@@ -930,6 +927,31 @@
         </credits>
         <icon src="http://p-img.movetv.com/cms/images/f607aeeefca27f4df58bce6e1e221ab5f42ed5c0.JPEG" />
     </programme>
+    <programme channel="843f6fa3cba14180b469fe198b73532f" start="20270103132000 +0000" stop="20270103140900 +0000">
+        <title lang="en">CID</title>
+        <desc lang="en">A group of officers who work for the Crime Investigation Department of the police force seek the help of a professional forensic expert and solve various criminal cases.</desc>
+        <category lang="en">Crime</category>
+        <category lang="en">Thriller</category>
+        <date>1998</date>
+        <rating>
+            <value>TV-PG</value>
+        </rating>
+        <credits>
+            <actor>Shivaji Satam</actor>
+            <actor>Aditya Srivastava</actor>
+            <actor>Dayanand Shetty</actor>
+            <actor>Dinesh Phadnis</actor>
+            <actor>Narendra Gupta</actor>
+            <actor>Shraddha Musale</actor>
+            <actor>Christabelle D'souza</actor>
+            <actor>Suleman Quadri</actor>
+            <actor>Udayan Shukla</actor>
+            <actor>Santosh Shetty</actor>
+            <actor>Siba Mishra</actor>
+            <actor>Salil Singh</actor>
+        </credits>
+        <icon src="http://p-img.movetv.com/1920x1080/ee47381d427528071f8717cd5f152f88.jpeg" />
+    </programme>
     <programme channel="8591476c972f486e98a7c081bba74fd0" start="20270102160000 +0000" stop="20270102170000 +0000">
         <title lang="en">Australia vs New Zealand: 1st Test, Day 5</title>
         <desc lang="en">Highlights of all the action from international cricket tournaments, where teams compete to win the title.</desc>
@@ -1299,17 +1321,29 @@
         </credits>
         <icon src="http://p-img.movetv.com/1920x1080/39cfe2bee6f54799353cc0b99fdc0fc2.jpeg" />
     </programme>
-    <programme channel="aa5117428194499e8bdbb8ee2a14297d" start="20270102160000 +0000" stop="20270102163000 +0000">
-        <title lang="en">Sooper Hits</title>
-        <desc lang="en">Enjoy the hottest chart busters of the season in Sooper Hits, your one-stop shop for all the hits.</desc>
-        <category lang="en">Music</category>
+    <programme channel="9089345df1fa4a1680b64fd695297e25" start="20270103131100 +0000" stop="20270103160800 +0000">
+        <title lang="en">Highway</title>
+        <desc lang="en">Veera, a young bride-to-be, is abducted by a common criminal, Mahabir, and his men a day prior to her wedding. Far from being terrified of her abductor, Veera discovers an adventurous and liberating life.</desc>
         <category lang="en">Drama</category>
-        <date>2010</date>
+        <category lang="en">Romance</category>
+        <date>2014</date>
         <rating>
             <value>Not Rated</value>
         </rating>
-        <icon src="http://p-img.movetv.com/cms/images/3c6470bca8583439e22ed067c861b8b4f460545a.JPEG" />
-        <live />
+        <credits>
+            <actor>Alia Bhatt</actor>
+            <actor>Randeep Hooda</actor>
+            <actor>Arjun Malhotra</actor>
+            <actor>Saharsh Shukla</actor>
+            <actor>Pradeep Nagar</actor>
+            <actor>Durgesh Kumar</actor>
+            <actor>Hemant Mathur</actor>
+            <actor>Reuben Israel</actor>
+            <actor>Naina Trivedi</actor>
+            <actor>Mohd. Kaif</actor>
+            <actor>Imtiaz Ali</actor>
+        </credits>
+        <icon src="http://p-img.movetv.com/1920x1080/e99b3e1d83e7614805133957bcb35312.jpeg" />
     </programme>
     <programme channel="aa5117428194499e8bdbb8ee2a14297d" start="20270102163000 +0000" stop="20270102170000 +0000">
         <title lang="en">First Cut</title>
@@ -1320,6 +1354,7 @@
             <value>Not Rated</value>
         </rating>
         <icon src="http://p-img.movetv.com/1920x1080/ef6ccdd27f2453c6f1456772ee01dd4f.jpg" />
+        <live />
     </programme>
     <programme channel="aa5117428194499e8bdbb8ee2a14297d" start="20270102170000 +0000" stop="20270102173000 +0000">
         <title lang="en">Boom Box</title>
@@ -1661,15 +1696,13 @@
         </rating>
         <icon src="http://p-img.movetv.com/cms/images/6666e639da0b0cdf5d9b6dd33a7677828c02a137.JPEG" />
     </programme>
-    <programme channel="ae993e3f72e849aab121396cef98e450" start="20270102153000 +0000" stop="20270102163000 +0000">
-        <title lang="en">Best of Amitabh Bachchan</title>
-        <desc lang="en">A comprehensive compilation of some of the most melodious songs featuring Amitabh Bachchan are played back-to-back to entertain the viewers.</desc>
+    <programme channel="aa5117428194499e8bdbb8ee2a14297d" start="20270103130000 +0000" stop="20270103143000 +0000">
+        <title lang="en">Beat Box</title>
         <category lang="en">Music</category>
         <rating>
             <value>Not Rated</value>
         </rating>
-        <icon src="http://p-img.movetv.com/1920x1080/d284b83fc7041cd570d1314d450d2bbb.jpeg" />
-        <live />
+        <icon src="http://p-img.movetv.com/1920x1080/c1c82c62cbd21d0eec0cec0b5042c50e.jpg" />
     </programme>
     <programme channel="ae993e3f72e849aab121396cef98e450" start="20270102163000 +0000" stop="20270102183000 +0000">
         <title lang="en">Saturday Party Central</title>
@@ -1679,6 +1712,7 @@
             <value>Not Rated</value>
         </rating>
         <icon src="http://p-img.movetv.com/1920x1080/c2dea80a2459a340ec7f07ba99da3e2b.jpeg" />
+        <live />
     </programme>
     <programme channel="ae993e3f72e849aab121396cef98e450" start="20270102183000 +0000" stop="20270102193000 +0000">
         <title lang="en">Throwback 80s</title>
